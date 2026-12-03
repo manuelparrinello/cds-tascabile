@@ -1,0 +1,24 @@
+name: Pubblica su GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Aggiorna testo del Codice della Strada", "Controllo albo pretorio Marsala"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+      - uses: actions/deploy-pages@v4

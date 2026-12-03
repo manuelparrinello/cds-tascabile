@@ -1,0 +1,29 @@
+name: Controllo albo pretorio Marsala
+on:
+  schedule:
+    - cron: "41 5,8,11,14,17 * * *"   # 5 controlli al giorno (orari UTC)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: albo, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests beautifulsoup4 && sudo apt-get install -y -qq poppler-utils > /dev/null
+      - name: Controlla albo
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: python scripts/albo_marsala.py
+      - name: Salva archivio
+        run: |
+          git config user.name "cds-bot"; git config user.email "cds-bot@users.noreply.github.com"
+          git add data/ordinanze.json ordinanze || true
+          if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
+          git commit -m "Albo Marsala: aggiornamento $(date +%d/%m/%Y\ %H:%M)"
+          git push

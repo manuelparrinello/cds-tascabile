@@ -1,0 +1,57 @@
+name: Aggiorna testo del Codice della Strada
+on:
+  schedule:
+    - cron: "23 2 * * 1"   # ogni lunedì
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install lxml
+      - name: Scarica da Normattiva (testo vigente a oggi)
+        run: |
+          OGGI=$(date +%Y%m%d)
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+          curl -sSL -A "$UA" -c jar -b jar "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285" -o /dev/null
+          curl -sSL -A "$UA" -c jar -b jar "https://www.normattiva.it/do/atto/caricaAKN?dataGU=19920518&codiceRedaz=092G0306&dataVigenza=$OGGI" -o cds_akn.xml
+          ls -l cds_akn.xml; head -c 300 cds_akn.xml; echo
+          grep -q "<akomaNtoso" cds_akn.xml
+      - name: Converti
+        run: python scripts/build_cds.py cds_akn.xml "$(date +%Y-%m-%d)"
+      - name: Salva se cambiato
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          # confronta solo il testo, non la data di vigenza
+          python - <<'PY'
+          import json, subprocess
+          new = json.load(open("data/cds.json"))
+          try:
+              old = json.loads(subprocess.run(["git", "show", "HEAD:data/cds.json"], capture_output=True, text=True).stdout)
+          except Exception:
+              old = None
+          changed = old is None or old.get("articoli") != new.get("articoli")
+          open("changed.txt", "w").write("1" if changed else "0")
+          if old and changed:
+              diff = [n for n in new["ordine"] if old["articoli"].get(n) != new["articoli"].get(n)]
+              open("diff.txt", "w").write(", ".join(diff[:40]))
+          PY
+          if [ "$(cat changed.txt)" = "1" ]; then
+            git config user.name "cds-bot"; git config user.email "cds-bot@users.noreply.github.com"
+            git add data/cds.json
+            git commit -m "Aggiorna testo CdS vigente al $(date +%d/%m/%Y)"
+            git push
+            if [ -s diff.txt ] && [ -n "$TELEGRAM_BOT_TOKEN" ]; then
+              curl -s -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+                --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
+                --data-urlencode "text=📘 Codice della Strada aggiornato su Normattiva. Articoli modificati: $(cat diff.txt). Verifica le schede del prontuario collegate." > /dev/null
+            fi
+          else
+            echo "Nessuna modifica al testo."
+          fi
