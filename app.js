@@ -169,6 +169,11 @@ function search(q) {
     if (nq.length > 3 && nt.includes(nq)) s += 10;
     return { f, s };
   }).filter(Boolean).sort((a, b) => b.s - a.s).map(x => x.f);
+  if (!res.inf.length && groups.length > 1) {
+    // nessuna scheda con tutte le parole: propone le più simili
+    res.simili = DATA.inf.map(f => ({ f, s: groups.filter(g => hit(f._n, g)).length }))
+      .filter(x => x.s >= Math.ceil(groups.length / 2)).sort((a, b) => b.s - a.s).slice(0, 6).map(x => x.f);
+  }
   res.conc = DATA.conc.filter(k => groups.every(g => hit(k._n, g)));
   // articoli
   for (const x of IDX.arts) {
@@ -318,6 +323,7 @@ function renderResults(q) {
     return h;
   }
   if (r.conc.length) h += `<div class="section-title">Concorso di violazioni</div><div class="list">${r.conc.map(concItem).join('')}</div>`;
+  if (r.simili && r.simili.length) h += `<div class="section-title">Infrazioni simili</div><div class="list">${r.simili.map(infItem).join('')}</div>`;
   if (r.inf.length) h += `<div class="section-title">Infrazioni · ${r.inf.length}</div><div class="list">${r.inf.slice(0, 12).map(infItem).join('')}</div>`;
   if (r.arts.length) {
     h += `<div class="section-title">Articoli · ${r.arts.length}</div><div class="list">` + r.arts.slice(0, 40).map(({ x, best }) => {

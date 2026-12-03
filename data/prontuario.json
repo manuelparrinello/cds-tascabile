@@ -556,6 +556,77 @@
       "note": "Il divieto vale anche per i veicoli elettrici che non stanno ricaricando o che restano oltre il limite dopo la fine della ricarica: leggi il testo della lettera h-ter."
     },
     {
+      "id": "sosta-fuori-stalli",
+      "categoria": "Sosta e fermata",
+      "titolo": "Sosta fuori dagli spazi delimitati (stalli) o occupando più stalli",
+      "keywords": [
+        "fuori dagli spazi delimitati",
+        "fuori dagli stalli",
+        "fuori dalle strisce",
+        "stalli",
+        "spazi delimitati",
+        "a cavallo delle strisce",
+        "due posti",
+        "parcheggio",
+        "area di sosta",
+        "segnaletica orizzontale"
+      ],
+      "norme": [
+        {
+          "art": "157",
+          "c": "5",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "157",
+          "c": "8",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 42,
+        "max": 173
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Lasciava in sosta il veicolo sopra indicato nell'area di sosta di ___, all'esterno degli spazi delimitati dalla segnaletica orizzontale (ovvero occupando più stalli / invadendo lo stallo contiguo), anziché collocarlo nel modo prescritto dalla segnaletica.",
+      "note": "La Cassazione (ord. n. 4040/2024) ha confermato che nelle aree con stalli tracciati la sosta è consentita solo dentro gli stalli, anche a pochi metri dalle strisce. L'obbligo di restare dentro il proprio stallo senza invadere quelli vicini è anche nell'art. 351 c. 2 del Regolamento (D.P.R. 495/1992)."
+    },
+    {
+      "id": "sosta-non-margine",
+      "categoria": "Sosta e fermata",
+      "titolo": "Sosta non parallela al margine destro, di traverso o contromano",
+      "keywords": [
+        "di traverso",
+        "parallelo",
+        "margine destro",
+        "sosta contromano",
+        "senso di marcia",
+        "spazio pedoni",
+        "un metro"
+      ],
+      "norme": [
+        {
+          "art": "157",
+          "c": "2",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "157",
+          "c": "8",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 42,
+        "max": 173
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Lasciava in sosta il veicolo sopra indicato non collocato il più vicino possibile al margine destro della carreggiata, parallelamente ad esso e secondo il senso di marcia (___).",
+      "note": "Nelle strade urbane a senso unico la sosta è consentita anche sul margine sinistro, se restano almeno 3 metri per il transito (c. 4). Se manca il marciapiede rialzato va lasciato almeno 1 metro per i pedoni (c. 2)."
+    },
+    {
       "id": "motore-acceso-sosta",
       "categoria": "Sosta e fermata",
       "titolo": "Motore acceso durante la sosta per tenere acceso il climatizzatore",
