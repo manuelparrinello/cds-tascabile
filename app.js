@@ -122,6 +122,8 @@ function search(q) {
   // infrazioni
   res.inf = DATA.inf.map(f => {
     let s = 0; for (const g of groups) { if (!hit(f._n, g)) return null; s += hit(norm(f.titolo), g) ? 3 : 1; }
+    const nq = norm(q), nt = norm(f.titolo + ' ' + (f.keywords || []).join(' | '));
+    if (nq.length > 3 && nt.includes(nq)) s += 10;
     return { f, s };
   }).filter(Boolean).sort((a, b) => b.s - a.s).map(x => x.f);
   // articoli
@@ -195,7 +197,7 @@ function setTitle(t, back) {
 function setTab(tab) { document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab)); }
 function infItem(f) {
   const pts = f.punti ? `<span class="badge pts">−${f.punti} pt</span>` : '';
-  const pen = f.penale ? '<span class="badge pen">Penale</span>' : '';
+  const pen = f.penale && !f.importo ? '<span class="badge pen">Penale</span>' : '';
   return `<a class="card item" href="#/inf/${f.id}"><div class="row"><div class="grow">
     <div class="ttl">${esc(f.titolo)}</div>
     <div class="sub">${esc(cit(f.norme))}${f.importo && !f.penale ? ' · da ' + euro(f.importo.min) : ''}</div></div>
@@ -326,7 +328,7 @@ function viewInf(id) {
   view.innerHTML = `
   <div class="inf-head"><div class="crumbs">${esc(f.categoria || '')}</div><h2>${esc(f.titolo)}</h2></div>
   <div class="card citazione"><span>${esc(c)}</span><button class="icon-btn" id="cpc" aria-label="Copia norma" style="color:var(--accent)">${ICON.copy}</button></div>
-  ${f.penale ? `<div class="callout"><b>Illecito penale.</b> ${esc(f.penale)}</div>` : ''}
+  ${f.penale ? `<div class="callout"><b>${f.importo ? 'Attenzione.' : 'Illecito penale.'}</b> ${esc(f.penale)}</div>` : ''}
   ${imp ? `<div class="section-title">Sanzione pecuniaria</div>
   <div class="amounts">
     <div><div class="lbl">Ridotto −30%<br>entro 5 gg</div><div class="val ${rid == null ? 'na' : ''}">${rid == null ? ridTxt : euro(rid)}</div></div>
@@ -419,7 +421,7 @@ function viewMarsala(params) {
       const nuova = o.rilevata && now - Date.parse(o.rilevata) < 7 * 864e5;
       return `<a class="card item" href="${esc(o.pdf || o.url)}" target="_blank" rel="noopener"><div class="row"><div class="grow">
         <div class="kicker">${esc(o.tipo || 'Ordinanza')} n. ${esc(o.numero || '—')} del ${esc(fmtDate(o.data))} ${nuova ? '<span class="badge acc">Nuova</span>' : ''}</div>
-        <div class="ttl">${esc(o.oggetto)}</div>
+        <div class="ttl clamp">${esc(o.oggetto)}</div>
         ${o.pubblicazione ? `<div class="sub">In pubblicazione ${esc(o.pubblicazione)}</div>` : ''}</div>${ICON.ext}</div></a>`;
     }).join('')}</div>` : `<div class="empty">${ICON.doc}<p>${ordinanze.length ? 'Nessuna ordinanza corrisponde alla ricerca.' : 'L’archivio delle ordinanze si popolerà con il primo controllo automatico dell’albo pretorio.'}</p></div>`;
   };
