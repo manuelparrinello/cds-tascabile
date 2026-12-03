@@ -279,3 +279,21 @@ details.titolo[open] > summary svg { transform: rotate(90deg); }
 .refcards .jump { padding: 10px 12px; }
 .refcards .jump .num { font-size: 18px; min-width: 0; }
 .comma .cn { display: inline-grid; place-items: center; min-width: 26px; height: 22px; padding: 0 6px; border-radius: 7px; background: var(--accent-soft); color: var(--accent); font-size: 13px; margin-right: 8px; vertical-align: 1px; }
+
+/* ---------- v3: riquadri in colonna (leggibili anche con testo grande) ---------- */
+.tiles { grid-template-columns: 1fr; gap: 8px; }
+.tile { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; }
+.tile .lbl { font-size: 14px; }
+.tile .val { margin-top: 0; font-size: 22px; white-space: nowrap; text-align: right; }
+.tile.std { padding: 16px; }
+.tile.std .lbl { font-size: 15px; }
+.tile.std .val { font-size: 30px; }
+.tile .val.na { font-size: 15px; }
+.stats { grid-template-columns: 1fr; }
+.stat { padding: 12px 14px; align-items: flex-start; }
+.stat .big { font-size: 26px; min-width: 44px; padding-top: 2px; }
+.stat .txt { font-size: 15px; }
+.stat svg { margin: 2px 11px 0; }
+.total { grid-template-columns: 1fr; }
+.total > div { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.total .val { white-space: nowrap; }

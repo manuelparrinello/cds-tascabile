@@ -395,9 +395,9 @@ function amountTiles(imp) {
   const rid = ridotto(imp);
   const ridTxt = imp.riducibile === null ? 'da verificare' : 'non ammesso';
   return `<div class="tiles">
-    <div class="tile std"><div class="lbl">Importo da pagare<br>entro 60 giorni</div><div class="val">${euro(imp.min)}</div></div>
-    <div class="tile rid"><div class="lbl">Ridotto −30%<br>entro 5 giorni</div><div class="val ${rid == null ? 'na' : ''}">${rid == null ? ridTxt : euro(rid)}</div></div>
-    <div class="tile max"><div class="lbl">Massimo<br>edittale</div><div class="val">${euro(imp.max)}</div></div>
+    <div class="tile std"><div class="lbl">Importo da pagare entro 60 giorni</div><div class="val">${euro(imp.min)}</div></div>
+    <div class="tile rid"><div class="lbl">Ridotto −30% entro 5 giorni</div><div class="val ${rid == null ? 'na' : ''}">${rid == null ? ridTxt : euro(rid)}</div></div>
+    <div class="tile max"><div class="lbl">Massimo edittale</div><div class="val">${euro(imp.max)}</div></div>
   </div>`;
 }
 function viewInf(id) {
