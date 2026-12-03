@@ -228,9 +228,9 @@
   "rifiut"
  ],
  "pubblicita": [
-  "pubblicit",
   "cartelli",
-  "insegne"
+  "insegne",
+  "mezzi pubblicitari"
  ],
  "cantiere": [
   "cantier",
@@ -249,14 +249,15 @@
   "veicoli elettrici"
  ],
  "luci": [
+  "dispositivi di segnalazione visiva",
   "dispositivi di illuminazione",
-  "fari",
   "proiettori",
   "luci"
  ],
  "fari": [
   "proiettori",
-  "dispositivi di illuminazione"
+  "dispositivi di illuminazione",
+  "luci"
  ],
  "pneumatici": [
   "pneumatic",
@@ -300,5 +301,217 @@
  "traverso": [
   "parallelamente",
   "margine destro"
+ ],
+ "farmacia": [
+  "spazi riservati",
+  "riservat"
+ ],
+ "riservato": [
+  "riservat"
+ ],
+ "residenti": [
+  "residenti",
+  "riservat"
+ ],
+ "carico": [
+  "carico e lo scarico",
+  "carico e scarico"
+ ],
+ "scarico": [
+  "carico e lo scarico",
+  "scarico"
+ ],
+ "ambulanza": [
+  "soccorso",
+  "emergenza"
+ ],
+ "polizia": [
+  "organi di polizia",
+  "polizia stradale"
+ ],
+ "bus": [
+  "autobus",
+  "filobus",
+  "servizi di linea"
+ ],
+ "scuolabus": [
+  "trasporto scolastico"
+ ],
+ "camper": [
+  "autocaravan"
+ ],
+ "autocaravan": [
+  "autocaravan",
+  "camper"
+ ],
+ "cronotachigrafo": [
+  "cronotachigraf"
+ ],
+ "gomme invernali": [
+  "pneumatici invernali",
+  "mezzi antisdrucciolevoli"
+ ],
+ "catene": [
+  "mezzi antisdrucciolevoli"
+ ],
+ "neve": [
+  "mezzi antisdrucciolevoli",
+  "pneumatici invernali"
+ ],
+ "traino": [
+  "rimorchi",
+  "traino"
+ ],
+ "trattore": [
+  "macchine agricole"
+ ],
+ "cavallo": [
+  "animali",
+  "trazione animale"
+ ],
+ "cane": [
+  "animali"
+ ],
+ "fumo": [
+  "fumare"
+ ],
+ "clacson": [
+  "segnalazioni acustiche"
+ ],
+ "lampeggianti": [
+  "dispositivi supplementari"
+ ],
+ "sirena": [
+  "dispositivi supplementari",
+  "acustici"
+ ],
+ "spenti": [
+  "accesi",
+  "accensione",
+  "uso dei dispositivi"
+ ],
+ "spento": [
+  "accesi",
+  "accensione"
+ ],
+ "sospesa": [
+  "sospensione",
+  "sospes"
+ ],
+ "sospensione": [
+  "sospension",
+  "sospes"
+ ],
+ "revocata": [
+  "revoca",
+  "revocat"
+ ],
+ "passeggeri": [
+  "persone",
+  "passegger"
+ ],
+ "passeggero": [
+  "persone",
+  "passegger"
+ ],
+ "abbaglianti": [
+  "proiettori di profondita",
+  "abbagliant"
+ ],
+ "anabbaglianti": [
+  "proiettori anabbaglianti",
+  "anabbagliant"
+ ],
+ "fendinebbia": [
+  "proiettori fendinebbia"
+ ],
+ "marmitta": [
+  "dispositivo silenziatore",
+  "silenziator",
+  "rumore"
+ ],
+ "rumore": [
+  "rumor",
+  "silenziator"
+ ],
+ "vetri oscurati": [
+  "modifiche delle caratteristiche costruttive",
+  "vetri"
+ ],
+ "carico sporgente": [
+  "sporg"
+ ],
+ "sovraccarico": [
+  "massa complessiva",
+  "eccedenza"
+ ],
+ "peso": [
+  "massa"
+ ],
+ "minorenne": [
+  "minori",
+  "minore di anni"
+ ],
+ "bambini": [
+  "minori",
+  "bambin"
+ ],
+ "autostrada": [
+  "autostrad"
+ ],
+ "svolta": [
+  "svolt",
+  "cambiamento di direzione"
+ ],
+ "inversione": [
+  "inversione del senso di marcia",
+  "inversion"
+ ],
+ "retromarcia": [
+  "retromarcia"
+ ],
+ "pista ciclabile": [
+  "piste ciclabili",
+  "pista ciclabile",
+  "piste per velocipedi"
+ ],
+ "cicloposteggio": [
+  "velocipedi"
+ ],
+ "rotatoria": [
+  "rotatori",
+  "circolazione rotatoria"
+ ],
+ "targa prova": [
+  "targa prova",
+  "circolazione di prova"
+ ],
+ "foglio rosa": [
+  "autorizzazione per l'esercitazione",
+  "esercitazioni di guida"
+ ],
+ "esercitazione": [
+  "esercitazion"
+ ],
+ "certificato medico": [
+  "certificato"
+ ],
+ "noleggio": [
+  "locazione senza conducente",
+  "noleggio"
+ ],
+ "taxi": [
+  "servizio di piazza",
+  "taxi"
+ ],
+ "ncc": [
+  "noleggio con conducente"
+ ],
+ "telefonino": [
+  "radiotelefonic",
+  "smartphone"
+ ],
+ "sporgente": [
+  "sporg"
  ]
 }

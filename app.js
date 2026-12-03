@@ -3,7 +3,7 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view');
-const DATA = { cds: null, inf: [], conc: [], sin: {}, ord: { meta: {}, ordinanze: [] } };
+const DATA = { cds: null, inf: [], conc: [], auto: [], sin: {}, ord: { meta: {}, ordinanze: [] } };
 const IDX = { arts: [], byNum: {}, infByArt: {} };
 
 /* ---------------- utilità ---------------- */
@@ -34,13 +34,13 @@ function cit(norme) {
   const by = [];
   norme.filter(x => x.ruolo !== 'rif' && x.ruolo !== 'accessoria').forEach(x => {
     let g = by.find(g => g.art === x.art); if (!g) by.push(g = { art: x.art, c: [] });
-    if (x.c && !g.c.some(c => c.c === x.c && c.lett === x.lett)) g.c.push(x);
+    if (x.c && !g.c.some(c => c.c === x.c && c.lett === x.lett && c.num === x.num)) g.c.push(x);
   });
   const join = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1] : a.join('');
   const parts = by.map(g => {
     if (!g.c.length) return 'art. ' + g.art;
     const anyLett = g.c.some(c => c.lett);
-    const items = g.c.map((c, i) => (anyLett || i === 0 ? 'c. ' : '') + c.c + (c.lett ? ' lett. ' + c.lett + ')' : ''));
+    const items = g.c.map((c, i) => (anyLett || i === 0 ? 'c. ' : '') + c.c + (c.lett ? ' lett. ' + c.lett + ')' : '') + (c.num ? ' n. ' + c.num + ')' : ''));
     return 'art. ' + g.art + ' ' + join(items);
   });
   return join(parts) + ' C.d.S.';
@@ -51,7 +51,20 @@ const CAT = {
   'Comportamento alla guida': '#ea580c', 'Velocità': '#d97706', 'Documenti e veicolo': '#0d9488',
   'Alcol e droghe': '#be185d', 'Incidenti': '#475569'
 };
+CAT['Strade e segnaletica'] = '#64748b'; CAT['Veicoli e trasporti'] = '#0891b2';
 const catStyle = c => `--cat:${CAT[c] || 'var(--accent)'}`;
+function catOfArt(art) {
+  const n = parseInt(art, 10);
+  if (n <= 43) return 'Strade e segnaletica';
+  if (n === 80 || n === 94 || (n >= 93 && n <= 103) || (n >= 115 && n <= 139) || n === 180 || n === 181 || n === 192 || n === 193) return 'Documenti e veicolo';
+  if (n <= 114 || n === 164 || n === 167 || n === 168 || n === 169 || n === 174 || n === 178 || n === 179) return 'Veicoli e trasporti';
+  if (n === 141 || n === 142) return 'Velocità';
+  if (n >= 157 && n <= 160) return 'Sosta e fermata';
+  if (n >= 170 && n <= 173) return 'Sicurezza alla guida';
+  if (n === 186 || n === 187) return 'Alcol e droghe';
+  if (n === 189) return 'Incidenti';
+  return 'Comportamento alla guida';
+}
 const ridotto = imp => imp && imp.riducibile !== false && imp.riducibile !== null ? Math.round(imp.min * 70) / 100 : null;
 
 /* ---------------- dati ---------------- */
@@ -60,10 +73,12 @@ async function loadJSON(url, fallback) {
   catch { return fallback; }
 }
 async function loadAll() {
-  const [cds, inf, sin, ord] = await Promise.all([
+  const [cds, inf, sin, ord, auto] = await Promise.all([
     loadJSON('data/cds.json', null), loadJSON('data/prontuario.json', { infrazioni: [] }),
-    loadJSON('data/sinonimi.json', {}), loadJSON('data/ordinanze.json', { meta: {}, ordinanze: [] })
+    loadJSON('data/sinonimi.json', {}), loadJSON('data/ordinanze.json', { meta: {}, ordinanze: [] }),
+    loadJSON('data/auto.json', { schede: [] })
   ]);
+  DATA.auto = auto.schede || [];
   DATA.cds = cds; DATA.inf = inf.infrazioni || []; DATA.conc = inf.concorsi || []; DATA.infMeta = inf.meta || {}; DATA.sin = sin; DATA.ord = ord;
   buildIndex();
 }
@@ -79,6 +94,18 @@ function buildIndex() {
   }
   IDX.infByArt = {}; IDX.infById = {}; IDX.infByComma = {};
   DATA.inf.forEach(f => { IDX.infById[f.id] = f; f.norme.forEach(x => { if (x.c) (IDX.infByComma[x.art + '/' + x.c] ||= new Set()).add(f); }); });
+  const key = (n) => n.art + '/' + (n.c || '') + '/' + (n.lett || '');
+  const curSig = new Map();
+  DATA.inf.forEach(f => { const p = f.norme.filter(n => n.ruolo === 'precetto').map(key).sort().join('|'); const z = f.norme.filter(n => n.ruolo === 'sanzione').map(key).sort().join('|'); curSig.set(p + '#' + z, f.id); });
+  IDX.autoByArt = {};
+  DATA.auto.forEach(f => {
+    f.categoria = catOfArt(f.art);
+    const p = f.norme.filter(n => n.ruolo === 'precetto').map(key).sort().join('|'); const z = f.norme.filter(n => n.ruolo === 'sanzione').map(key).sort().join('|');
+    f._dup = curSig.get(p + '#' + z) || null;
+    f._n = norm([f.titolo, f.intro, f.rubrica, 'art ' + f.art].join(' '));
+    IDX.infById[f.id] = f;
+    (IDX.autoByArt[f.art] ||= []).push(f);
+  });
   DATA.conc.forEach(k => {
     k._v = k.violazioni.map(id => IDX.infById[id]).filter(Boolean);
     k._norme = k._v.flatMap(f => f.norme);
@@ -150,6 +177,7 @@ function search(q) {
     res.refs = refs;
     res.conc = DATA.conc.filter(k => refs.every(r => k._norme.some(n => refMatch(n, r))));
     res.inf = DATA.inf.filter(f => refs.every(r => f.norme.some(n => refMatch(n, r))));
+    res.auto = DATA.auto.filter(f => !f._dup && refs.every(r => f.norme.some(n => refMatch(n, r))));
     res.infAny = DATA.inf.filter(f => !res.inf.includes(f) && refs.some(r => f.norme.some(n => refMatch(n, r))));
     return res;
   }
@@ -157,22 +185,29 @@ function search(q) {
   if (pa && IDX.byNum[pa.art] != null) {
     res.jump = pa;
     res.infArt = [...(IDX.infByArt[pa.art] || [])].filter(f => !pa.c || f.norme.some(x => x.art === pa.art && x.c === pa.c));
+    res.auto = (IDX.autoByArt[pa.art] || []).filter(f => !f._dup && (!pa.c || f.norme.some(x => x.c === pa.c)));
     res.conc = DATA.conc.filter(k => k._norme.some(n => n.art === pa.art && (!pa.c || n.c === pa.c)) || (k.fondamento && k.fondamento.art === pa.art));
     return res;
   }
   const groups = expandTerms(q); res.groups = groups;
   if (!groups.length) return res;
   // infrazioni
+  const scoreAuto = DATA.auto.filter(f => !f._dup).map(f => {
+    let s = 0; for (const g of groups) { if (!hit(f._n, g)) return null; s += hit(norm(f.titolo), g) ? 3 : 1; }
+    return { f, s };
+  }).filter(Boolean).sort((a, b) => b.s - a.s).map(x => x.f);
+  res.auto = scoreAuto;
   res.inf = DATA.inf.map(f => {
     let s = 0; for (const g of groups) { if (!hit(f._n, g)) return null; s += hit(norm(f.titolo), g) ? 3 : 1; }
     const nq = norm(q), nt = norm(f.titolo + ' ' + (f.keywords || []).join(' | '));
     if (nq.length > 3 && nt.includes(nq)) s += 10;
     return { f, s };
   }).filter(Boolean).sort((a, b) => b.s - a.s).map(x => x.f);
-  if (!res.inf.length && groups.length > 1) {
+  if (!res.inf.length && !res.auto.length && groups.length > 1) {
     // nessuna scheda con tutte le parole: propone le più simili
-    res.simili = DATA.inf.map(f => ({ f, s: groups.filter(g => hit(f._n, g)).length }))
-      .filter(x => x.s >= Math.ceil(groups.length / 2)).sort((a, b) => b.s - a.s).slice(0, 6).map(x => x.f);
+    res.simili = [...DATA.inf.map(f => ({ f, s: groups.filter(g => hit(f._n, g)).length + 0.5 })),
+      ...DATA.auto.filter(f => !f._dup).map(f => ({ f, s: groups.filter(g => hit(f._n, g)).length + (groups.some(g => hit(norm(f.titolo), g)) ? 0.2 : 0) }))]
+      .filter(x => Math.floor(x.s) >= Math.max(1, groups.length - 1)).sort((a, b) => b.s - a.s).slice(0, 10).map(x => x.f);
   }
   res.conc = DATA.conc.filter(k => groups.every(g => hit(k._n, g)));
   // articoli
@@ -247,10 +282,10 @@ function setTab(tab) { document.querySelectorAll('.tabbar a').forEach(a => a.cla
 function infItem(f) {
   const pts = f.punti ? `<span class="badge pts">−${f.punti} pt</span>` : '';
   const pen = f.penale && !f.importo ? '<span class="badge pen">Penale</span>' : '';
-  const cc = f.concorsi ? '<span class="badge conc">+ concorso</span>' : '';
+  const cc = f.concorsi ? '<span class="badge conc">+ concorso</span>' : f.auto ? '<span class="badge">dal testo</span>' : '';
   return `<a class="card item inf" style="${catStyle(f.categoria)}" href="#/inf/${f.id}"><div class="row"><div class="grow">
     <div class="ttl">${esc(f.titolo)}</div>
-    <div class="sub">${esc(cit(f.norme))}${f.importo ? ' · <b>' + euro(f.importo.min) + '</b>' : ''}</div></div>
+    <div class="sub">${esc(cit(f.norme))}${f.penale && !f.importo ? ' · reato' : ''}${f.importo ? ' · <b>' + euro(f.importo.min) + '</b>' : ''}</div></div>
     <div style="display:flex;flex-direction:column;gap:4px;align-items:flex-end">${pen}${pts}${cc}</div></div></a>`;
 }
 function concItem(k) {
@@ -309,7 +344,8 @@ function renderResults(q) {
     h += `<div class="section-title">Combinato disposto · ${r.refs.map(lbl).map(esc).join(' + ')}</div>`;
     if (r.conc.length) h += `<div class="list">${r.conc.map(concItem).join('')}</div>`;
     if (r.inf.length) h += `<div class="section-title">Schede con tutte le norme · ${r.inf.length}</div><div class="list">${r.inf.map(infItem).join('')}</div>`;
-    if (!r.conc.length && !r.inf.length) h += `<div class="callout info">Nessuna scheda contiene tutte queste norme insieme. Sotto trovi le schede che ne contengono almeno una.</div>`;
+    if (r.auto.length) h += `<div class="section-title">Violazioni dal testo del Codice · ${r.auto.length}</div><div class="list">${r.auto.slice(0, 40).map(infItem).join('')}</div>`;
+    if (!r.conc.length && !r.inf.length && !r.auto.length) h += `<div class="callout info">Nessuna scheda contiene tutte queste norme insieme. Sotto trovi le schede che ne contengono almeno una.</div>`;
     h += `<div class="section-title">Articoli</div><div class="refcards">${r.refs.map(x => { const a = DATA.cds.articoli[x.art]; return `<a class="card item jump" href="#/art/${x.art}${x.c ? '/' + x.c : ''}"><div class="grow"><div class="num">${esc(lbl(x))}</div><div class="sub">${esc(a.r)}</div></div></a>`; }).join('')}</div>`;
     if (r.infAny.length) h += `<div class="section-title">Schede con almeno una delle norme · ${r.infAny.length}</div><div class="list">${r.infAny.map(infItem).join('')}</div>`;
     return h;
@@ -320,11 +356,13 @@ function renderResults(q) {
       <div class="grow"><div class="ttl">${esc(a.r)}</div><div class="sub">${r.jump.c ? 'Vai al comma ' + esc(r.jump.c) : a.c.length + ' commi'}</div></div>${ICON.chev}</a>`;
     if (r.conc.length) h += `<div class="section-title">Concorso di violazioni</div><div class="list">${r.conc.map(concItem).join('')}</div>`;
     if (r.infArt.length) h += `<div class="section-title">Infrazioni con ${r.jump.c ? 'art. ' + esc(r.jump.art) + ' c. ' + esc(r.jump.c) : 'art. ' + esc(r.jump.art)}</div><div class="list">${r.infArt.map(infItem).join('')}</div>`;
+    if (r.auto.length) h += `<div class="section-title">Tutte le violazioni ${r.jump.c ? 'del comma ' + esc(r.jump.c) : "dell'articolo"} · ${r.auto.length}</div><div class="list">${r.auto.slice(0, 60).map(infItem).join('')}</div>`;
     return h;
   }
   if (r.conc.length) h += `<div class="section-title">Concorso di violazioni</div><div class="list">${r.conc.map(concItem).join('')}</div>`;
   if (r.simili && r.simili.length) h += `<div class="section-title">Infrazioni simili</div><div class="list">${r.simili.map(infItem).join('')}</div>`;
   if (r.inf.length) h += `<div class="section-title">Infrazioni · ${r.inf.length}</div><div class="list">${r.inf.slice(0, 12).map(infItem).join('')}</div>`;
+  if (r.auto && r.auto.length) h += `<div class="section-title">Altre violazioni dal testo del Codice · ${r.auto.length}</div><div class="list">${r.auto.slice(0, 25).map(infItem).join('')}</div>${r.auto.length > 25 ? '<p class="hint">Aggiungi una parola per restringere la ricerca.</p>' : ''}`;
   if (r.arts.length) {
     h += `<div class="section-title">Articoli · ${r.arts.length}</div><div class="list">` + r.arts.slice(0, 40).map(({ x, best }) => {
       const c = x.a.c[best];
@@ -354,7 +392,7 @@ function viewArticle(num, comma, params) {
   <div class="toolbar">
     <button class="btn ${fav ? 'on' : ''}" id="fav">${ICON.star}${fav ? 'Nei preferiti' : 'Preferito'}</button>
     <button class="btn" id="cp">${ICON.copy}Copia articolo</button>
-    ${infs.length ? `<a class="btn" href="#inf-coll">Infrazioni (${infs.length})</a>` : ''}
+    ${(IDX.autoByArt[num] || []).length ? `<a class="btn primary" href="#/violazioni/${num}">Violazioni (${IDX.autoByArt[num].length})</a>` : ''}
   </div>
   <div class="card">${a.c.map(c => {
     const abr = /^\(?\(?\s*(comma )?abrogat[oa]/i.test(c.t.trim()) || /^\(\(\s*abrogat/i.test(c.t.trim());
@@ -407,6 +445,7 @@ function viewInf(id) {
   setTitle(f.categoria || 'Infrazione', true);
   const c = cit(f.norme); const fav = isFav('inf:' + id);
   const imp = f.importo;
+  if (f.auto) return viewAuto(f);
   const noAcc = !f.accessorie || /^nessuna/i.test(f.accessorie);
   const concs = (f.concorsi || []).map(cid => DATA.conc.find(k => k.id === cid)).filter(Boolean);
   view.innerHTML = `
@@ -443,6 +482,75 @@ function viewInf(id) {
   window.scrollTo(0, 0);
 }
 
+function viewAuto(f) {
+  const c = cit(f.norme); const fav = isFav('inf:' + f.id);
+  const imp = f.importo;
+  const acc = (f.accTesto || []);
+  const testoNorma = n => {
+    const ct = commaText(n.art, n.c); if (!ct || !ct.cm) return '';
+    let t = ct.cm.t;
+    if (n.lett) { const re = new RegExp('(^|\\n)' + n.lett.replace('-', '\\-') + '\\)\\s([^\\n]*(?:\\n\\d[^\\n]*)*)'); const m = t.match(re); if (m) t = n.lett + ') ' + m[2]; }
+    if (n.num) { const m = t.match(new RegExp('(^|\\n)' + n.num.replace('-', '\\-') + '\\)\\s([^\\n]*)')); if (m) t = t.split('\n')[0] + '\n' + n.num + ') ' + m[2]; }
+    return t;
+  };
+  view.innerHTML = `
+  <div class="inf-head" style="${catStyle(f.categoria)}"><span class="cat-chip">Art. ${esc(f.art)} · ${esc(f.rubrica.replace(/^\(|\)$/g, ''))}</span><h2>${esc(f.titolo)}</h2></div>
+  <div class="citbox"><span>${esc(c)}</span><button class="icon-btn" id="cpc" aria-label="Copia norma">${ICON.copy}</button></div>
+  <div class="callout info">Scheda generata dal testo vigente del Codice: controlla sempre le norme riportate qui sotto.</div>
+  ${f.penale && !imp ? `<div class="callout danger"><b>Illecito penale.</b> ${esc(f.penale)}</div>` : ''}
+  ${imp ? `<div class="section-title">Sanzione pecuniaria</div>${amountTiles(imp)}` : ''}
+  ${f.varianti ? `<p class="hint">Altri importi previsti: ${f.varianti.map(esc).join(' · ')}</p>` : ''}
+  ${f.noteTesto ? `<div class="callout">${f.noteTesto.map(esc).join('<br>')}</div>` : ''}
+  <div class="stats">
+    <div class="stat pts ${f.punti ? '' : 'zero'}"><div class="big">${f.punti ? '−' + f.punti : '0'}</div><div class="txt"><b>Punti patente</b>${f.punti ? esc(f.puntiNota || 'Dalla tabella dell’art. 126-bis') : 'Non previsti dalla tabella'}</div></div>
+    <div class="stat acc ${acc.length ? '' : 'none'}">${IC.acc}<div class="txt"><b>Accessorie e conseguenze</b>${acc.length ? acc.map(esc).join('<br><br>') : 'Nessuna indicata nel comma sanzionatorio'}</div></div>
+    ${f.notturno ? `<div class="stat night">${IC.moon}<div class="txt"><b>Orario notturno</b>Aumento di un terzo se commessa tra le 22 e le 7 (art. 195 c. 2-bis)</div></div>` : ''}
+  </div>
+  <div class="section-title">Testo delle norme</div>
+  <div class="card norme">${f.norme.map(n => `<a class="norma" href="#/art/${n.art}${n.c ? '/' + n.c : ''}"><span class="role">${ROLE[n.ruolo] || n.ruolo}</span>
+      <span class="grow"><span class="ref">Art. ${esc(n.art)}${n.c ? ' c. ' + esc(n.c) : ''}${n.lett ? ' lett. ' + esc(n.lett) + ')' : ''}${n.num ? ' n. ' + esc(n.num) + ')' : ''}</span>
+      <div class="rtxt" style="white-space:pre-line">${esc(n.ruolo === 'sanzione' && f.sanzioneTesto ? f.sanzioneTesto : testoNorma(n))}</div></span></a>`).join('')}</div>
+  <div class="section-title">Contestazione</div>
+  <div class="card"><div class="verbale">${esc(f.titolo)}.</div>
+  <div style="padding:0 14px 12px"><button class="btn" id="cpv">${ICON.copy}Copia contestazione</button></div></div>
+  <div class="toolbar" style="margin-top:16px">
+    <button class="btn ${fav ? 'on' : ''}" id="fav">${ICON.star}${fav ? 'Nei preferiti' : 'Preferito'}</button>
+    <a class="btn" href="#/violazioni/${f.art}">Tutte le violazioni dell'art. ${esc(f.art)}</a>
+  </div>
+  <p class="foot">Testo vigente al ${esc(fmtDate(DATA.cds?.meta?.vigenza))}. Importi e punti estratti automaticamente dal testo e dalla tabella dell'art. 126-bis.</p>`;
+  $('#cpc').onclick = () => copy(c);
+  $('#cpv').onclick = () => copy(f.titolo + '.\nViolazione ' + c);
+  $('#fav').onclick = e => { const on = toggleFav('inf:' + f.id); e.currentTarget.classList.toggle('on', on); e.currentTarget.innerHTML = ICON.star + (on ? 'Nei preferiti' : 'Preferito'); };
+  window.scrollTo(0, 0);
+}
+
+function viewViolazioni(art, params) {
+  setTab('infrazioni');
+  if (art) {
+    const list = IDX.autoByArt[art] || [];
+    const a = DATA.cds?.articoli[art];
+    setTitle('Violazioni art. ' + art, true);
+    const cur = [...(IDX.infByArt[art] || [])];
+    view.innerHTML = `<div class="inf-head"><h2>Art. ${esc(art)} · ${esc(a ? a.r : '')}</h2></div>
+      <a class="btn" href="#/art/${art}">Leggi l'articolo</a>
+      ${cur.length ? `<div class="section-title">Schede verificate · ${cur.length}</div><div class="list">${cur.map(infItem).join('')}</div>` : ''}
+      <div class="section-title">Tutte le violazioni previste · ${list.length}</div><div class="list">${list.map(f => infItem(f._dup ? IDX.infById[f._dup] : f)).join('')}</div>`;
+    window.scrollTo(0, 0); return;
+  }
+  setTitle('Tutte le violazioni', true);
+  const arts = Object.keys(IDX.autoByArt);
+  view.innerHTML = `
+  <div class="searchbox"><label class="searchfield">${ICON.search}<input id="vq" type="search" placeholder="Filtra per articolo o parola" autocomplete="off"></label></div>
+  <p class="hint" style="margin:0 2px 10px">${DATA.auto.length} violazioni previste dal testo vigente, raggruppate per articolo.</p>
+  <div id="vl"></div>`;
+  const render = () => {
+    const q = norm($('#vq').value);
+    $('#vl').innerHTML = `<div class="card">${arts.filter(a => !q || a.startsWith(q) || norm(DATA.cds.articoli[a].r).includes(q) || IDX.autoByArt[a].some(f => f._n.includes(q))).map(a =>
+      `<a class="art-row" href="#/violazioni/${a}"><span class="an">Art. ${esc(a)}</span><span class="ar">${esc(DATA.cds.articoli[a].r)} <span class="badge">${IDX.autoByArt[a].length}</span></span></a>`).join('')}</div>`;
+  };
+  $('#vq').addEventListener('input', render); render();
+}
+
 function viewConcorso(id) {
   setTab('infrazioni');
   const k = DATA.conc.find(x => x.id === id);
@@ -475,6 +583,8 @@ function viewInfList(params) {
   const sel = params.get('cat');
   const list = DATA.inf.filter(f => !sel || f.categoria === sel);
   view.innerHTML = `
+  <a class="card item jump" href="#/violazioni" style="margin-bottom:12px"><div class="grow"><div class="ttl">Tutte le violazioni del Codice</div><div class="sub">${DATA.auto.length} violazioni ricavate dal testo vigente, per articolo</div></div>${ICON.chev}</a>
+  <div class="section-title">Schede verificate</div>
   <div class="chips"><a class="chip ${!sel ? 'sel' : ''}" href="#/infrazioni">Tutte</a>${cats.map(c => `<a class="chip ${sel === c ? 'sel' : ''}" style="${catStyle(c)}" href="#/infrazioni?cat=${encodeURIComponent(c)}"><span class="cat-dot"></span>${esc(c)}</a>`).join('')}</div>
   ${list.length ? (sel ? `<div class="list">${list.map(infItem).join('')}</div>` :
       cats.map(c => `<div class="section-title">${esc(c)}</div><div class="list">${DATA.inf.filter(f => f.categoria === c).map(infItem).join('')}</div>`).join(''))
@@ -559,6 +669,7 @@ function route() {
     case 'art': return viewArticle(p[1], p[2], params);
     case 'inf': return viewInf(p[1]);
     case 'concorso': return viewConcorso(p[1]);
+    case 'violazioni': return viewViolazioni(p[1], params);
     case 'infrazioni': return viewInfList(params);
     case 'codice': return viewCodice();
     case 'marsala': return viewMarsala(params);

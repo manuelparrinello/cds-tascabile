@@ -238,6 +238,91 @@
       "verbale": "Usufruiva delle strutture riservate ai veicoli al servizio di persone invalide, pur avendone diritto, senza osservare le condizioni e i limiti indicati nell'autorizzazione (___)."
     },
     {
+      "id": "sosta-stallo-riservato",
+      "categoria": "Sosta e fermata",
+      "titolo": "Sosta in stallo riservato con ordinanza (farmacia, enti, uffici, residenti…)",
+      "keywords": [
+        "farmacia",
+        "stallo farmacia",
+        "stallo riservato",
+        "posto riservato",
+        "sosta riservata",
+        "residenti",
+        "medico",
+        "ambulatorio",
+        "uffici pubblici",
+        "ospedale",
+        "albergo",
+        "hotel",
+        "autorizzati",
+        "solo autorizzati",
+        "riservato"
+      ],
+      "norme": [
+        {
+          "art": "7",
+          "c": "1",
+          "lett": "a",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "6",
+          "c": "4",
+          "lett": "d",
+          "ruolo": "rif"
+        },
+        {
+          "art": "7",
+          "c": "14",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 42,
+        "max": 173,
+        "nota": "Se lo stallo è a tempo limitato (es. 15 minuti con disco orario) e il tempo è superato: art. 157 c. 6 e art. 7 c. 14, quarto periodo, da € 26 a € 102."
+      },
+      "punti": 0,
+      "accessorie": "Rimozione se prevista dall'ordinanza e dalla segnaletica (art. 159)",
+      "obbligato": "Trasgressore; in solido il proprietario (art. 196)",
+      "verbale": "Lasciava in sosta il veicolo sopra indicato nello spazio riservato a ___ (es. clienti della farmacia / veicoli autorizzati), istituito con ordinanza n. ___ del ___ e regolarmente segnalato, senza averne titolo.",
+      "note": "Gli stalli riservati non elencati nell'art. 7 c. 1 lett. d) (farmacie, uffici, residenti, ecc.) li istituisce il Comune con ordinanza che limita la sosta (art. 7 c. 1 lett. a, che rinvia all'art. 6 c. 4 lett. d). Cita sempre l'ordinanza e il pannello integrativo. Per gli stalli riservati per legge (disabili, forze di polizia, carico/scarico merci, ecc.) usa le schede specifiche."
+    },
+    {
+      "id": "sosta-carico-scarico",
+      "categoria": "Sosta e fermata",
+      "titolo": "Sosta nelle aree di carico e scarico merci",
+      "keywords": [
+        "carico e scarico",
+        "carico scarico",
+        "merci",
+        "furgone",
+        "stallo carico"
+      ],
+      "norme": [
+        {
+          "art": "158",
+          "c": "2",
+          "lett": "o-bis",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "158",
+          "c": "6",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 42,
+        "max": 173,
+        "nota": "Ciclomotori e motoveicoli a due ruote: da € 25 a € 100."
+      },
+      "punti": 0,
+      "accessorie": "Rimozione (art. 159)",
+      "verbale": "Lasciava in sosta il veicolo sopra indicato nell'area riservata al carico e scarico delle merci, nelle ore stabilite (dalle ___ alle ___), senza effettuare operazioni di carico/scarico.",
+      "note": "Vale nelle ore indicate dalla segnaletica. Se l'area è riservata ai soli veicoli merci (categoria N) con ordinanza, il precetto è l'art. 7 c. 1 lett. g)."
+    },
+    {
       "id": "sosta-rosa",
       "categoria": "Sosta e fermata",
       "titolo": "Sosta negli stalli rosa (gravidanza o genitori con bambini fino a 2 anni)",
