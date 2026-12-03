@@ -12,6 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('cds.theme');if(t)document.documentElement.dataset.theme=JSON.parse(t)}catch(e){}</script>
 </head>
 <body>
 <header class="topbar">
@@ -19,6 +20,7 @@
     <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
   </button>
   <h1 id="title">CdS Tascabile</h1>
+  <button class="icon-btn" id="themeBtn" aria-label="Tema"></button>
   <button class="icon-btn" id="favNavBtn" aria-label="Preferiti">
     <svg viewBox="0 0 24 24"><path d="M12 17.3l-6.2 3.7 1.6-7L2 9.2l7.1-.6L12 2l2.9 6.6 7.1.6-5.4 4.8 1.6 7z"/></svg>
   </button>
