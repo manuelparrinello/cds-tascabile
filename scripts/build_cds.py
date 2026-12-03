@@ -122,6 +122,12 @@ def main(src, vigenza):
                     if m:
                         n = m.group(1).replace(" ", "-")
                         t = t[m.end():]
+                if not n:
+                    if not t.strip() or re.fullmatch(r"\(?\d{1,3}\)?", t.strip()):
+                        continue  # paragrafi vuoti o solo rimandi a note
+                    if commi and re.match(r"^[a-z](?:-[a-z]+)?\)\s", t):
+                        commi[-1]["t"] += "\n" + t  # lettere staccate dal comma precedente
+                        continue
                 commi.append({"n": n, "t": t})
             articoli[num] = {"n": num, "r": rubrica, "c": commi}
             ordine.append(num)
