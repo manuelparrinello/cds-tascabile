@@ -26,4 +26,4 @@ jobs:
           git add data/ordinanze.json ordinanze || true
           if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
           git commit -m "Albo Marsala: aggiornamento $(date +%d/%m/%Y\ %H:%M)"
-          git push
+          git pull --rebase -q && git push

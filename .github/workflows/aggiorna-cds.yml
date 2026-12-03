@@ -46,7 +46,7 @@ jobs:
             git config user.name "cds-bot"; git config user.email "cds-bot@users.noreply.github.com"
             git add data/cds.json
             git commit -m "Aggiorna testo CdS vigente al $(date +%d/%m/%Y)"
-            git push
+            git pull --rebase -q && git push
             if [ -s diff.txt ] && [ -n "$TELEGRAM_BOT_TOKEN" ]; then
               curl -s -X POST "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
                 --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" \
