@@ -68,6 +68,7 @@ button { font: inherit; color: inherit; }
 }
 .topbar h1 { flex: 1; margin: 0 6px; font-size: 18px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: .1px; }
 .icon-btn { background: none; border: 0; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; cursor: pointer; color: inherit; }
+[hidden] { display: none !important; }
 .icon-btn:active { background: rgba(255,255,255,.12); }
 .icon-btn.on svg { fill: currentColor; }
 

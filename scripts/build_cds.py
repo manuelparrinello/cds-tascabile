@@ -14,8 +14,11 @@ A = "{%s}" % NS["a"]
 
 def clean(s):
     s = s.replace(" ", " ")
+    s = s.replace("((...))", "").replace("((", "").replace("))", "")
     s = re.sub(r"[ \t\r\f\v]+", " ", s)
     s = re.sub(r" *\n *", "\n", s)
+    # rimandi alle note di aggiornamento di Normattiva: "... testo. (19) (29)"
+    s = re.sub(r"(?:[ \t]*\(\d{1,3}\))+(?=[ \t]*(?:\n|$))", "", s)
     return s.strip()
 
 

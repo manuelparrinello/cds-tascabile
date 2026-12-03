@@ -14,7 +14,11 @@ function norm(s) {
 }
 const STOP = new Set('di a da in con su per tra fra il lo la i gli le un uno una e o ed del dello della dei degli delle al allo alla ai agli alle dal dalla nel nella sul sulla che non senza art articolo comma c cds codice strada infrazione violazione'.split(' '));
 function stem(w) { return w.length > 4 && /[aeiou]$/.test(w) ? w.slice(0, -1) : w; }
-const euro = n => n == null ? '—' : '€ ' + Number(n).toLocaleString('it-IT', { minimumFractionDigits: Number(n) % 1 ? 2 : 0, maximumFractionDigits: 2 });
+const euro = n => {
+  if (n == null) return '—';
+  const [i, d] = Number(n).toFixed(2).split('.');
+  return '€ ' + i.replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (d !== '00' ? ',' + d : '');
+};
 const store = {
   get(k, d) { try { const v = localStorage.getItem('cds.' + k); return v ? JSON.parse(v) : d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('cds.' + k, JSON.stringify(v)); } catch { } }
@@ -26,11 +30,20 @@ async function copy(text) {
 }
 const artLabel = n => 'art. ' + String(n).replace('-', '-');
 function cit(norme) {
-  // "artt. 7 c. 9 e 14" — raggruppa per articolo
+  // es. "art. 7 c. 1 e 14 C.d.S." · "art. 158 c. 2 lett. g) e c. 4-bis C.d.S."
   const by = [];
-  norme.forEach(x => { let g = by.find(g => g.art === x.art); if (!g) by.push(g = { art: x.art, c: [] }); if (x.c && !g.c.includes(x.c)) g.c.push(x.c); });
-  const parts = by.map(g => 'art. ' + g.art + (g.c.length ? (g.c.length > 1 ? ' commi ' : ' comma ') + g.c.join(' e ') : ''));
-  return parts.join(' e ') + ' C.d.S.';
+  norme.filter(x => x.ruolo !== 'rif' && x.ruolo !== 'accessoria').forEach(x => {
+    let g = by.find(g => g.art === x.art); if (!g) by.push(g = { art: x.art, c: [] });
+    if (x.c && !g.c.some(c => c.c === x.c && c.lett === x.lett)) g.c.push(x);
+  });
+  const join = a => a.length > 1 ? a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1] : a.join('');
+  const parts = by.map(g => {
+    if (!g.c.length) return 'art. ' + g.art;
+    const anyLett = g.c.some(c => c.lett);
+    const items = g.c.map((c, i) => (anyLett || i === 0 ? 'c. ' : '') + c.c + (c.lett ? ' lett. ' + c.lett + ')' : ''));
+    return 'art. ' + g.art + ' ' + join(items);
+  });
+  return join(parts) + ' C.d.S.';
 }
 
 /* ---------------- dati ---------------- */
@@ -259,7 +272,7 @@ function viewArticle(num, comma, params) {
   const i = IDX.byNum[num];
   if (i == null) { setTitle('Articolo', true); view.innerHTML = `<div class="empty"><p>Articolo ${esc(num)} non trovato.</p></div>`; return; }
   const x = IDX.arts[i], a = x.a, s = x.s;
-  setTitle('Art. ' + num, true);
+  setTitle(num === 'tabella-punti' ? 'Tabella punti' : 'Art. ' + num, true);
   const q = params.get('q'); const groups = q ? expandTerms(q) : null;
   const crumbs = [s.titolo && `Titolo ${s.titolo[0]} · ${s.titolo[1]}`, s.capo && `Capo ${s.capo[0]} · ${s.capo[1]}`, s.sezione && `Sez. ${s.sezione[0]} · ${s.sezione[1]}`].filter(Boolean).map(esc).join('<br>');
   const fav = isFav('art:' + num);
@@ -267,7 +280,7 @@ function viewArticle(num, comma, params) {
   const prev = IDX.arts[i - 1], next = IDX.arts[i + 1];
   view.innerHTML = `
   <div class="art-head"><div class="crumbs">${crumbs}</div>
-    <h2>Articolo ${esc(num)}</h2><div class="rubrica">${esc(a.r)}</div></div>
+    <h2>${num === 'tabella-punti' ? 'Tabella punti' : 'Articolo ' + esc(num)}</h2><div class="rubrica">${esc(a.r)}</div></div>
   <div class="toolbar">
     <button class="btn ${fav ? 'on' : ''}" id="fav">${ICON.star}${fav ? 'Nei preferiti' : 'Preferito'}</button>
     <button class="btn" id="cp">${ICON.copy}Copia articolo</button>
@@ -376,9 +389,9 @@ function viewCodice() {
   <p class="hint" style="margin:0 2px 12px">D.Lgs. 30 aprile 1992, n. 285 · vigente al ${esc(fmtDate(DATA.cds.meta.vigenza))}</p>
   ${groups.map(g => {
     const all = g.parts.flatMap(p => p.articoli);
-    return `<details class="card titolo" data-k="${esc(g.key)}" ${open === g.key ? 'open' : ''}><summary><span class="n">Tit. ${esc(g.key)}</span><span class="t">${esc(g.t ? g.t[1] : '')}<br><span class="badge">artt. ${esc(all[0])}–${esc(all[all.length - 1])}</span></span>${ICON.chev}</summary>
+    return `<details class="card titolo" data-k="${esc(g.key)}" ${open === g.key ? 'open' : ''}><summary><span class="n">${g.key === 'ALL.' ? 'All.' : 'Tit. ' + esc(g.key)}</span><span class="t">${esc(g.t ? g.t[1] : '')}<br><span class="badge">${g.key === 'ALL.' ? 'Tabella punti patente' : 'artt. ' + esc(all[0]) + '–' + esc(all[all.length - 1])}</span></span>${ICON.chev}</summary>
     ${g.parts.map(p => `${p.capo || p.sezione ? `<div class="capo-h">${[p.capo && 'Capo ' + p.capo[0] + ' · ' + p.capo[1], p.sezione && 'Sezione ' + p.sezione[0] + ' · ' + p.sezione[1]].filter(Boolean).map(esc).join('<br>')}</div>` : ''}
-      ${p.articoli.map(n => `<a class="art-row" href="#/art/${n}"><span class="an">Art. ${esc(n)}</span><span class="ar">${esc(DATA.cds.articoli[n].r)}</span></a>`).join('')}`).join('')}
+      ${p.articoli.map(n => `<a class="art-row" href="#/art/${n}"><span class="an">${n === 'tabella-punti' ? 'Tab.' : 'Art. ' + esc(n)}</span><span class="ar">${esc(DATA.cds.articoli[n].r)}</span></a>`).join('')}`).join('')}
     </details>`;
   }).join('')}`;
   view.querySelectorAll('details.titolo').forEach(d => d.addEventListener('toggle', () => { if (d.open) { store.set('openTit', d.dataset.k); view.querySelectorAll('details.titolo').forEach(o => o !== d && (o.open = false)); } }));
