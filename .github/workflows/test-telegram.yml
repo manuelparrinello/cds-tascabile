@@ -1,0 +1,19 @@
+name: Test Telegram
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Invia messaggio di prova
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          test -n "$TOKEN" || { echo "Secret TELEGRAM_BOT_TOKEN mancante"; exit 1; }
+          test -n "$CHAT" || { echo "Secret TELEGRAM_CHAT_ID mancante"; exit 1; }
+          R=$(curl -s -X POST "https://api.telegram.org/bot$TOKEN/sendMessage" \
+            --data-urlencode "chat_id=$CHAT" --data-urlencode "parse_mode=HTML" \
+            --data-urlencode "text=✅ <b>CdS Tascabile collegato</b>
+          Da ora ti avviso qui quando escono nuove ordinanze sulla circolazione all'albo di Marsala.
+          App: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/")
+          echo "$R" | grep -q '"ok":true' && echo "Inviato" || { echo "Errore Telegram: $(echo "$R" | sed 's/"chat":.*//')"; exit 1; }
