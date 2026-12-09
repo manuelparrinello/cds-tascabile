@@ -2035,6 +2035,547 @@
       "accessorie": "Sospensione della patente da 1 a 3 anni",
       "verbale": "Alla guida del veicolo sopra indicato, coinvolto in un incidente stradale con danni alle persone avvenuto in via ___, non ottemperava all'obbligo di fermarsi.",
       "note": "Notizia di reato. Arresto in flagranza: leggi il c. 6."
+    },
+    {
+      "id": "mono-casco",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino: conducente senza casco",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "casco",
+        "senza casco"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-novies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ senza indossare il casco protettivo conforme alle norme UNI EN 1078 o UNI EN 1080.",
+      "note": "Il casco è obbligatorio per tutti i conducenti di monopattino, a qualsiasi età. Le violazioni dei commi da 75-sexies a 75-quaterdecies sono tutte sanzionate dal comma 75-duodevicies (da € 50 a € 250). Per quanto non previsto da queste norme, il monopattino è equiparato al velocipede (c. 75-quinquies)."
+    },
+    {
+      "id": "mono-marciapiede",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino: circolazione sul marciapiede",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "marciapiede",
+        "sul marciapiede"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-undecies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ sul marciapiede di via ___.",
+      "note": "Sul marciapiede il monopattino si può solo condurre a mano. Per la sosta sul marciapiede usa la scheda dedicata."
+    },
+    {
+      "id": "mono-contromano",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino: circolazione contromano",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "contromano",
+        "senso vietato"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-undecies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ contromano in via ___."
+    },
+    {
+      "id": "mono-trasporto",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino: trasporto di persone, oggetti o animali, traino",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "passeggero",
+        "due persone",
+        "trasporto",
+        "traino",
+        "farsi trainare",
+        "animali",
+        "in due"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-decies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Alla guida del monopattino elettrico ___ trasportava ___ (altra persona / oggetti / animali) ovvero si faceva trainare da altro veicolo."
+    },
+    {
+      "id": "mono-velocita",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino: velocità oltre 20 km/h (6 km/h nelle aree pedonali)",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "velocita",
+        "20 km/h",
+        "6 km/h",
+        "area pedonale",
+        "eccesso di velocita"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-quaterdecies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ alla velocità di ___ km/h, superiore al limite di ___ km/h (20 km/h; 6 km/h nelle aree pedonali)."
+    },
+    {
+      "id": "mono-strade-vietate",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino su strade con limite superiore a 50 km/h o extraurbane",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "strada extraurbana",
+        "limite 50",
+        "fuori citta",
+        "superstrada"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-terdecies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ su ___ (strada extraurbana / strada urbana con limite di velocità superiore a 50 km/h), ove la circolazione dei monopattini non è consentita.",
+      "note": "I monopattini possono circolare solo su strade urbane con limite non superiore a 50 km/h."
+    },
+    {
+      "id": "mono-luci",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino senza luci di notte o con scarsa visibilità",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "luci",
+        "fari",
+        "di notte",
+        "buio",
+        "catadiottri",
+        "luce"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-sexies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ dopo il tramonto (ovvero in condizioni di scarsa visibilità) privo di luce anteriore bianca o gialla e/o posteriore rossa accese e funzionanti.",
+      "note": "Da mezz'ora dopo il tramonto e di giorno con scarsa visibilità servono luce anteriore bianca o gialla fissa e luce posteriore rossa fissa, accese. Obbligatori anche i catadiottri rossi posteriori."
+    },
+    {
+      "id": "mono-giubbotto",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino di notte senza giubbotto o bretelle retroriflettenti",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "giubbotto",
+        "gilet",
+        "bretelle",
+        "catarifrangente",
+        "retroriflettente",
+        "di notte"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-septies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ dopo il tramonto senza indossare il giubbotto o le bretelle retroriflettenti ad alta visibilità."
+    },
+    {
+      "id": "mono-minore-14",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino condotto da minore di 14 anni",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "minore",
+        "minorenne",
+        "bambino",
+        "ragazzo",
+        "eta",
+        "14 anni"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-octies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Il minore ___, di anni ___, conduceva il monopattino elettrico ___ pur non avendo compiuto il quattordicesimo anno di età.",
+      "note": "Il minore di 14 anni non è imputabile: della violazione risponde chi era tenuto alla sua sorveglianza (art. 2 L. 689/1981)."
+    },
+    {
+      "id": "mono-mani",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino condotto senza entrambe le mani sul manubrio",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "mani",
+        "una mano",
+        "manubrio",
+        "cellulare",
+        "telefono"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-duodecies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-duodevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 50,
+        "max": 250
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Conduceva il monopattino elettrico ___ senza reggere il manubrio con entrambe le mani (___).",
+      "note": "Vale anche per chi usa il telefono in mano mentre guida il monopattino. Unica eccezione: segnalare la svolta con il braccio sui monopattini senza frecce."
+    },
+    {
+      "id": "mono-contrassegno",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino senza contrassegno identificativo (targhino) o con contrassegno non visibile/alterato",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "contrassegno",
+        "targa",
+        "targhino",
+        "adesivo",
+        "targa monopattino"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-quater",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-vicies-quater",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-undevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 100,
+        "max": 400
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ privo del contrassegno identificativo di cui al comma 75-vicies quater (ovvero con contrassegno non visibile / alterato / contraffatto).",
+      "note": "Obbligatorio dal 17 maggio 2026. Si applica la stessa sanzione se il proprietario non ha comunicato il cambio di residenza o sede (c. 75-undevicies, terzo periodo).",
+      "obbligato": "Trasgressore; in solido il proprietario (art. 196 C.d.S., richiamato dal c. 75-vicies bis)"
+    },
+    {
+      "id": "mono-assicurazione",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino senza assicurazione RC",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "assicurazione",
+        "rca",
+        "polizza",
+        "senza assicurazione"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-quater",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-vicies-quinquies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-undevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 100,
+        "max": 400
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ sprovvisto della copertura assicurativa per la responsabilità civile verso terzi.",
+      "note": "Obbligo operativo dal 16 luglio 2026.",
+      "obbligato": "Trasgressore; in solido il proprietario (art. 196 C.d.S., richiamato dal c. 75-vicies bis)"
+    },
+    {
+      "id": "mono-non-conforme",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino non conforme (potenza, posti a sedere, requisiti) o modificato",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "non conforme",
+        "modificato",
+        "truccato",
+        "sella",
+        "seduta",
+        "potenza",
+        "motore termico",
+        "1 kw"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-quater",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-undevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 200,
+        "max": 800,
+        "riducibile": null,
+        "nota": "Se il monopattino ha motore termico o motore elettrico oltre 1 kW si aggiunge la confisca (c. 75-vicies), e in quel caso non spetta la riduzione del 30%."
+      },
+      "punti": 0,
+      "accessorie": "Confisca del monopattino se ha motore termico o motore elettrico oltre 1 kW (c. 75-vicies)",
+      "verbale": "Circolava alla guida di un monopattino a motore ___ privo dei requisiti di cui al comma 75 (___: es. potenza superiore a 0,50 kW / dotato di sella / privo di marcatura CE).",
+      "note": "Requisiti del c. 75: niente posti a sedere, motore elettrico fino a 0,50 kW, segnalatore acustico, regolatore di velocità, marcatura CE."
+    },
+    {
+      "id": "mono-frecce",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino senza indicatori di svolta e luce di stop",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "monopattino elettrico",
+        "frecce",
+        "indicatori di direzione",
+        "stop",
+        "luce freno",
+        "indicatori di svolta"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-bis",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-undevicies",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 200,
+        "max": 800
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Circolava alla guida del monopattino elettrico ___ privo degli indicatori luminosi di svolta e di freno su entrambe le ruote.",
+      "note": "Obbligatori per i monopattini venduti dal 30 settembre 2022; quelli più vecchi dovevano adeguarsi entro il 1° gennaio 2024."
+    },
+    {
+      "id": "mono-sosta-marciapiede",
+      "categoria": "Monopattini",
+      "titolo": "Monopattino in sosta sul marciapiede",
+      "keywords": [
+        "monopattino",
+        "monopattini",
+        "sosta",
+        "parcheggiato",
+        "marciapiede",
+        "sharing"
+      ],
+      "norme": [
+        {
+          "art": "L160",
+          "c": "75-quinquiesdecies",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "L160",
+          "c": "75-vicies-semel",
+          "ruolo": "rif"
+        },
+        {
+          "art": "158",
+          "c": "5",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 41,
+        "max": 168,
+        "nota": "Importo previsto dall'art. 158 c. 5 C.d.S. per ciclomotori e motoveicoli, come stabilisce il c. 75-vicies semel."
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Lasciava in sosta il monopattino elettrico ___ sul marciapiede di via ___, fuori dalle aree di sosta individuate dal Comune.",
+      "note": "La sosta è consentita negli stalli per velocipedi, ciclomotori e motoveicoli e nelle aree individuate dal Comune con ordinanza, anche sul marciapiede. Per i monopattini in sharing verifica anche le regole della delibera comunale (c. 75-ter)."
     }
   ],
   "concorsi": [
