@@ -21,7 +21,9 @@ jobs:
           curl -sSL -A "$UA" -c jar -b jar "https://www.normattiva.it/do/atto/caricaAKN?dataGU=19920518&codiceRedaz=092G0306&dataVigenza=$OGGI" -o cds_akn.xml
           ls -l cds_akn.xml; head -c 300 cds_akn.xml; echo
           grep -q "<akomaNtoso" cds_akn.xml
+          curl -sSL -A "$UA" -c jar -b jar "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-12-27;160" -o /dev/null
           curl -sSL -A "$UA" -c jar -b jar "https://www.normattiva.it/do/atto/caricaAKN?dataGU=20191230&codiceRedaz=19G00165&dataVigenza=$OGGI" -o l160_akn.xml
+          ls -l l160_akn.xml; head -c 200 l160_akn.xml; echo
           grep -q "<akomaNtoso" l160_akn.xml
       - name: Converti
         run: |
