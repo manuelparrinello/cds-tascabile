@@ -1,5 +1,5 @@
 // Service worker: app shell in cache, dati aggiornati in background (stale-while-revalidate)
-const V = 'cds-v7';
+const V = 'cds-v8';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'data/cds.json', 'data/prontuario.json', 'data/sinonimi.json', 'data/ordinanze.json', 'data/auto.json', 'data/altre-norme.json'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });

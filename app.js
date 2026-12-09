@@ -42,7 +42,7 @@ function cit(norme) {
     const suf = !allCds && !EXTRA[g.art] ? ' C.d.S.' : '';
     if (!g.c.length) return artName(g.art) + suf;
     const anyLett = g.c.some(c => c.lett);
-    const items = g.c.map((c, i) => (anyLett || i === 0 ? 'c. ' : '') + c.c + (c.lett ? ' lett. ' + c.lett + ')' : '') + (c.num ? ' n. ' + c.num + ')' : ''));
+    const items = g.c.map((c, i) => (anyLett || i === 0 ? 'c. ' : '') + cLab(c.c) + (c.lett ? ' lett. ' + c.lett + ')' : '') + (c.num ? ' n. ' + c.num + ')' : ''));
     return artName(g.art) + ' ' + join(items) + suf;
   });
   return join(parts) + (allCds ? ' C.d.S.' : '');
@@ -71,6 +71,7 @@ function catOfArt(art) {
 const ridotto = imp => imp && imp.riducibile !== false && imp.riducibile !== null ? Math.round(imp.min * 70) / 100 : null;
 
 let EXTRA = {};
+const cLab = c => String(c).replace(/(vicies|decies)-(semel|bis|ter|quater|quinquies)$/, '$1 $2');
 const artName = n => EXTRA[n] ? EXTRA[n].sigla : 'art. ' + n;
 const ArtName = n => EXTRA[n] ? EXTRA[n].sigla : 'Art. ' + n;
 
@@ -373,9 +374,9 @@ function renderResults(q) {
     return h;
   }
   if (r.conc.length) h += `<div class="section-title">Concorso di violazioni</div><div class="list">${r.conc.map(concItem).join('')}</div>`;
-  if (r.extra) h += `<a class="card item jump" href="#/art/${r.extra}" style="margin:8px 0"><div class="grow"><div class="ttl">${esc(EXTRA[r.extra].r)}</div><div class="sub">Testo vigente da Normattiva</div></div>${ICON.chev}</a>`;
   if (r.simili && r.simili.length) h += `<div class="section-title">Infrazioni simili</div><div class="list">${r.simili.map(infItem).join('')}</div>`;
   if (r.inf.length) h += `<div class="section-title">Infrazioni · ${r.inf.length}</div><div class="list">${r.inf.slice(0, 12).map(infItem).join('')}</div>`;
+  if (r.extra) h += `<a class="card item jump" href="#/art/${r.extra}" style="margin:8px 0"><div class="grow"><div class="ttl">${esc(EXTRA[r.extra].r)}</div><div class="sub">Testo vigente da Normattiva</div></div>${ICON.chev}</a>`;
   if (r.auto && r.auto.length) h += `<div class="section-title">Altre violazioni dal testo del Codice · ${r.auto.length}</div><div class="list">${r.auto.slice(0, 25).map(infItem).join('')}</div>${r.auto.length > 25 ? '<p class="hint">Aggiungi una parola per restringere la ricerca.</p>' : ''}`;
   if (r.arts.length) {
     h += `<div class="section-title">Articoli · ${r.arts.length}</div><div class="list">` + r.arts.slice(0, 40).map(({ x, best }) => {
@@ -396,7 +397,7 @@ function viewArticle(num, comma, params) {
   const x = IDX.arts[i], a = x.a, s = x.s;
   setTitle(num === 'tabella-punti' ? 'Tabella punti' : EXTRA[num] ? 'Monopattini' : 'Art. ' + num, true);
   const q = params.get('q'); const groups = q ? expandTerms(q) : null;
-  const crumbs = [s.titolo && `Titolo ${s.titolo[0]} · ${s.titolo[1]}`, s.capo && `Capo ${s.capo[0]} · ${s.capo[1]}`, s.sezione && `Sez. ${s.sezione[0]} · ${s.sezione[1]}`].filter(Boolean).map(esc).join('<br>');
+  const crumbs = [s.titolo && (/^(ALT|ALL\.)$/.test(s.titolo[0]) ? s.titolo[1] : `Titolo ${s.titolo[0]} · ${s.titolo[1]}`), s.capo && `Capo ${s.capo[0]} · ${s.capo[1]}`, s.sezione && `Sez. ${s.sezione[0]} · ${s.sezione[1]}`].filter(Boolean).map(esc).join('<br>');
   const fav = isFav('art:' + num);
   const infs = [...(IDX.infByArt[num] || [])];
   const prev = IDX.arts[i - 1], next = IDX.arts[i + 1];
@@ -414,7 +415,7 @@ function viewArticle(num, comma, params) {
     let t = linkify(esc(c.t), num); if (groups) t = highlight(t, groups);
     const linked = c.n ? [...(IDX.infByComma[num + '/' + c.n] || [])] : [];
     const chips = linked.length ? `<div class="cinf">${linked.map(f => `<a href="#/inf/${f.id}" style="${catStyle(f.categoria)}">${esc(f.titolo)}</a>`).join('')}</div>` : '';
-    return `<div class="comma${abr ? ' abr' : ''}" id="c-${esc(c.n)}" data-n="${esc(c.n)}">${c.n ? `<span class="cn">${esc(c.n)}</span>` : ''}<span class="tx">${t}</span>${chips}</div>`;
+    return `<div class="comma${abr ? ' abr' : ''}" id="c-${esc(c.n)}" data-n="${esc(c.n)}">${c.n ? `<span class="cn">${esc(cLab(c.n))}</span>` : ''}<span class="tx">${t}</span>${chips}</div>`;
   }).join('')}</div>
   ${infs.length ? `<div class="section-title" id="inf-coll">Infrazioni collegate</div><div class="list">${infs.map(infItem).join('')}</div>` : ''}
   <div class="pager">
@@ -480,7 +481,7 @@ function viewInf(id) {
     const ct = commaText(n.art, n.c);
     const t = ct && ct.cm ? ct.cm.t.replace(/\n/g, ' ') : '';
     return `<a class="norma" href="#/art/${n.art}${n.c ? '/' + n.c : ''}"><span class="role">${ROLE[n.ruolo] || n.ruolo}</span>
-      <span class="grow"><span class="ref">${esc(ArtName(n.art))}${n.c ? ' c. ' + esc(n.c) : ''}${n.lett ? ' lett. ' + esc(n.lett) + ')' : ''}</span>
+      <span class="grow"><span class="ref">${esc(ArtName(n.art))}${n.c ? ' c. ' + esc(cLab(n.c)) : ''}${n.lett ? ' lett. ' + esc(n.lett) + ')' : ''}</span>
       ${t ? `<div class="rtxt">${esc(t.slice(0, 150))}${t.length > 150 ? '…' : ''}</div>` : ''}</span></a>`;
   }).join('')}</div>
   ${f.verbale ? `<div class="section-title">Formula per il verbale</div>
