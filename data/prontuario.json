@@ -1582,6 +1582,101 @@
       "note": "Restituzione del veicolo: pagamento in misura ridotta, polizza di almeno 6 mesi e spese di custodia (c. 4)."
     },
     {
+      "id": "alt-non-ottemperato",
+      "categoria": "Documenti e veicolo",
+      "titolo": "Non si ferma all'invito (alt) dell'agente",
+      "keywords": [
+        "alt",
+        "paletta",
+        "non si ferma",
+        "invito a fermarsi",
+        "fermo",
+        "posto di controllo"
+      ],
+      "norme": [
+        {
+          "art": "192",
+          "c": "1",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "192",
+          "c": "6-bis",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 200,
+        "max": 600
+      },
+      "punti": 0,
+      "accessorie": "Sospensione della patente da 15 a 30 giorni in caso di recidiva nel biennio",
+      "verbale": "Alla guida del veicolo sopra indicato non ottemperava all'invito a fermarsi intimato dall'agente in uniforme mediante ___ (paletta / segnale manuale), proseguendo la marcia.",
+      "note": "Se fugge in modo da mettere in pericolo l'incolumità altrui è reato (art. 192 c. 7-bis): reclusione da 6 mesi a 5 anni, sospensione della patente e confisca del veicolo. Ai posti di blocco di polizia giudiziaria o pubblica sicurezza vale il c. 7 (da € 1.500 a € 6.000)."
+    },
+    {
+      "id": "rifiuto-esibire-documenti",
+      "categoria": "Documenti e veicolo",
+      "titolo": "Rifiuto di esibire patente o documenti di circolazione",
+      "keywords": [
+        "rifiuta",
+        "esibire",
+        "non mostra",
+        "documenti",
+        "patente",
+        "libretto",
+        "rifiuto"
+      ],
+      "norme": [
+        {
+          "art": "192",
+          "c": "2",
+          "ruolo": "precetto"
+        },
+        {
+          "art": "192",
+          "c": "6",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 100,
+        "max": 400
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "verbale": "Il conducente del veicolo sopra indicato, richiesto dall'agente, rifiutava di esibire ___ (patente di guida / documento di circolazione).",
+      "note": "Se i documenti non li ha con sé, la violazione è un'altra: art. 180 c. 1 e 7, con invito a presentarli. Se rifiuta di dare le proprie generalità: art. 651 c.p."
+    },
+    {
+      "id": "guida-patente-sospesa",
+      "categoria": "Documenti e veicolo",
+      "titolo": "Guida durante la sospensione della patente",
+      "keywords": [
+        "patente sospesa",
+        "sospensione",
+        "guida con patente sospesa",
+        "patente ritirata"
+      ],
+      "norme": [
+        {
+          "art": "218",
+          "c": "6",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 2046,
+        "max": 8186,
+        "riducibile": null,
+        "nota": "Si applicano anche la revoca della patente e il fermo del veicolo per 3 mesi: verifica con il Comando come trattare il pagamento in misura ridotta."
+      },
+      "punti": 0,
+      "accessorie": "Revoca della patente; fermo amministrativo del veicolo per 3 mesi",
+      "verbale": "Circolava alla guida del veicolo sopra indicato durante il periodo di sospensione della validità della patente di guida n. ___, disposta con provvedimento ___ del ___.",
+      "note": "Vale anche per chi guida fuori dai limiti del permesso di guida concesso dal prefetto (art. 218 c. 2)."
+    },
+    {
       "id": "documenti-non-al-seguito",
       "categoria": "Documenti e veicolo",
       "titolo": "Patente o documenti di circolazione non al seguito",

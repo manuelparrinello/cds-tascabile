@@ -1,0 +1,1067 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-10",
+  "avvertenza": "Procedure generali basate sulle norme citate. Le modalità operative (moduli, banche dati, depositerie, comunicazioni) seguono le disposizioni del tuo Comando."
+ },
+ "procedure": [
+  {
+   "id": "fermo-veicolo",
+   "titolo": "Fermo e controllo di un veicolo",
+   "sottotitolo": "Dall'alt alla contestazione",
+   "icona": "car",
+   "keywords": [
+    "fermo",
+    "controllo",
+    "posto di controllo",
+    "alt",
+    "paletta",
+    "documenti",
+    "veicolo"
+   ],
+   "passi": [
+    {
+     "titolo": "Ferma il veicolo in sicurezza",
+     "testo": "Scegli un punto con buona visibilità e spazio per accostare senza intralciare la circolazione. L'obbligo di fermarsi vale verso l'agente in uniforme o munito del segnale distintivo.",
+     "rif": [
+      {
+       "art": "192",
+       "c": "1"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Non si ferma all'invito",
+       "allora": "Violazione dell'art. 192 c. 6-bis. Annota targa, ora, luogo e dinamica per la contestazione differita.",
+       "inf": [
+        "alt-non-ottemperato"
+       ]
+      },
+      {
+       "se": "Si dà alla fuga mettendo in pericolo altre persone",
+       "allora": "Reato (art. 192 c. 7-bis): reclusione da 6 mesi a 5 anni, sospensione della patente e confisca del veicolo. Informa subito la centrale.",
+       "rif": [
+        {
+         "art": "192",
+         "c": "7-bis"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Chiedi i documenti e identifica il conducente",
+     "testo": "Patente, documento di circolazione e ogni altro documento che il conducente deve avere con sé.",
+     "rif": [
+      {
+       "art": "192",
+       "c": "2"
+      },
+      {
+       "art": "180",
+       "c": "1"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Non ha i documenti con sé",
+       "allora": "Contesta l'art. 180 c. 7 e rilascia l'invito a presentarli entro il termine indicato (c. 8).",
+       "inf": [
+        "documenti-non-al-seguito",
+        "invito-non-ottemperato"
+       ]
+      },
+      {
+       "se": "Si rifiuta di esibirli",
+       "allora": "Violazione dell'art. 192 c. 6.",
+       "inf": [
+        "rifiuto-esibire-documenti"
+       ]
+      },
+      {
+       "se": "Rifiuta di dare le generalità o non è identificabile",
+       "allora": "Rifiuto di indicazioni sulla propria identità (art. 651 c.p.). È possibile l'accompagnamento in ufficio per l'identificazione (art. 349 c. 4 c.p.p.)."
+      }
+     ]
+    },
+    {
+     "titolo": "Verifica patente, revisione e assicurazione",
+     "testo": "Controlla nelle banche dati in uso al Comando: validità della patente, revisione del veicolo, copertura assicurativa, intestazione.",
+     "rif": [
+      {
+       "art": "126",
+       "c": "11"
+      },
+      {
+       "art": "80",
+       "c": "14"
+      },
+      {
+       "art": "193",
+       "c": "2"
+      },
+      {
+       "art": "94",
+       "c": "3"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Patente scaduta",
+       "allora": "Art. 126 c. 11, con ritiro della patente.",
+       "inf": [
+        "patente-scaduta"
+       ]
+      },
+      {
+       "se": "Patente sospesa",
+       "allora": "Art. 218 c. 6: revoca della patente e fermo del veicolo per 3 mesi.",
+       "inf": [
+        "guida-patente-sospesa"
+       ]
+      },
+      {
+       "se": "Patente mai conseguita",
+       "allora": "Art. 116 c. 15, con fermo del veicolo. Contesta anche a chi ha affidato il veicolo (c. 14).",
+       "inf": [
+        "guida-senza-patente",
+        "affidamento-senza-patente"
+       ],
+       "conc": "concorso-senza-patente"
+      },
+      {
+       "se": "Revisione scaduta",
+       "allora": "Art. 80 c. 14: annota sul documento di circolazione la sospensione dalla circolazione fino alla revisione.",
+       "inf": [
+        "revisione"
+       ]
+      },
+      {
+       "se": "Senza assicurazione",
+       "allora": "Art. 193: la circolazione va fatta cessare subito e il veicolo va sequestrato e depositato in luogo non soggetto a pubblico passaggio (c. 4).",
+       "inf": [
+        "assicurazione"
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Controlla veicolo e conducente",
+     "testo": "Puoi ispezionare il veicolo per verificare caratteristiche ed equipaggiamento. Se luci o pneumatici sono così difettosi da creare grave pericolo, puoi ordinare di non proseguire la marcia.",
+     "rif": [
+      {
+       "art": "192",
+       "c": "3"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Cinture, casco o cellulare",
+       "allora": "Usa le schede specifiche.",
+       "inf": [
+        "cinture",
+        "casco",
+        "cellulare"
+       ]
+      },
+      {
+       "se": "Targa non leggibile",
+       "allora": "Art. 102 c. 7.",
+       "inf": [
+        "targa-illeggibile"
+       ]
+      },
+      {
+       "se": "Sintomi di alcol o droga",
+       "allora": "Passa alla procedura dedicata.",
+       "proc": "ebbrezza"
+      }
+     ]
+    },
+    {
+     "titolo": "Contesta le violazioni",
+     "testo": "La violazione va contestata subito, quando è possibile, al trasgressore e all'obbligato in solido. Nel verbale vanno inserite le dichiarazioni che gli interessati chiedono di far mettere. Se non è possibile contestare subito, il verbale va notificato entro 90 giorni indicando il motivo.",
+     "rif": [
+      {
+       "art": "200",
+       "c": "1"
+      },
+      {
+       "art": "200",
+       "c": "2"
+      },
+      {
+       "art": "201",
+       "c": "1"
+      },
+      {
+       "art": "202",
+       "c": "1"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Veicolo con targa estera",
+       "allora": "Il trasgressore può pagare subito nelle mani dell'agente. Se non lo fa, deve versare una cauzione pari a metà del massimo; senza cauzione scatta il fermo del veicolo per non più di 60 giorni.",
+       "rif": [
+        {
+         "art": "207",
+         "c": "1"
+        },
+        {
+         "art": "207",
+         "c": "2"
+        },
+        {
+         "art": "207",
+         "c": "3"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Applica le misure sul posto",
+     "testo": "Sospensione della patente: ritiro immediato e invio alla prefettura entro 5 giorni (illeciti amministrativi), o entro 10 giorni con il rapporto (reati). Sequestro: il proprietario o il conducente viene nominato custode. Fermo: il veicolo va custodito in luogo non soggetto a pubblico passaggio, con il sigillo.",
+     "rif": [
+      {
+       "art": "218",
+       "c": "1"
+      },
+      {
+       "art": "218",
+       "c": "2"
+      },
+      {
+       "art": "223",
+       "c": "1"
+      },
+      {
+       "art": "213",
+       "c": "2"
+      },
+      {
+       "art": "214",
+       "c": "1"
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di contestazione",
+     "rif": [
+      {
+       "art": "200",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Invito a presentare i documenti",
+     "quando": "documenti non al seguito",
+     "rif": [
+      {
+       "art": "180",
+       "c": "8"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di ritiro della patente",
+     "quando": "sospensione o revoca",
+     "rif": [
+      {
+       "art": "218",
+       "c": "1"
+      },
+      {
+       "art": "223",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di sequestro e affidamento in custodia",
+     "quando": "es. veicolo senza assicurazione",
+     "rif": [
+      {
+       "art": "213",
+       "c": "2"
+      },
+      {
+       "art": "193",
+       "c": "4"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di fermo amministrativo",
+     "quando": "es. guida senza patente",
+     "rif": [
+      {
+       "art": "214",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Comunicazione di notizia di reato",
+     "quando": "se emerge un reato",
+     "rif": []
+    }
+   ]
+  },
+  {
+   "id": "controllo-monopattino",
+   "titolo": "Controllo di un monopattino elettrico",
+   "sottotitolo": "Conducente, mezzo, contrassegno, assicurazione",
+   "icona": "scooter",
+   "keywords": [
+    "monopattino",
+    "monopattini",
+    "controllo monopattino",
+    "sharing",
+    "targhino"
+   ],
+   "passi": [
+    {
+     "titolo": "Ferma il conducente",
+     "testo": "Ai monopattini in circolazione si applicano le procedure sanzionatorie del Codice (titolo VI). L'obbligo di fermarsi all'invito vale come per tutti gli utenti della strada.",
+     "rif": [
+      {
+       "art": "L160",
+       "c": "75-vicies-bis"
+      },
+      {
+       "art": "192",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "titolo": "Controlla il conducente",
+     "testo": "Età minima 14 anni; casco obbligatorio per tutti; di notte giubbotto o bretelle retroriflettenti; entrambe le mani sul manubrio; niente passeggeri, oggetti, animali o traino.",
+     "rif": [
+      {
+       "art": "L160",
+       "c": "75-octies"
+      },
+      {
+       "art": "L160",
+       "c": "75-novies"
+      },
+      {
+       "art": "L160",
+       "c": "75-septies"
+      },
+      {
+       "art": "L160",
+       "c": "75-duodecies"
+      },
+      {
+       "art": "L160",
+       "c": "75-decies"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Ha meno di 14 anni",
+       "allora": "Il minore non risponde: la sanzione va a chi era tenuto alla sorveglianza (art. 2 L. 689/1981).",
+       "inf": [
+        "mono-minore-14"
+       ]
+      },
+      {
+       "se": "Senza casco",
+       "allora": "C. 75-novies, € 50.",
+       "inf": [
+        "mono-casco"
+       ]
+      },
+      {
+       "se": "In due, con oggetti o animali",
+       "allora": "C. 75-decies, € 50.",
+       "inf": [
+        "mono-trasporto"
+       ]
+      },
+      {
+       "se": "Usa il telefono o guida con una mano",
+       "allora": "C. 75-duodecies, € 50.",
+       "inf": [
+        "mono-mani"
+       ]
+      },
+      {
+       "se": "Di notte senza giubbotto",
+       "allora": "C. 75-septies, € 50.",
+       "inf": [
+        "mono-giubbotto"
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Controlla il mezzo",
+     "testo": "Requisiti: niente posti a sedere, motore elettrico fino a 0,50 kW, segnalatore acustico, regolatore di velocità, marcatura CE; frecce e luce di stop; di notte luci anteriore e posteriore accese e catadiottri.",
+     "rif": [
+      {
+       "art": "L160",
+       "c": "75"
+      },
+      {
+       "art": "L160",
+       "c": "75-bis"
+      },
+      {
+       "art": "L160",
+       "c": "75-sexies"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Non conforme o modificato",
+       "allora": "€ 200–800. Con motore termico o elettrico oltre 1 kW: sequestro ai fini della confisca (art. 213).",
+       "inf": [
+        "mono-non-conforme"
+       ],
+       "rif": [
+        {
+         "art": "L160",
+         "c": "75-vicies"
+        },
+        {
+         "art": "213",
+         "c": "1"
+        }
+       ]
+      },
+      {
+       "se": "Senza frecce o luce di stop",
+       "allora": "€ 200–800.",
+       "inf": [
+        "mono-frecce"
+       ]
+      },
+      {
+       "se": "Senza luci di notte",
+       "allora": "€ 50.",
+       "inf": [
+        "mono-luci"
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Verifica contrassegno e assicurazione",
+     "testo": "Contrassegno identificativo visibile e non alterato (obbligatorio dal 17 maggio 2026) e assicurazione RC (dal 16 luglio 2026).",
+     "rif": [
+      {
+       "art": "L160",
+       "c": "75-quater"
+      },
+      {
+       "art": "L160",
+       "c": "75-vicies-quater"
+      },
+      {
+       "art": "L160",
+       "c": "75-vicies-quinquies"
+      },
+      {
+       "art": "L160",
+       "c": "75-undevicies"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Senza contrassegno o con contrassegno non visibile/alterato",
+       "allora": "€ 100–400.",
+       "inf": [
+        "mono-contrassegno"
+       ]
+      },
+      {
+       "se": "Senza assicurazione",
+       "allora": "€ 100–400.",
+       "inf": [
+        "mono-assicurazione"
+       ]
+      },
+      {
+       "se": "Monopattino in sharing",
+       "allora": "La copertura assicurativa del servizio è a carico del gestore, secondo la delibera comunale (c. 75-ter). Il proprietario, obbligato in solido, è il gestore.",
+       "rif": [
+        {
+         "art": "L160",
+         "c": "75-ter"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Valuta dove e come circolava",
+     "testo": "Vietati marciapiedi (solo conduzione a mano) e contromano; ammesse solo strade urbane con limite fino a 50 km/h; velocità massima 20 km/h, 6 km/h nelle aree pedonali; vietata la sosta sul marciapiede fuori dalle aree autorizzate.",
+     "rif": [
+      {
+       "art": "L160",
+       "c": "75-undecies"
+      },
+      {
+       "art": "L160",
+       "c": "75-terdecies"
+      },
+      {
+       "art": "L160",
+       "c": "75-quaterdecies"
+      },
+      {
+       "art": "L160",
+       "c": "75-quinquiesdecies"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Sul marciapiede o contromano",
+       "allora": "€ 50.",
+       "inf": [
+        "mono-marciapiede",
+        "mono-contromano"
+       ]
+      },
+      {
+       "se": "Su strada extraurbana o con limite oltre 50 km/h",
+       "allora": "€ 50.",
+       "inf": [
+        "mono-strade-vietate"
+       ]
+      },
+      {
+       "se": "Lasciato in sosta sul marciapiede",
+       "allora": "€ 41 (art. 158 c. 5 per ciclomotori).",
+       "inf": [
+        "mono-sosta-marciapiede"
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Sintomi di alcol o droga",
+     "testo": "Gli artt. 186 e 187 si applicano a chiunque guidi un veicolo. Il monopattino, per quanto non regolato dalla sua legge, è equiparato al velocipede.",
+     "rif": [
+      {
+       "art": "L160",
+       "c": "75-quinquies"
+      },
+      {
+       "art": "186",
+       "c": "2"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Sintomi evidenti",
+       "allora": "Segui la procedura ebbrezza.",
+       "proc": "ebbrezza"
+      }
+     ]
+    },
+    {
+     "titolo": "Contesta",
+     "testo": "Verbale di contestazione immediata con le stesse regole del Codice. Per i mezzi in sharing indica anche l'identificativo del monopattino e il gestore.",
+     "rif": [
+      {
+       "art": "200",
+       "c": "1"
+      },
+      {
+       "art": "196",
+       "c": "1"
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di contestazione",
+     "rif": [
+      {
+       "art": "200",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di sequestro",
+     "quando": "monopattino con motore termico o oltre 1 kW",
+     "rif": [
+      {
+       "art": "213",
+       "c": "1"
+      },
+      {
+       "art": "L160",
+       "c": "75-vicies"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale a carico di chi esercita la sorveglianza",
+     "quando": "conducente minore di 14 anni"
+    }
+   ]
+  },
+  {
+   "id": "incidente-stradale",
+   "titolo": "Incidente stradale",
+   "sottotitolo": "Solo danni, feriti, vittime, fuga",
+   "icona": "crash",
+   "keywords": [
+    "incidente",
+    "sinistro",
+    "scontro",
+    "tamponamento",
+    "feriti",
+    "rilievi",
+    "fuga",
+    "omissione di soccorso",
+    "constatazione amichevole"
+   ],
+   "passi": [
+    {
+     "titolo": "Metti in sicurezza la zona",
+     "testo": "Segnala l'area, chiama il 118 se ci sono feriti e i Vigili del fuoco se servono. Le persone coinvolte devono fermarsi, prestare assistenza ai feriti, salvaguardare la sicurezza della circolazione e, per quanto possibile, non modificare lo stato dei luoghi.",
+     "rif": [
+      {
+       "art": "11",
+       "c": "1"
+      },
+      {
+       "art": "189",
+       "c": "1"
+      },
+      {
+       "art": "189",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "titolo": "Stabilisci la gravità",
+     "testo": "Le conseguenze dell'incidente decidono cosa fare dopo.",
+     "bivi": [
+      {
+       "se": "Solo danni alle cose",
+       "allora": "Fai rimuovere subito ogni intralcio alla circolazione. I conducenti devono scambiarsi generalità e dati utili al risarcimento (es. constatazione amichevole). Rileva e contesta le eventuali violazioni.",
+       "rif": [
+        {
+         "art": "189",
+         "c": "3"
+        },
+        {
+         "art": "189",
+         "c": "4"
+        }
+       ]
+      },
+      {
+       "se": "Feriti con lesioni gravi o gravissime",
+       "allora": "Lesioni personali stradali (art. 590-bis c.p.), procedibili d'ufficio: comunicazione di notizia di reato e ritiro della patente del responsabile (art. 223 c. 2).",
+       "rif": [
+        {
+         "art": "223",
+         "c": "2"
+        }
+       ]
+      },
+      {
+       "se": "Feriti con lesioni lievi",
+       "allora": "Lesioni personali colpose procedibili a querela della persona offesa (art. 590 c.p.): raccogli i dati e informa le parti."
+      },
+      {
+       "se": "Persona deceduta",
+       "allora": "Omicidio stradale (art. 589-bis c.p.): informa subito il PM, preserva lo stato dei luoghi, valuta il sequestro dei veicoli (art. 354 c.p.p.) e l'arresto nei casi previsti (artt. 380-381 c.p.p.). Ritiro della patente (art. 223 c. 2).",
+       "rif": [
+        {
+         "art": "223",
+         "c": "2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Esegui i rilievi",
+     "testo": "Posizione dei veicoli e dei corpi, tracce di frenata, detriti, punto d'urto; planimetria e fotografie; condizioni di strada, segnaletica, meteo e illuminazione; testimoni; dati di conducenti, veicoli e assicurazioni."
+    },
+    {
+     "titolo": "Accertamenti su alcol e droghe",
+     "testo": "In caso di incidente puoi sempre sottoporre i conducenti all'etilometro. Per i feriti in cura, l'accertamento lo fa la struttura sanitaria su richiesta della polizia stradale, anche per le droghe.",
+     "rif": [
+      {
+       "art": "186",
+       "c": "4"
+      },
+      {
+       "art": "186",
+       "c": "5"
+      },
+      {
+       "art": "187",
+       "c": "4"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Conducente in stato di ebbrezza che ha provocato l'incidente",
+       "allora": "Sanzioni raddoppiate e fermo del veicolo per 180 giorni (art. 186 c. 2-bis).",
+       "proc": "ebbrezza",
+       "rif": [
+        {
+         "art": "186",
+         "c": "2-bis"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Fuga o mancato soccorso",
+     "testo": "Verifica se qualcuno si è allontanato o non ha prestato assistenza.",
+     "rif": [
+      {
+       "art": "189",
+       "c": "5"
+      },
+      {
+       "art": "189",
+       "c": "6"
+      },
+      {
+       "art": "189",
+       "c": "7"
+      },
+      {
+       "art": "189",
+       "c": "8"
+      },
+      {
+       "art": "189",
+       "c": "8-bis"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Fuga con soli danni alle cose",
+       "allora": "Art. 189 c. 5 (da € 302 a € 1.208).",
+       "inf": [
+        "incidente-fuga-cose"
+       ]
+      },
+      {
+       "se": "Fuga con feriti",
+       "allora": "Reato (c. 6): reclusione da 6 mesi a 3 anni; possibile l'arresto anche fuori dai limiti di pena dell'art. 381 c.p.p.",
+       "inf": [
+        "fuga-lesioni"
+       ]
+      },
+      {
+       "se": "Mancata assistenza ai feriti",
+       "allora": "Reato (c. 7): reclusione da 1 a 3 anni."
+      },
+      {
+       "se": "Il conducente si ferma, presta assistenza e si mette a disposizione",
+       "allora": "Per le lesioni colpose non è soggetto all'arresto in flagranza (c. 8). Chi si presenta entro 24 ore dopo la fuga evita l'arresto previsto dal c. 6 (c. 8-bis)."
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Rapporto di incidente con planimetria e fotografie"
+    },
+    {
+     "nome": "Verbali per le violazioni del Codice accertate",
+     "rif": [
+      {
+       "art": "200",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Comunicazione di notizia di reato",
+     "quando": "lesioni gravi/gravissime, omicidio stradale, fuga, omissione di soccorso"
+    },
+    {
+     "nome": "Verbale di ritiro della patente e invio alla prefettura entro 10 giorni",
+     "quando": "reati con sospensione o revoca",
+     "rif": [
+      {
+       "art": "223",
+       "c": "1"
+      },
+      {
+       "art": "223",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Richiesta di accertamenti alla struttura sanitaria",
+     "quando": "conducenti feriti in cura",
+     "rif": [
+      {
+       "art": "186",
+       "c": "5"
+      },
+      {
+       "art": "187",
+       "c": "4"
+      }
+     ]
+    },
+    {
+     "nome": "Scheda statistica ISTAT dell'incidente",
+     "quando": "incidenti con lesioni a persone"
+    }
+   ]
+  },
+  {
+   "id": "ebbrezza",
+   "titolo": "Guida in stato di ebbrezza o dopo uso di droghe",
+   "sottotitolo": "Accertamenti, esiti, veicolo, atti",
+   "icona": "alcohol",
+   "keywords": [
+    "alcol",
+    "ebbrezza",
+    "etilometro",
+    "alcoltest",
+    "precursore",
+    "droga",
+    "stupefacenti",
+    "drug test",
+    "rifiuto"
+   ],
+   "passi": [
+    {
+     "titolo": "Valuta i presupposti",
+     "testo": "Puoi fare test preliminari non invasivi (precursore). L'etilometro si usa se il test preliminare è positivo, in caso di incidente, o se c'è comunque motivo di ritenere che il conducente sia alterato dall'alcol, anche accompagnandolo al più vicino ufficio.",
+     "rif": [
+      {
+       "art": "186",
+       "c": "3"
+      },
+      {
+       "art": "186",
+       "c": "4"
+      }
+     ]
+    },
+    {
+     "titolo": "Annota i sintomi",
+     "testo": "Alito vinoso, eloquio impastato, difficoltà di equilibrio, occhi lucidi, comportamento. Servono a motivare l'accertamento e vanno riportati negli atti."
+    },
+    {
+     "titolo": "Avvisa della facoltà di farsi assistere da un difensore",
+     "testo": "Prima dell'etilometro avvisa il conducente che può farsi assistere da un difensore di fiducia (art. 114 disp. att. c.p.p.). Se l'avviso manca e la difesa lo eccepisce, l'accertamento può essere dichiarato nullo. Per il test preliminare l'avviso non serve."
+    },
+    {
+     "titolo": "Esegui l'etilometro",
+     "testo": "Strumento omologato e revisionato; due prove a distanza di almeno 5 minuti (art. 379 del Regolamento). Conserva e allega gli scontrini."
+    },
+    {
+     "titolo": "Applica le conseguenze in base al tasso",
+     "testo": "È in stato di ebbrezza chi supera 0,5 g/l.",
+     "rif": [
+      {
+       "art": "186",
+       "c": "6"
+      },
+      {
+       "art": "186",
+       "c": "2"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Neopatentato (primi 3 anni), under 21 o conducente professionale con tasso tra 0 e 0,5 g/l",
+       "allora": "Art. 186-bis c. 2: da € 168 a € 672.",
+       "inf": [
+        "alcol-neopatentati"
+       ]
+      },
+      {
+       "se": "Tra 0,5 e 0,8 g/l",
+       "allora": "Illecito amministrativo: da € 543 a € 2.170, ritiro della patente e invio alla prefettura entro 5 giorni per la sospensione da 3 a 6 mesi.",
+       "inf": [
+        "ebbrezza-lieve"
+       ],
+       "rif": [
+        {
+         "art": "218",
+         "c": "1"
+        },
+        {
+         "art": "218",
+         "c": "2"
+        }
+       ]
+      },
+      {
+       "se": "Tra 0,8 e 1,5 g/l",
+       "allora": "Reato: comunicazione di notizia di reato, ritiro della patente e invio alla prefettura entro 10 giorni.",
+       "inf": [
+        "ebbrezza-media"
+       ],
+       "rif": [
+        {
+         "art": "223",
+         "c": "1"
+        }
+       ]
+      },
+      {
+       "se": "Oltre 1,5 g/l",
+       "allora": "Reato: anche sequestro del veicolo ai fini della confisca, salvo che appartenga a persona estranea al reato. Il prefetto sospende la patente in via cautelare.",
+       "inf": [
+        "ebbrezza-grave"
+       ],
+       "rif": [
+        {
+         "art": "224-ter",
+         "c": "1"
+        },
+        {
+         "art": "186",
+         "c": "9"
+        }
+       ]
+      },
+      {
+       "se": "Ha provocato un incidente",
+       "allora": "Sanzioni raddoppiate e fermo del veicolo per 180 giorni.",
+       "rif": [
+        {
+         "art": "186",
+         "c": "2-bis"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Se rifiuta l'accertamento",
+     "testo": "Il rifiuto è reato, punito con le stesse pene del tasso oltre 1,5 g/l, con sospensione della patente da 6 mesi a 2 anni e confisca del veicolo.",
+     "rif": [
+      {
+       "art": "186",
+       "c": "7"
+      },
+      {
+       "art": "187",
+       "c": "8"
+      }
+     ],
+     "inf": [
+      "rifiuto-alcoltest"
+     ]
+    },
+    {
+     "titolo": "Sistema il veicolo",
+     "testo": "Se non è disposto il sequestro, il veicolo può essere guidato da un'altra persona idonea. Altrimenti va fatto trasportare nel luogo indicato dall'interessato o alla più vicina autorimessa.",
+     "rif": [
+      {
+       "art": "186",
+       "c": "2-quinquies"
+      },
+      {
+       "art": "187",
+       "c": "5-bis"
+      }
+     ]
+    },
+    {
+     "titolo": "Sospetto uso di droghe",
+     "testo": "Test preliminari non invasivi; poi prelievo di fluido del cavo orale. Se il prelievo non è possibile o il conducente lo rifiuta, va accompagnato presso una struttura sanitaria per gli accertamenti.",
+     "rif": [
+      {
+       "art": "187",
+       "c": "2"
+      },
+      {
+       "art": "187",
+       "c": "2-bis"
+      },
+      {
+       "art": "187",
+       "c": "3"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Esito positivo",
+       "allora": "Reato (art. 187 c. 1): ammenda da € 1.500 a € 6.000, arresto da 6 mesi a 1 anno, sospensione della patente da 1 a 2 anni.",
+       "inf": [
+        "stupefacenti"
+       ]
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di accertamento con gli scontrini dell'etilometro"
+    },
+    {
+     "nome": "Verbale di contestazione",
+     "quando": "tasso tra 0,5 e 0,8 g/l o neopatentati",
+     "rif": [
+      {
+       "art": "200",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Comunicazione di notizia di reato, con identificazione, nomina del difensore ed elezione di domicilio",
+     "quando": "tasso oltre 0,8 g/l, droghe, rifiuto"
+    },
+    {
+     "nome": "Verbale di ritiro della patente",
+     "rif": [
+      {
+       "art": "218",
+       "c": "1"
+      },
+      {
+       "art": "223",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di sequestro del veicolo",
+     "quando": "tasso oltre 1,5 g/l o rifiuto",
+     "rif": [
+      {
+       "art": "224-ter",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di affidamento del veicolo",
+     "quando": "veicolo affidato ad altra persona o portato in autorimessa",
+     "rif": [
+      {
+       "art": "186",
+       "c": "2-quinquies"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

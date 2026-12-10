@@ -3,7 +3,7 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view');
-const DATA = { cds: null, inf: [], conc: [], auto: [], sin: {}, ord: { meta: {}, ordinanze: [] } };
+const DATA = { cds: null, inf: [], conc: [], auto: [], proc: [], sin: {}, ord: { meta: {}, ordinanze: [] } };
 const IDX = { arts: [], byNum: {}, infByArt: {} };
 
 /* ---------------- utilità ---------------- */
@@ -81,11 +81,12 @@ async function loadJSON(url, fallback) {
   catch { return fallback; }
 }
 async function loadAll() {
-  const [cds, inf, sin, ord, auto, extra] = await Promise.all([
+  const [cds, inf, sin, ord, auto, extra, proc] = await Promise.all([
     loadJSON('data/cds.json', null), loadJSON('data/prontuario.json', { infrazioni: [] }),
     loadJSON('data/sinonimi.json', {}), loadJSON('data/ordinanze.json', { meta: {}, ordinanze: [] }),
-    loadJSON('data/auto.json', { schede: [] }), loadJSON('data/altre-norme.json', { norme: {} })
+    loadJSON('data/auto.json', { schede: [] }), loadJSON('data/altre-norme.json', { norme: {} }), loadJSON('data/procedure.json', { procedure: [] })
   ]);
+  DATA.proc = proc.procedure || []; DATA.procMeta = proc.meta || {};
   EXTRA = extra.norme || {};
   if (cds) for (const [k, a] of Object.entries(EXTRA)) {
     cds.articoli[k] = a; cds.ordine.push(k);
@@ -224,6 +225,7 @@ function search(q) {
       .filter(x => Math.floor(x.s) >= Math.max(1, groups.length - 1)).sort((a, b) => b.s - a.s).slice(0, 10).map(x => x.f);
   }
   res.conc = DATA.conc.filter(k => groups.every(g => hit(k._n, g)));
+  res.proc = DATA.proc.filter(p => groups.every(g => hit(norm([p.titolo, p.sottotitolo, (p.keywords || []).join(' ')].join(' ')), g)));
   // articoli
   for (const x of IDX.arts) {
     let s = 0, best = -1, bestS = 0;
@@ -345,7 +347,7 @@ function viewSearch(params) {
 function renderResults(q) {
   if (!q.trim()) {
     const rec = store.get('recent', []);
-    return `<div class="section-title">Ricerche rapide</div>
+    return `${DATA.proc.length ? `<div class="section-title">Procedure</div><div class="list" style="margin-bottom:6px">${DATA.proc.map(procItem).join('')}</div>` : ''}<div class="section-title">Ricerche rapide</div>
       <div class="chips">${CHIPS.map(c => `<button class="chip" data-q="${esc(c)}">${esc(c)}</button>`).join('')}</div>
       ${rec.length ? `<div class="section-title">Recenti</div><div class="chips">${rec.map(c => `<button class="chip" data-q="${esc(c)}">${esc(c)}</button>`).join('')}</div>` : ''}
       <p class="hint">Puoi cercare per numero di articolo (<b>186</b>, <b>7 c.14</b>, <b>158 c.2 lett. l</b>), per combinato disposto (<b>7 + 158</b>, <b>171 c.1 e 2</b>) o per parola (<b>casco</b>, <b>sosta in ztl</b>, <b>guida senza patente</b>).</p>`;
@@ -373,6 +375,7 @@ function renderResults(q) {
     if (r.auto.length) h += `<div class="section-title">Tutte le violazioni ${r.jump.c ? 'del comma ' + esc(r.jump.c) : "dell'articolo"} · ${r.auto.length}</div><div class="list">${r.auto.slice(0, 60).map(infItem).join('')}</div>`;
     return h;
   }
+  if (r.proc && r.proc.length) h += `<div class="section-title">Procedure</div><div class="list">${r.proc.map(procItem).join('')}</div>`;
   if (r.conc.length) h += `<div class="section-title">Concorso di violazioni</div><div class="list">${r.conc.map(concItem).join('')}</div>`;
   if (r.simili && r.simili.length) h += `<div class="section-title">Infrazioni simili</div><div class="list">${r.simili.map(infItem).join('')}</div>`;
   if (r.inf.length) h += `<div class="section-title">Infrazioni · ${r.inf.length}</div><div class="list">${r.inf.slice(0, 12).map(infItem).join('')}</div>`;
@@ -567,6 +570,70 @@ function viewViolazioni(art, params) {
   $('#vq').addEventListener('input', render); render();
 }
 
+const PIC = {
+  car: '<svg viewBox="0 0 24 24"><path d="M5 17h14M6 17v2M18 17v2M4 13l2-6h12l2 6v4H4z"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/></svg>',
+  scooter: '<svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 18H15l2-12h3M17 6h-2"/></svg>',
+  crash: '<svg viewBox="0 0 24 24"><path d="M12 2l2.4 5.2 5.6-1.6-2.4 5.2 4.4 3.6-5.6.6.8 5.6L12 17l-5.2 3.6.8-5.6L2 14.4l4.4-3.6L4 5.6l5.6 1.6z"/></svg>',
+  alcohol: '<svg viewBox="0 0 24 24"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0zM12 13v7M8 21h8"/></svg>',
+};
+const procState = id => store.get('proc.' + id, { s: [], a: [] });
+function procItem(p) {
+  const st = procState(p.id), tot = p.passi.length, done = st.s.length;
+  return `<a class="card proc-card" href="#/proc/${p.id}"><span class="ico">${PIC[p.icona] || PIC.car}</span>
+    <span style="flex:1;min-width:0"><div style="font-weight:700">${esc(p.titolo)}</div><div style="color:var(--muted);font-size:14px">${esc(p.sottotitolo || '')} · ${tot} passi</div>
+    ${done ? `<div class="progress"><i style="width:${Math.round(done / tot * 100)}%"></i></div>` : ''}</span>${ICON.chev}</a>`;
+}
+function refChips(list) {
+  return list && list.length ? `<div class="refs">${list.map(r => `<a href="#/art/${r.art}${r.c ? '/' + r.c : ''}">${esc(ArtName(r.art))}${r.c ? ' c. ' + esc(cLab(r.c)) : ''}</a>`).join('')}</div>` : '';
+}
+function infChips(ids) {
+  const fs = (ids || []).map(id => IDX.infById[id]).filter(Boolean);
+  return fs.length ? `<div class="cinf">${fs.map(f => `<a href="#/inf/${f.id}" style="${catStyle(f.categoria)}">${esc(f.titolo)}${f.importo ? ' · ' + euro(f.importo.min) : f.penale ? ' · reato' : ''}</a>`).join('')}</div>` : '';
+}
+function viewProcList() {
+  setTitle('Procedure'); setTab('procedure');
+  view.innerHTML = `<p class="hint" style="margin:0 2px 12px">Guide passo passo per le situazioni di servizio, con le norme e gli atti da redigere.</p>
+    <div class="list">${DATA.proc.map(procItem).join('')}</div>
+    <p class="foot">${esc(DATA.procMeta.avvertenza || '')}</p>`;
+}
+function viewProc(id) {
+  setTab('procedure');
+  const p = DATA.proc.find(x => x.id === id);
+  if (!p) { setTitle('Procedura', true); view.innerHTML = '<div class="empty"><p>Procedura non trovata.</p></div>'; return; }
+  setTitle(p.titolo, true);
+  const st = procState(id);
+  const save = () => store.set('proc.' + id, st);
+  view.innerHTML = `
+  <div class="inf-head"><span class="cat-chip" style="--cat:var(--accent)">Procedura</span><h2>${esc(p.titolo)}</h2></div>
+  <div class="callout info">${esc(DATA.procMeta.avvertenza || '')}</div>
+  <div class="section-title" style="display:flex;justify-content:space-between;align-items:center">Passi <button class="btn" id="reset" style="padding:4px 10px;font-size:12.5px;text-transform:none;letter-spacing:0">Azzera</button></div>
+  <div class="card">${p.passi.map((s, i) => `
+    <div class="step ${st.s.includes(i) ? 'done' : ''}" data-i="${i}">
+      <div class="num">${i + 1}</div>
+      <div class="st">${esc(s.titolo)}</div>
+      ${s.testo ? `<div class="sx">${esc(s.testo)}</div>` : ''}
+      ${refChips(s.rif)}${infChips(s.inf)}
+      ${(s.bivi || []).map(b => `<div class="bivio"><div class="se">${esc(b.se)}</div><div class="al">${esc(b.allora)}</div>
+        ${refChips(b.rif)}${infChips(b.inf)}
+        ${b.proc ? `<a class="go" href="#/proc/${b.proc}">Vai alla procedura: ${esc((DATA.proc.find(x => x.id === b.proc) || {}).titolo || '')} ›</a>` : ''}
+        ${b.conc ? `<a class="go" href="#/concorso/${b.conc}">Vedi il concorso di violazioni ›</a>` : ''}</div>`).join('')}
+    </div>`).join('')}</div>
+  <div class="section-title">Atti da redigere</div>
+  <div class="card">${p.atti.map((a, i) => `<div class="atto ${st.a.includes(i) ? 'done' : ''}" data-a="${i}"><span class="box"></span>
+    <span style="flex:1"><div class="an2">${esc(a.nome)}</div>${a.quando ? `<div class="aq">Quando: ${esc(a.quando)}</div>` : ''}${refChips(a.rif)}</span></div>`).join('')}</div>
+  <p class="foot">Aggiornata al ${esc(fmtDate(DATA.procMeta.aggiornato))}. Tocca il numero o il titolo di un passo per segnarlo come fatto.</p>`;
+  view.querySelectorAll('.step').forEach(el => {
+    const t = () => { const i = +el.dataset.i; const k = st.s.indexOf(i); k >= 0 ? st.s.splice(k, 1) : st.s.push(i); el.classList.toggle('done', k < 0); save(); };
+    el.querySelector('.num').onclick = t; el.querySelector('.st').onclick = t;
+  });
+  view.querySelectorAll('.atto').forEach(el => el.addEventListener('click', e => {
+    if (e.target.closest('a')) return;
+    const i = +el.dataset.a; const k = st.a.indexOf(i); k >= 0 ? st.a.splice(k, 1) : st.a.push(i); el.classList.toggle('done', k < 0); save();
+  }));
+  $('#reset').onclick = () => { st.s = []; st.a = []; save(); viewProc(id); toast('Procedura azzerata'); };
+  window.scrollTo(0, 0);
+}
+
 function viewConcorso(id) {
   setTab('infrazioni');
   const k = DATA.conc.find(x => x.id === id);
@@ -686,6 +753,8 @@ function route() {
     case 'inf': return viewInf(p[1]);
     case 'concorso': return viewConcorso(p[1]);
     case 'violazioni': return viewViolazioni(p[1], params);
+    case 'procedure': return viewProcList();
+    case 'proc': return viewProc(p[1]);
     case 'infrazioni': return viewInfList(params);
     case 'codice': return viewCodice();
     case 'marsala': return viewMarsala(params);

@@ -121,7 +121,7 @@ main {
 /* ---------- Tab bar ---------- */
 .tabbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
   height: calc(var(--tab-h) + env(safe-area-inset-bottom));
   padding-bottom: env(safe-area-inset-bottom);
   background: var(--surface); border-top: 1px solid var(--line);
@@ -297,3 +297,33 @@ details.titolo[open] > summary svg { transform: rotate(90deg); }
 .total { grid-template-columns: 1fr; }
 .total > div { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .total .val { white-space: nowrap; }
+
+/* ---------- procedure ---------- */
+.proc-card { display: flex; gap: 12px; align-items: center; padding: 14px; color: var(--text); }
+.proc-card .ico { width: 46px; height: 46px; border-radius: 13px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); flex: none; }
+.proc-card .ico svg { width: 26px; height: 26px; }
+.progress { height: 6px; border-radius: 99px; background: var(--surface-2); overflow: hidden; margin-top: 6px; }
+.progress > i { display: block; height: 100%; background: var(--ok-ink); border-radius: 99px; transition: width .2s; }
+.step { position: relative; padding: 14px 14px 14px 58px; border-bottom: 1px solid var(--line); }
+.step:last-child { border-bottom: 0; }
+.step .num { position: absolute; left: 14px; top: 13px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 14px; background: var(--accent-soft); color: var(--accent); border: 2px solid transparent; cursor: pointer; }
+.step.done .num { background: var(--ok-ink); color: #fff; }
+.step.done .st { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+.step .st { font-weight: 750; font-size: 16.5px; line-height: 1.3; cursor: pointer; }
+.step .sx { margin-top: 6px; font-size: 15px; line-height: 1.5; }
+.refs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.refs a { font-size: 12.5px; font-weight: 700; padding: 3px 9px; border-radius: 7px; background: var(--surface-2); color: var(--accent); border: 1px solid var(--line); }
+.bivio { margin-top: 10px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--warn) 30%, transparent); background: var(--warn-soft); padding: 10px 12px; }
+.bivio .se { font-weight: 800; color: var(--warn); font-size: 14.5px; }
+.bivio .se::before { content: "SE "; font-size: 11.5px; letter-spacing: .5px; opacity: .85; }
+.bivio .al { margin-top: 4px; font-size: 14.5px; color: var(--text); }
+.bivio .al::before { content: "→ "; font-weight: 800; color: var(--warn); }
+.bivio .cinf { margin-top: 8px; }
+.bivio .go { display: inline-block; margin-top: 8px; font-weight: 700; font-size: 13.5px; color: var(--indigo); }
+.atto { display: flex; gap: 12px; padding: 11px 14px; border-bottom: 1px solid var(--line); align-items: flex-start; cursor: pointer; }
+.atto:last-child { border-bottom: 0; }
+.atto .box { width: 22px; height: 22px; border-radius: 6px; border: 2px solid var(--line); flex: none; margin-top: 1px; display: grid; place-items: center; }
+.atto.done .box { background: var(--ok-ink); border-color: var(--ok-ink); }
+.atto.done .box::after { content: ""; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) translate(-1px, -1px); }
+.atto .an2 { font-weight: 650; }
+.atto .aq { font-size: 13.5px; color: var(--muted); }
