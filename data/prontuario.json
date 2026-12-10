@@ -1829,6 +1829,89 @@
       ]
     },
     {
+      "id": "omessa-comunicazione-conducente",
+      "categoria": "Documenti e veicolo",
+      "titolo": "Il proprietario non comunica i dati del conducente (violazione con decurtazione di punti)",
+      "keywords": [
+        "dati del conducente",
+        "126-bis",
+        "comunicazione conducente",
+        "chi guidava",
+        "omessa comunicazione",
+        "proprietario",
+        "invito"
+      ],
+      "norme": [
+        {
+          "art": "126-bis",
+          "c": "2",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 291,
+        "max": 1166
+      },
+      "punti": 0,
+      "accessorie": "Nessuna",
+      "obbligato": "Proprietario o altro obbligato in solido (art. 196); per le persone giuridiche, il legale rappresentante o un suo delegato",
+      "verbale": "Quale proprietario/obbligato in solido del veicolo targato ___, senza giustificato e documentato motivo ometteva di fornire, entro sessanta giorni dalla notifica del verbale n. ___ del ___, i dati personali e della patente del conducente al momento della violazione.",
+      "note": "Il termine di 60 giorni decorre dalla notifica del verbale della violazione principale."
+    },
+    {
+      "id": "sequestro-rifiuto-custodia",
+      "categoria": "Documenti e veicolo",
+      "titolo": "Rifiuto di trasportare o custodire il veicolo sequestrato o fermato",
+      "keywords": [
+        "sequestro",
+        "custodia",
+        "custode",
+        "rifiuta",
+        "depositeria",
+        "fermo"
+      ],
+      "norme": [
+        {
+          "art": "213",
+          "c": "5",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 1814,
+        "max": 7261,
+        "riducibile": false
+      },
+      "punti": 0,
+      "accessorie": "Sospensione della patente (art. 213 c. 5); il veicolo viene affidato alla depositeria convenzionata (art. 214-bis)",
+      "verbale": "Nominato custode del veicolo sopra indicato, sottoposto a sequestro, rifiutava (ovvero ometteva) di trasportarlo e custodirlo a proprie spese secondo le prescrizioni impartite."
+    },
+    {
+      "id": "sequestro-circolazione-abusiva",
+      "categoria": "Documenti e veicolo",
+      "titolo": "Circolazione con veicolo sotto sequestro",
+      "keywords": [
+        "sequestro",
+        "circola",
+        "veicolo sequestrato",
+        "custode"
+      ],
+      "norme": [
+        {
+          "art": "213",
+          "c": "8",
+          "ruolo": "sanzione"
+        }
+      ],
+      "importo": {
+        "min": 1984,
+        "max": 7937
+      },
+      "punti": 0,
+      "accessorie": "Leggi l'art. 213 c. 8 per le ulteriori conseguenze",
+      "verbale": "Quale custode del veicolo sopra indicato, sottoposto a sequestro con verbale n. ___ del ___, circolava abusivamente con lo stesso (ovvero consentiva che altri vi circolassero)."
+    },
+    {
       "id": "targa-illeggibile",
       "categoria": "Documenti e veicolo",
       "titolo": "Targa non chiaramente e integralmente leggibile",
@@ -2435,7 +2518,8 @@
       "punti": 0,
       "accessorie": "Nessuna",
       "verbale": "Il minore ___, di anni ___, conduceva il monopattino elettrico ___ pur non avendo compiuto il quattordicesimo anno di età.",
-      "note": "Il minore di 14 anni non è imputabile: della violazione risponde chi era tenuto alla sua sorveglianza (art. 2 L. 689/1981)."
+      "note": "Il conducente è minorenne: nessun minore di 18 anni può essere destinatario di una sanzione amministrativa. Il verbale va a chi era tenuto alla sua sorveglianza (genitori o tutore), salvo che provi di non aver potuto impedire il fatto (art. 2 L. 689/1981).",
+      "obbligato": "Chi era tenuto alla sorveglianza del minore (art. 2 L. 689/1981); in solido il proprietario del monopattino (art. 196 C.d.S.)"
     },
     {
       "id": "mono-mani",

@@ -366,10 +366,11 @@
      "bivi": [
       {
        "se": "Ha meno di 14 anni",
-       "allora": "Il minore non risponde: la sanzione va a chi era tenuto alla sorveglianza (art. 2 L. 689/1981).",
+       "allora": "Non può condurre il monopattino (c. 75-octies). Essendo minorenne, la sanzione va a chi era tenuto alla sorveglianza (art. 2 L. 689/1981): vedi la procedura Minori.",
        "inf": [
         "mono-minore-14"
-       ]
+       ],
+       "proc": "minori"
       },
       {
        "se": "Senza casco",
@@ -1060,6 +1061,749 @@
        "c": "2-quinquies"
       }
      ]
+    }
+   ]
+  },
+  {
+   "id": "assicurazione-sequestro",
+   "titolo": "Veicolo senza assicurazione: sequestro e custodia",
+   "sottotitolo": "Dal controllo alla restituzione o confisca",
+   "icona": "shield",
+   "keywords": [
+    "assicurazione",
+    "rca",
+    "sequestro",
+    "custodia",
+    "senza assicurazione",
+    "polizza scaduta",
+    "depositeria",
+    "demolizione"
+   ],
+   "passi": [
+    {
+     "titolo": "Accerta la mancanza di copertura",
+     "testo": "Verifica la copertura RC del veicolo nelle banche dati in uso al Comando. Controlla se la polizza è scaduta da meno di 15 giorni: è il periodo di tolleranza dell'art. 1901 c.c., che incide sull'importo della sanzione (c. 3).",
+     "rif": [
+      {
+       "art": "193",
+       "c": "1"
+      },
+      {
+       "art": "193",
+       "c": "2"
+      },
+      {
+       "art": "193",
+       "c": "3"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Documenti assicurativi falsi o contraffatti",
+       "allora": "Confisca amministrativa del veicolo intestato al conducente (c. 4-bis), oltre all'eventuale reato di falso.",
+       "rif": [
+        {
+         "art": "193",
+         "c": "4-bis"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Fai cessare la circolazione e sequestra",
+     "testo": "Il sequestro è sempre obbligatorio. Ordina che la circolazione cessi subito e che il veicolo sia prelevato, trasportato e depositato in un luogo non soggetto a pubblico passaggio, individuato da te o, in condizioni particolari, concordato con il trasgressore.",
+     "rif": [
+      {
+       "art": "193",
+       "c": "4"
+      },
+      {
+       "art": "213",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "titolo": "Nomina il custode e redigi il verbale di sequestro",
+     "testo": "Il proprietario, o in sua assenza il conducente o un altro obbligato in solido, viene nominato custode. Trattieni il documento di circolazione. Sul veicolo va apposta la segnalazione visibile del sequestro.",
+     "rif": [
+      {
+       "art": "213",
+       "c": "2"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Il custode rifiuta di trasportare o custodire il veicolo",
+       "allora": "Da € 1.814 a € 7.261 e sospensione della patente. Il veicolo va affidato alla depositeria convenzionata.",
+       "inf": [
+        "sequestro-rifiuto-custodia"
+       ],
+       "rif": [
+        {
+         "art": "213",
+         "c": "5"
+        },
+        {
+         "art": "214-bis",
+         "c": "1"
+        }
+       ]
+      },
+      {
+       "se": "Il veicolo sequestrato viene poi trovato in circolazione",
+       "allora": "Da € 1.984 a € 7.937 a carico del custode.",
+       "inf": [
+        "sequestro-circolazione-abusiva"
+       ],
+       "rif": [
+        {
+         "art": "213",
+         "c": "8"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Contesta la violazione",
+     "testo": "Da € 866 a € 3.464, con 5 punti. Spiega al trasgressore come riavere il veicolo e quando la sanzione si dimezza.",
+     "inf": [
+      "assicurazione"
+     ],
+     "rif": [
+      {
+       "art": "193",
+       "c": "2"
+      },
+      {
+       "art": "193",
+       "c": "3"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Seconda violazione in due anni",
+       "allora": "Si aggiunge la sospensione della patente da 1 a 2 mesi (c. 2-bis).",
+       "rif": [
+        {
+         "art": "193",
+         "c": "2-bis"
+        }
+       ]
+      },
+      {
+       "se": "Polizza riattivata entro 15 giorni dalla scadenza del periodo di tolleranza",
+       "allora": "Sanzione ridotta alla metà (c. 3, primo periodo)."
+      },
+      {
+       "se": "Vuole demolire il veicolo",
+       "allora": "Con la tua autorizzazione, entro 30 giorni dalla contestazione, e previa cauzione pari al minimo della sanzione: la sanzione si dimezza e il veicolo resta disponibile solo per demolizione e radiazione (c. 3)."
+      }
+     ]
+    },
+    {
+     "titolo": "Restituisci il veicolo o trasmetti al prefetto",
+     "testo": "Il veicolo si restituisce quando l'interessato ha pagato in misura ridotta, ha pagato un premio assicurativo di almeno 6 mesi e garantisce le spese di prelievo, trasporto e custodia. Della restituzione va data comunicazione al prefetto. Se nei termini non paga e non fa ricorso, il verbale va inviato al prefetto: diventa titolo esecutivo e il veicolo è confiscato.",
+     "rif": [
+      {
+       "art": "193",
+       "c": "4"
+      },
+      {
+       "art": "213",
+       "c": "1"
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di contestazione (art. 193 c. 2)",
+     "rif": [
+      {
+       "art": "200",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di sequestro e nomina del custode",
+     "rif": [
+      {
+       "art": "213",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Comunicazione al prefetto della restituzione",
+     "quando": "dopo pagamento, nuova polizza e spese",
+     "rif": [
+      {
+       "art": "193",
+       "c": "4"
+      }
+     ]
+    },
+    {
+     "nome": "Trasmissione del verbale al prefetto per la confisca",
+     "quando": "nessun pagamento né ricorso nei termini",
+     "rif": [
+      {
+       "art": "193",
+       "c": "4"
+      }
+     ]
+    },
+    {
+     "nome": "Autorizzazione alla demolizione e ricevuta della cauzione",
+     "quando": "se il trasgressore sceglie la demolizione",
+     "rif": [
+      {
+       "art": "193",
+       "c": "3"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di affidamento alla depositeria",
+     "quando": "rifiuto della custodia",
+     "rif": [
+      {
+       "art": "213",
+       "c": "5"
+      },
+      {
+       "art": "214-bis",
+       "c": "1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rimozione",
+   "titolo": "Rimozione o blocco di un veicolo",
+   "sottotitolo": "Quando si può, come si esegue, la restituzione",
+   "icona": "tow",
+   "keywords": [
+    "rimozione",
+    "carro attrezzi",
+    "blocco",
+    "ganascia",
+    "ceppi",
+    "intralcio",
+    "rimozione forzata",
+    "veicolo abbandonato"
+   ],
+   "passi": [
+    {
+     "titolo": "Verifica che la rimozione sia consentita",
+     "testo": "La rimozione è ammessa: dove un'ordinanza con apposito pannello aggiuntivo stabilisce che la sosta crea grave intralcio o pericolo; nei divieti degli artt. 157 c. 4 e 158 commi 1, 2 e 3; quando la sosta vietata crea pericolo o grave intralcio; per manutenzione o pulizia delle strade.",
+     "rif": [
+      {
+       "art": "159",
+       "c": "1"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Sosta negli spazi per persone con disabilità, su strisce, marciapiede, passo carrabile, fermata bus",
+       "allora": "Rientrano nell'art. 158: la rimozione è ammessa.",
+       "inf": [
+        "sosta-disabili",
+        "sosta-strisce-pedonali",
+        "sosta-marciapiede",
+        "passo-carrabile",
+        "sosta-fermata-bus"
+       ]
+      },
+      {
+       "se": "Veicolo che sembra abbandonato",
+       "allora": "Può essere rimosso anche senza violazione di sosta, per il suo stato o per altro fondato motivo (c. 5).",
+       "rif": [
+        {
+         "art": "159",
+         "c": "5"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Scegli tra rimozione e blocco",
+     "testo": "In alternativa alla rimozione puoi applicare il blocco con attrezzo alle ruote, anche dopo aver spostato il veicolo. Il blocco non è consentito se il veicolo crea intralcio o pericolo.",
+     "rif": [
+      {
+       "art": "159",
+       "c": "3"
+      },
+      {
+       "art": "215",
+       "c": "3"
+      }
+     ]
+    },
+    {
+     "titolo": "Documenta prima di rimuovere",
+     "testo": "Fotografa la posizione del veicolo e la segnaletica e annota lo stato del veicolo (danni visibili) prima del carico."
+    },
+    {
+     "titolo": "Esegui la rimozione",
+     "testo": "La rimozione è eseguita dal servizio autorizzato dal Comune. Il veicolo viene trasportato e custodito nei luoghi appositi. La rimozione va indicata nel verbale di contestazione.",
+     "rif": [
+      {
+       "art": "159",
+       "c": "2"
+      },
+      {
+       "art": "215",
+       "c": "1"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Il proprietario arriva durante le operazioni",
+       "allora": "Segui il disciplinare del servizio di rimozione del tuo Comune (di solito: pagamento delle sole spese di intervento e riconsegna sul posto)."
+      }
+     ]
+    },
+    {
+     "titolo": "Restituzione",
+     "testo": "Il veicolo si restituisce all'avente diritto dopo il pagamento delle spese di rimozione e custodia, o di quelle di blocco. Trascorsi 180 giorni dalla notifica del verbale senza che il proprietario si presenti, il veicolo può essere alienato o demolito.",
+     "rif": [
+      {
+       "art": "215",
+       "c": "3"
+      },
+      {
+       "art": "215",
+       "c": "4"
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di contestazione con l'indicazione della rimozione o del blocco",
+     "rif": [
+      {
+       "art": "215",
+       "c": "1"
+      },
+      {
+       "art": "215",
+       "c": "3"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di rimozione con stato del veicolo e consegna al depositario"
+    },
+    {
+     "nome": "Fotografie della sosta e della segnaletica"
+    }
+   ]
+  },
+  {
+   "id": "straniero",
+   "titolo": "Trasgressore con veicolo immatricolato all'estero",
+   "sottotitolo": "Pagamento immediato, cauzione, fermo",
+   "icona": "globe",
+   "keywords": [
+    "straniero",
+    "targa estera",
+    "veicolo estero",
+    "cauzione",
+    "pagamento immediato",
+    "patente estera",
+    "turista"
+   ],
+   "passi": [
+    {
+     "titolo": "Identifica conducente, veicolo e patente",
+     "testo": "Le patenti di Stati fuori dall'UE/SEE valgono solo con permesso internazionale o traduzione ufficiale e solo per chi non è residente in Italia da oltre un anno.",
+     "rif": [
+      {
+       "art": "135",
+       "c": "1"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Patente extra UE senza permesso internazionale o traduzione",
+       "allora": "Art. 135 c. 8.",
+       "rif": [
+        {
+         "art": "135",
+         "c": "8"
+        }
+       ]
+      },
+      {
+       "se": "Residente in Italia da oltre un anno con patente extra UE",
+       "allora": "Art. 135 c. 14: sanzione dell'art. 126 c. 11 e ritiro della patente, da inviare al prefetto entro 5 giorni.",
+       "rif": [
+        {
+         "art": "135",
+         "c": "14"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Contesta e proponi il pagamento immediato",
+     "testo": "Il trasgressore può pagare subito, nelle tue mani, la somma in misura ridotta. Rilascia la ricevuta e annota il pagamento sulla copia del verbale.",
+     "rif": [
+      {
+       "art": "207",
+       "c": "1"
+      },
+      {
+       "art": "202",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "titolo": "Se non paga: cauzione",
+     "testo": "Deve versare una cauzione pari a metà del massimo della sanzione. Per i veicoli immatricolati nell'UE o nello SEE la cauzione è pari alla somma del pagamento in misura ridotta.",
+     "rif": [
+      {
+       "art": "207",
+       "c": "2"
+      },
+      {
+       "art": "207",
+       "c": "2-bis"
+      }
+     ]
+    },
+    {
+     "titolo": "Se non versa nemmeno la cauzione: fermo",
+     "testo": "Disponi il fermo amministrativo del veicolo fino al versamento, comunque per non più di 60 giorni, con affidamento in custodia.",
+     "rif": [
+      {
+       "art": "207",
+       "c": "3"
+      },
+      {
+       "art": "214",
+       "c": "1"
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di contestazione con indicazione del pagamento o della cauzione",
+     "rif": [
+      {
+       "art": "200",
+       "c": "2"
+      },
+      {
+       "art": "207",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Ricevuta del pagamento o della cauzione",
+     "rif": [
+      {
+       "art": "207",
+       "c": "1"
+      },
+      {
+       "art": "207",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di fermo amministrativo e affidamento in custodia",
+     "quando": "nessun pagamento né cauzione",
+     "rif": [
+      {
+       "art": "207",
+       "c": "3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contestazione-proprietario",
+   "titolo": "Contestazione differita, proprietario e dati del conducente",
+   "sottotitolo": "Notifica, obbligati in solido, art. 126-bis",
+   "icona": "mail",
+   "keywords": [
+    "notifica",
+    "contestazione differita",
+    "proprietario",
+    "126-bis",
+    "dati del conducente",
+    "obbligato in solido",
+    "90 giorni",
+    "ricorso"
+   ],
+   "passi": [
+    {
+     "titolo": "Prova sempre a contestare subito",
+     "testo": "Quando è possibile, la violazione va contestata immediatamente sia al trasgressore sia all'obbligato in solido.",
+     "rif": [
+      {
+       "art": "200",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "titolo": "Se non è possibile, indica il motivo",
+     "testo": "In alcuni casi la contestazione immediata non è necessaria: veicolo troppo veloce per essere raggiunto, semaforo rosso, sorpasso vietato, trasgressore e proprietario assenti, apparecchi di rilevamento e varchi. Negli altri casi il verbale deve spiegare perché non è stata possibile.",
+     "rif": [
+      {
+       "art": "201",
+       "c": "1-bis"
+      },
+      {
+       "art": "201",
+       "c": "1-ter"
+      }
+     ]
+    },
+    {
+     "titolo": "Individua a chi notificare",
+     "testo": "Al trasgressore, se identificato. Altrimenti all'obbligato in solido: proprietario, usufruttuario, acquirente con patto di riservato dominio, utilizzatore in leasing. Per i veicoli a noleggio senza conducente risponde il locatario. Per chi è soggetto all'autorità o vigilanza altrui, risponde in solido chi ne è incaricato.",
+     "rif": [
+      {
+       "art": "196",
+       "c": "1"
+      },
+      {
+       "art": "196",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "titolo": "Notifica entro 90 giorni",
+     "testo": "Il verbale va notificato entro 90 giorni dall'accertamento, tramite organi di polizia stradale, messi comunali, funzionari dell'amministrazione o per posta.",
+     "rif": [
+      {
+       "art": "201",
+       "c": "1"
+      },
+      {
+       "art": "201",
+       "c": "3"
+      }
+     ]
+    },
+    {
+     "titolo": "Violazioni con decurtazione di punti",
+     "testo": "Se il conducente non è stato identificato, il proprietario o l'obbligato in solido deve comunicare i dati personali e della patente di chi guidava entro 60 giorni dalla notifica. Per le società provvede il legale rappresentante o un suo delegato.",
+     "rif": [
+      {
+       "art": "126-bis",
+       "c": "2"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Non comunica i dati senza giustificato e documentato motivo",
+       "allora": "Da € 291 a € 1.166.",
+       "inf": [
+        "omessa-comunicazione-conducente"
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Comunica la decurtazione dei punti",
+     "testo": "Entro 30 giorni dalla definizione della contestazione (pagamento, esito dei ricorsi o scadenza dei termini), la decurtazione va comunicata all'anagrafe nazionale degli abilitati alla guida, a carico del conducente responsabile.",
+     "rif": [
+      {
+       "art": "126-bis",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "titolo": "Informa su pagamento e ricorsi",
+     "testo": "Pagamento del minimo entro 60 giorni, ridotto del 30% entro 5 giorni dove ammesso. Ricorso al prefetto entro 60 giorni, oppure al giudice di pace.",
+     "rif": [
+      {
+       "art": "202",
+       "c": "1"
+      },
+      {
+       "art": "203",
+       "c": "1"
+      },
+      {
+       "art": "204-bis",
+       "c": "1"
+      }
+     ]
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale con i motivi della mancata contestazione immediata",
+     "rif": [
+      {
+       "art": "201",
+       "c": "1"
+      },
+      {
+       "art": "201",
+       "c": "1-ter"
+      }
+     ]
+    },
+    {
+     "nome": "Notifica al trasgressore o all'obbligato in solido",
+     "rif": [
+      {
+       "art": "201",
+       "c": "3"
+      },
+      {
+       "art": "196",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Invito a comunicare i dati del conducente",
+     "quando": "violazioni con perdita di punti e conducente non identificato",
+     "rif": [
+      {
+       "art": "126-bis",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Comunicazione della decurtazione all'anagrafe",
+     "rif": [
+      {
+       "art": "126-bis",
+       "c": "2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "minori",
+   "titolo": "Violazioni commesse da minori",
+   "sottotitolo": "Chi risponde, età per guidare, reati",
+   "icona": "child",
+   "keywords": [
+    "minore",
+    "minorenne",
+    "ragazzo",
+    "sedicenne",
+    "quattordicenne",
+    "genitori",
+    "sorveglianza",
+    "patente am",
+    "motorino"
+   ],
+   "passi": [
+    {
+     "titolo": "Accerta l'età",
+     "testo": "Identifica il minore e i genitori o il tutore. Se si tratta di un minore non accompagnato, contatta subito i genitori."
+    },
+    {
+     "titolo": "Verifica se poteva guidare quel veicolo",
+     "testo": "14 anni: veicoli della patente AM senza passeggeri, veicoli a trazione animale, monopattini. 16 anni: veicoli della patente AM anche con passeggero, A1 e B1. 18 anni: tutti gli altri.",
+     "rif": [
+      {
+       "art": "115",
+       "c": "1"
+      },
+      {
+       "art": "L160",
+       "c": "75-octies"
+      }
+     ],
+     "bivi": [
+      {
+       "se": "Guida senza la patente richiesta (es. ciclomotore senza AM)",
+       "allora": "Art. 116 c. 15, con fermo del veicolo. Contesta anche a chi ha affidato il veicolo.",
+       "inf": [
+        "guida-senza-patente",
+        "affidamento-senza-patente"
+       ]
+      },
+      {
+       "se": "Ciclomotore con passeggero e conducente con meno di 16 anni",
+       "allora": "Vietato (art. 170 c. 2).",
+       "rif": [
+        {
+         "art": "170",
+         "c": "2"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "titolo": "Illeciti amministrativi: contesta a chi era tenuto alla sorveglianza",
+     "testo": "Chi non aveva compiuto 18 anni al momento del fatto non può essere destinatario di una sanzione amministrativa. Il verbale va a chi era tenuto alla sorveglianza (genitori o tutore), salvo che provi di non aver potuto impedire il fatto. Il proprietario del veicolo resta obbligato in solido.",
+     "rif": [
+      {
+       "art": "196",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "titolo": "Se c'è un reato",
+     "testo": "Sotto i 14 anni il minore non è imputabile (art. 97 c.p.); tra 14 e 18 anni lo è se capace di intendere e di volere (art. 98 c.p.). La notizia di reato va alla Procura presso il Tribunale per i minorenni."
+    },
+    {
+     "titolo": "Gestisci il minore e il veicolo",
+     "testo": "Non lasciare il minore da solo dopo il fermo del veicolo: affidalo ai genitori o a chi ne ha la responsabilità. Applica le misure sul veicolo (fermo, sequestro) come per gli adulti."
+    }
+   ],
+   "atti": [
+    {
+     "nome": "Verbale di contestazione a carico di chi era tenuto alla sorveglianza"
+    },
+    {
+     "nome": "Verbale al proprietario come obbligato in solido",
+     "rif": [
+      {
+       "art": "196",
+       "c": "1"
+      }
+     ]
+    },
+    {
+     "nome": "Verbale di fermo o sequestro",
+     "quando": "se previsto per la violazione",
+     "rif": [
+      {
+       "art": "214",
+       "c": "1"
+      },
+      {
+       "art": "213",
+       "c": "2"
+      }
+     ]
+    },
+    {
+     "nome": "Comunicazione di notizia di reato alla Procura per i minorenni",
+     "quando": "reati commessi da minori tra 14 e 18 anni"
     }
    ]
   }

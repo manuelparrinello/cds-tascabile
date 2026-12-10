@@ -575,6 +575,11 @@ const PIC = {
   scooter: '<svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 18H15l2-12h3M17 6h-2"/></svg>',
   crash: '<svg viewBox="0 0 24 24"><path d="M12 2l2.4 5.2 5.6-1.6-2.4 5.2 4.4 3.6-5.6.6.8 5.6L12 17l-5.2 3.6.8-5.6L2 14.4l4.4-3.6L4 5.6l5.6 1.6z"/></svg>',
   alcohol: '<svg viewBox="0 0 24 24"><path d="M8 3h8l-1 7a3 3 0 0 1-6 0zM12 13v7M8 21h8"/></svg>',
+  shield: '<svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+  tow: '<svg viewBox="0 0 24 24"><path d="M3 17V9h6l3 4h5v4"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M17 13l4-6"/></svg>',
+  globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+  mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+  child: '<svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="3"/><path d="M12 9v7M8 12h8M9 21l3-5 3 5"/></svg>',
 };
 const procState = id => store.get('proc.' + id, { s: [], a: [] });
 function procItem(p) {
