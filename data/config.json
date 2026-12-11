@@ -1,0 +1,6 @@
+{
+ "_nota": "Indirizzo a cui arrivano le segnalazioni dei colleghi. Se email è vuoto, l'app apre la condivisione del telefono (WhatsApp, Telegram...).",
+ "segnalazioni": {
+  "email": ""
+ }
+}

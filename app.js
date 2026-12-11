@@ -3,7 +3,7 @@
 
 const $ = (s, el = document) => el.querySelector(s);
 const view = $('#view');
-const DATA = { cds: null, inf: [], conc: [], auto: [], proc: [], sin: {}, ord: { meta: {}, ordinanze: [] } };
+const DATA = { config: {}, cds: null, inf: [], conc: [], auto: [], proc: [], sin: {}, ord: { meta: {}, ordinanze: [] } };
 const IDX = { arts: [], byNum: {}, infByArt: {} };
 
 /* ---------------- utilità ---------------- */
@@ -12,8 +12,15 @@ function norm(s) {
   return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/([a-z])'/g, '$1').replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
 }
-const STOP = new Set('di a da in con su per tra fra il lo la i gli le un uno una e o ed del dello della dei degli delle al allo alla ai agli alle dal dalla nel nella sul sulla che non senza art articolo comma c cds codice strada infrazione violazione'.split(' '));
-function stem(w) { return w.length > 4 && /[aeiou]$/.test(w) ? w.slice(0, -1) : w; }
+const STOP = new Set(('di a da in con su per tra fra il lo la i gli le un uno una e o ed del dello della dei degli delle al allo alla ai agli alle dal dalla nel nella sul sulla sui nei negli dagli dalle col coi che non senza art articolo comma c cds codice strada infrazione violazione multa sanzione ' +
+  'mentre ha hanno aveva avevano ho si se sono era stato stata stati ce c qualcuno persona tizio tipo cosa come quando dove perche pero anche ancora gia piu molto poco quello quella quelli questo questa suo sua suoi loro mi ti ci vi li ne fatto fa fare messo messa preso presa dato data mai sempre stesso davanti dietro vicino sopra sotto lui lei auto macchina veicolo mezzo').split(' '));
+const SUFFISSI = ['azioni', 'azione', 'amente', 'mente', 'ando', 'endo', 'iata', 'iato', 'iati', 'iate', 'ioni', 'ione', 'ata', 'ato', 'ati', 'ate', 'uta', 'uto', 'uti', 'ute', 'ita', 'ito', 'are', 'ere', 'ire', 'ava', 'eva', 'iva'];
+function stem(w) {
+  // radice italiana "leggera": parcheggiata -> parchegg, revisione -> revis, guidava -> guid
+  if (w.length <= 4 || /\d/.test(w)) return w;
+  for (const x of SUFFISSI) if (w.endsWith(x) && w.length - x.length >= 4) return w.slice(0, -x.length);
+  return /[aeiou]$/.test(w) ? w.slice(0, -1) : w;
+}
 const euro = n => {
   if (n == null) return '—';
   const [i, d] = Number(n).toFixed(2).split('.');
@@ -80,21 +87,33 @@ async function loadJSON(url, fallback) {
   try { const r = await fetch(url, { cache: 'no-cache' }); if (!r.ok) throw 0; return await r.json(); }
   catch { return fallback; }
 }
-async function loadAll() {
-  const [cds, inf, sin, ord, auto, extra, proc] = await Promise.all([
-    loadJSON('data/cds.json', null), loadJSON('data/prontuario.json', { infrazioni: [] }),
-    loadJSON('data/sinonimi.json', {}), loadJSON('data/ordinanze.json', { meta: {}, ordinanze: [] }),
-    loadJSON('data/auto.json', { schede: [] }), loadJSON('data/altre-norme.json', { norme: {} }), loadJSON('data/procedure.json', { procedure: [] })
+// Avvio in due tempi: prima i dati leggeri (prontuario, procedure) per mostrare subito l'app,
+// poi in background il testo del Codice e le schede generate; le ordinanze solo quando servono.
+async function loadFast() {
+  const [inf, sin, extra, proc, frasi, config] = await Promise.all([
+    loadJSON('data/prontuario.json', { infrazioni: [] }), loadJSON('data/sinonimi.json', {}),
+    loadJSON('data/altre-norme.json', { norme: {} }), loadJSON('data/procedure.json', { procedure: [] }), loadJSON('data/frasi.json', { frasi: {} }), loadJSON('data/config.json', {})
   ]);
+  DATA.config = config || {};
+  DATA.frasi = frasi.frasi || {};
   DATA.proc = proc.procedure || []; DATA.procMeta = proc.meta || {};
+  DATA.proc.forEach(p => { p._t = norm(p.titolo); p._k = norm((p.keywords || []).join(' | ') + ' ' + (p.sottotitolo || '')); p._n = p._t + ' ' + p._k; });
   EXTRA = extra.norme || {};
+  DATA.inf = inf.infrazioni || []; DATA.conc = inf.concorsi || []; DATA.infMeta = inf.meta || {}; DATA.sin = sin;
+  buildIndex();
+}
+async function loadHeavy() {
+  const [cds, auto] = await Promise.all([loadJSON('data/cds.json', null), loadJSON('data/auto.json', { schede: [] })]);
   if (cds) for (const [k, a] of Object.entries(EXTRA)) {
     cds.articoli[k] = a; cds.ordine.push(k);
     cds.struttura.push({ titolo: ['ALT', 'Altre norme sulla circolazione'], capo: null, sezione: null, articoli: [k] });
   }
-  DATA.auto = auto.schede || [];
-  DATA.cds = cds; DATA.inf = inf.infrazioni || []; DATA.conc = inf.concorsi || []; DATA.infMeta = inf.meta || {}; DATA.sin = sin; DATA.ord = ord;
+  DATA.auto = auto.schede || []; DATA.cds = cds; DATA.heavy = true;
   buildIndex();
+}
+let ordPromise = null;
+function loadOrd() {
+  return ordPromise ||= loadJSON('data/ordinanze.json', { meta: {}, ordinanze: [] }).then(o => { DATA.ord = o; DATA.ordLoaded = true; });
 }
 function buildIndex() {
   if (DATA.cds) {
@@ -116,6 +135,7 @@ function buildIndex() {
     f.categoria = catOfArt(f.art);
     const p = f.norme.filter(n => n.ruolo === 'precetto').map(key).sort().join('|'); const z = f.norme.filter(n => n.ruolo === 'sanzione').map(key).sort().join('|');
     f._dup = curSig.get(p + '#' + z) || null;
+    f._t = norm(f.titolo); f._k = norm(f.rubrica);
     f._n = norm([f.titolo, f.intro, f.rubrica, 'art ' + f.art].join(' '));
     IDX.infById[f.id] = f;
     (IDX.autoByArt[f.art] ||= []).push(f);
@@ -124,8 +144,10 @@ function buildIndex() {
     k._v = k.violazioni.map(id => IDX.infById[id]).filter(Boolean);
     k._norme = k._v.flatMap(f => f.norme);
     k._n = norm([k.titolo, (k.keywords || []).join(' '), k._v.map(f => f.titolo).join(' ')].join(' '));
+    k._t = norm(k.titolo); k._k = norm((k.keywords || []).join(' | '));
   });
   DATA.inf.forEach(f => {
+    f._t = norm(f.titolo); f._k = norm((f.keywords || []).join(' | '));
     f._n = norm([f.titolo, f.categoria, (f.keywords || []).join(' '), cit(f.norme)].join(' '));
     f.norme.forEach(x => (IDX.infByArt[x.art] ||= new Set()).add(f));
   });
@@ -206,26 +228,38 @@ function search(q) {
   }
   const groups = expandTerms(q); res.groups = groups;
   if (!groups.length) return res;
-  // infrazioni
-  const scoreAuto = DATA.auto.filter(f => !f._dup).map(f => {
-    let s = 0; for (const g of groups) { if (!hit(f._n, g)) return null; s += hit(norm(f.titolo), g) ? 3 : 1; }
-    return { f, s };
-  }).filter(Boolean).sort((a, b) => b.s - a.s).map(x => x.f);
-  res.auto = scoreAuto;
-  res.inf = DATA.inf.map(f => {
-    let s = 0; for (const g of groups) { if (!hit(f._n, g)) return null; s += hit(norm(f.titolo), g) ? 3 : 1; }
-    const nq = norm(q), nt = norm(f.titolo + ' ' + (f.keywords || []).join(' | '));
-    if (nq.length > 3 && nt.includes(nq)) s += 10;
-    return { f, s };
-  }).filter(Boolean).sort((a, b) => b.s - a.s).map(x => x.f);
-  if (!res.inf.length && !res.auto.length && groups.length > 1) {
-    // nessuna scheda con tutte le parole: propone le più simili
-    res.simili = [...DATA.inf.map(f => ({ f, s: groups.filter(g => hit(f._n, g)).length + 0.5 })),
-      ...DATA.auto.filter(f => !f._dup).map(f => ({ f, s: groups.filter(g => hit(f._n, g)).length + (groups.some(g => hit(norm(f.titolo), g)) ? 0.2 : 0) }))]
-      .filter(x => Math.floor(x.s) >= Math.max(1, groups.length - 1)).sort((a, b) => b.s - a.s).slice(0, 10).map(x => x.f);
+  // punteggio: le parole rare pesano di più, titolo e parole chiave più del resto,
+  // le schede che coprono poche parole della ricerca vengono penalizzate
+  const nq = ' ' + norm(q) + ' ';
+  const boost = {};
+  for (const [fr, ids] of Object.entries(DATA.frasi || {})) {
+    const nf = norm(fr);
+    if (nq.includes(' ' + nf) || (nf.length > 5 && nq.includes(nf))) ids.forEach((id, i) => { boost[id] = Math.max(boost[id] || 0, 40 + nf.length - i * 5); });
   }
-  res.conc = DATA.conc.filter(k => groups.every(g => hit(k._n, g)));
-  res.proc = DATA.proc.filter(p => groups.every(g => hit(norm([p.titolo, p.sottotitolo, (p.keywords || []).join(' ')].join(' ')), g)));
+  const pool = [...DATA.inf, ...DATA.auto.filter(f => !f._dup)];
+  const N = pool.length;
+  const idf = groups.map(g => { let df = 0; for (const f of pool) if (hit(f._n, g)) df++; return Math.log(1 + N / (1 + df)); });
+  const idfTot = idf.reduce((a, b) => a + b, 0) || 1;
+  const parlaMono = /monopattin/.test(nq);
+  const score = (f, curated) => {
+    let s = 0, cov = 0, covW = 0;
+    groups.forEach((g, i) => { const w = hit(f._t, g) || hit(f._k || '', g) ? 3 : hit(f._n, g) ? 1 : 0; if (w) { cov++; covW += idf[i]; s += w * idf[i]; } });
+    const c = covW / idfTot;
+    let tot = cov ? s * Math.pow(c, 1.5) : 0;
+    if (!parlaMono && (f.categoria === 'Monopattini' || f.art === 'L160')) tot *= 0.35;
+    if (parlaMono && f.categoria === 'Monopattini') tot = tot * 1.6 + 60;
+    if (cov === groups.length && groups.length > 1 && f._n.includes(norm(q))) tot += 10;
+    return { tot: tot * (curated ? 1.4 : 1) + (boost[f.id] || 0), c };
+  };
+  const rank = (list, curated, minCov) => list.map(f => ({ f, ...score(f, curated) }))
+    .filter(x => x.tot > 0 && (x.c >= minCov || boost[x.f.id])).sort((a, b) => b.tot - a.tot);
+  const ri = rank(DATA.inf, true, 0.5), ra = rank(DATA.auto.filter(f => !f._dup), false, 0.6);
+  const top = ri.length ? ri[0].tot : 0;
+  res.inf = ri.filter(x => x.tot >= top * 0.25).map(x => x.f);
+  res.auto = ra.filter(x => !top || x.tot >= top * 0.35).map(x => x.f);
+  res.conc = rank(DATA.conc, true, 0.75).map(x => x.f);
+  res.proc = DATA.proc.map(p => ({ p, ...score(p, true), b: boost['proc:' + p.id] || 0 }))
+    .filter(x => x.b || x.c >= 0.75).sort((a, b) => (b.tot + b.b) - (a.tot + a.b)).map(x => x.p);
   // articoli
   for (const x of IDX.arts) {
     let s = 0, best = -1, bestS = 0;
@@ -290,6 +324,7 @@ const ICON = {
   x: '<svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>',
   search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>',
   doc: '<svg viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5"/></svg>',
+  flag: '<svg viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>',
 };
 function setTitle(t, back) {
   $('#title').textContent = t; $('#backBtn').hidden = !back;
@@ -314,7 +349,8 @@ function artItem(n, extra = '') {
   return `<a class="card item" href="#/art/${n}"><div class="kicker">Art. ${esc(n)}</div><div class="ttl">${esc(a.r)}</div>${extra}</a>`;
 }
 function noData() {
-  return `<div class="empty">${ICON.doc}<p>Il testo del Codice non è ancora stato caricato.</p></div>`;
+  return DATA.heavy ? `<div class="empty">${ICON.doc}<p>Il testo del Codice non è disponibile. Controlla la connessione e riapri l'app.</p></div>`
+    : '<div class="loading">Caricamento del Codice…</div>';
 }
 
 /* ---------------- viste ---------------- */
@@ -410,6 +446,7 @@ function viewArticle(num, comma, params) {
   <div class="toolbar">
     <button class="btn ${fav ? 'on' : ''}" id="fav">${ICON.star}${fav ? 'Nei preferiti' : 'Preferito'}</button>
     <button class="btn" id="cp">${ICON.copy}Copia articolo</button>
+    ${segnalaBtn('articolo ' + num)}
     ${(IDX.autoByArt[num] || []).length ? `<a class="btn primary" href="#/violazioni/${num}">Violazioni (${IDX.autoByArt[num].length})</a>` : ''}
     ${EXTRA[num] ? `<a class="btn primary" href="#/infrazioni?cat=Monopattini">Infrazioni (${(IDX.infByArt[num] || new Set()).size})</a>` : ''}
   </div>
@@ -493,6 +530,7 @@ function viewInf(id) {
   ${f.note ? `<div class="section-title">Note operative</div><div class="card note">${esc(f.note).replace(/\n/g, '<br>')}</div>` : ''}
   <div class="toolbar" style="margin-top:16px">
     <button class="btn ${fav ? 'on' : ''}" id="fav">${ICON.star}${fav ? 'Nei preferiti' : 'Preferito'}</button>
+    ${segnalaBtn('scheda ' + f.titolo)}
   </div>
   <p class="foot">Importi come da testo vigente al ${esc(fmtDate(DATA.cds?.meta?.vigenza || DATA.infMeta.verificato))}. ${esc(DATA.infMeta.avvertenza || '')}</p>`;
   $('#cpc').onclick = () => copy(c);
@@ -535,6 +573,7 @@ function viewAuto(f) {
   <div class="toolbar" style="margin-top:16px">
     <button class="btn ${fav ? 'on' : ''}" id="fav">${ICON.star}${fav ? 'Nei preferiti' : 'Preferito'}</button>
     <a class="btn" href="#/violazioni/${f.art}">Tutte le violazioni dell'art. ${esc(f.art)}</a>
+    ${segnalaBtn('scheda dal testo ' + f.titolo.slice(0, 80))}
   </div>
   <p class="foot">Testo vigente al ${esc(fmtDate(DATA.cds?.meta?.vigenza))}. Importi e punti estratti automaticamente dal testo e dalla tabella dell'art. 126-bis.</p>`;
   $('#cpc').onclick = () => copy(c);
@@ -545,6 +584,7 @@ function viewAuto(f) {
 
 function viewViolazioni(art, params) {
   setTab('infrazioni');
+  if (!DATA.heavy) { setTitle('Violazioni', true); view.innerHTML = noData(); return; }
   if (art) {
     const list = IDX.autoByArt[art] || [];
     const a = DATA.cds?.articoli[art];
@@ -626,6 +666,7 @@ function viewProc(id) {
   <div class="section-title">Atti da redigere</div>
   <div class="card">${p.atti.map((a, i) => `<div class="atto ${st.a.includes(i) ? 'done' : ''}" data-a="${i}"><span class="box"></span>
     <span style="flex:1"><div class="an2">${esc(a.nome)}</div>${a.quando ? `<div class="aq">Quando: ${esc(a.quando)}</div>` : ''}${refChips(a.rif)}</span></div>`).join('')}</div>
+  <div class="toolbar" style="margin-top:16px">${segnalaBtn('procedura ' + p.titolo)}</div>
   <p class="foot">Aggiornata al ${esc(fmtDate(DATA.procMeta.aggiornato))}. Tocca il numero o il titolo di un passo per segnarlo come fatto.</p>`;
   view.querySelectorAll('.step').forEach(el => {
     const t = () => { const i = +el.dataset.i; const k = st.s.indexOf(i); k >= 0 ? st.s.splice(k, 1) : st.s.push(i); el.classList.toggle('done', k < 0); save(); };
@@ -660,7 +701,8 @@ function viewConcorso(id) {
     <div><div class="lbl">Totale ridotto entro 5 giorni</div><div class="val">${totRid != null ? euro(totRid) : '—'}</div></div></div>
   <p class="hint">Somma degli importi minimi${v.some(f => f.importo && f.importo.nota) ? '; per ciclomotori e moto vedi le singole schede' : ''}. Ogni violazione segue il suo verbale e i suoi termini di pagamento.</p>` : ''}
   <div class="citbox"><span style="font-size:15px">${esc(citAll)}</span><button class="icon-btn" id="cpc" aria-label="Copia norme">${ICON.copy}</button></div>
-  ${k.note ? `<div class="section-title">Note operative</div><div class="card note">${esc(k.note)}</div>` : ''}`;
+  ${k.note ? `<div class="section-title">Note operative</div><div class="card note">${esc(k.note)}</div>` : ''}
+  <div class="toolbar" style="margin-top:16px">${segnalaBtn('concorso ' + k.titolo)}</div>`;
   $('#cpc').onclick = () => copy(citAll);
   window.scrollTo(0, 0);
 }
@@ -707,6 +749,7 @@ function fmtDate(s) { if (!s) return '—'; const m = String(s).match(/^(\d{4})-
 
 function viewMarsala(params) {
   setTitle('Ordinanze Marsala'); setTab('marsala');
+  if (!DATA.ordLoaded) { view.innerHTML = '<div class="loading">Caricamento delle ordinanze…</div>'; loadOrd().then(() => { if (location.hash.startsWith('#/marsala')) viewMarsala(params); }); return; }
   const { meta = {}, ordinanze = [] } = DATA.ord;
   const q = params.get('q') || '';
   const tipi = [...new Set(ordinanze.map(o => o.tipo).filter(Boolean))];
@@ -746,6 +789,27 @@ function viewFavs() {
   view.innerHTML = items ? `<div class="list">${items}</div>` : `<div class="empty">${ICON.star}<p>Nessun preferito.<br>Usa la stella su articoli e infrazioni per ritrovarli qui.</p></div>`;
 }
 
+function showUpdateBanner() {
+  if (document.getElementById('upd')) return;
+  const d = document.createElement('div');
+  d.id = 'upd'; d.className = 'upd';
+  d.innerHTML = '<span>È disponibile una nuova versione dell’app</span><button class="btn primary">Aggiorna</button>';
+  d.querySelector('button').onclick = () => location.reload();
+  document.body.append(d);
+}
+function segnalaBtn(oggetto) {
+  return `<button class="btn" data-segnala="${esc(oggetto)}">${ICON.flag}Segnala un errore</button>`;
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-segnala]'); if (!b) return;
+  const cfg = DATA.config.segnalazioni || {};
+  const titolo = 'CdS Tascabile – segnalazione: ' + b.dataset.segnala;
+  const testo = titolo + '\nPagina: ' + location.href + '\n\nCosa non va (errore, importo cambiato, caso mancante):\n';
+  if (cfg.email) { location.href = 'mailto:' + cfg.email + '?subject=' + encodeURIComponent(titolo) + '&body=' + encodeURIComponent(testo); return; }
+  if (navigator.share) { try { await navigator.share({ title: titolo, text: testo }); return; } catch (err) { if (err.name === 'AbortError') return; } }
+  window.open('https://t.me/share/url?url=' + encodeURIComponent(location.href) + '&text=' + encodeURIComponent(testo), '_blank');
+});
+
 /* ---------------- router ---------------- */
 function route() {
   const h = location.hash.slice(1) || '/cerca';
@@ -783,7 +847,17 @@ window.addEventListener('hashchange', route);
 
 (async () => {
   view.innerHTML = '<div class="loading">Caricamento…</div>';
-  await loadAll();
+  await loadFast();
   route();
-  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
+  loadHeavy().then(() => {
+    // aggiorna la vista corrente con il testo del Codice, senza perdere quanto scritto nella ricerca
+    const q = document.getElementById('q');
+    if (q && location.hash.startsWith('#/cerca')) q.dispatchEvent(new Event('input'));
+    else if (!/^#\/(proc|procedure|marsala|preferiti)/.test(location.hash)) route();
+  });
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    const hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').catch(() => { });
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) showUpdateBanner(); });
+  }
 })();

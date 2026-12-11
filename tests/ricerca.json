@@ -1,0 +1,351 @@
+{
+ "_nota": "Ricerche di prova: [frase, id della scheda attesa]. 'taratura' = usate per regolare la ricerca; 'verifica' = frasi nuove.",
+ "taratura": [
+  [
+   "macchina sul marciapiede",
+   "sosta-marciapiede"
+  ],
+  [
+   "auto in doppia fila",
+   "doppia-fila"
+  ],
+  [
+   "parcheggio sulle strisce",
+   "sosta-strisce-pedonali"
+  ],
+  [
+   "posto disabili",
+   "sosta-disabili"
+  ],
+  [
+   "parcheggiato davanti al cancello",
+   "passo-carrabile"
+  ],
+  [
+   "parcheggio a pagamento senza biglietto",
+   "sosta-tariffata"
+  ],
+  [
+   "disco orario scaduto",
+   "disco-orario-superato"
+  ],
+  [
+   "ticket scaduto",
+   "sosta-tariffata"
+  ],
+  [
+   "fermata autobus",
+   "sosta-fermata-bus"
+  ],
+  [
+   "auto sull'incrocio",
+   "sosta-intersezione"
+  ],
+  [
+   "macchina in ztl",
+   "ztl"
+  ],
+  [
+   "entrato in zona pedonale",
+   "area-pedonale"
+  ],
+  [
+   "parla al telefono mentre guida",
+   "cellulare"
+  ],
+  [
+   "senza cintura",
+   "cinture"
+  ],
+  [
+   "bambino senza seggiolino",
+   "cinture"
+  ],
+  [
+   "motorino senza casco",
+   "casco"
+  ],
+  [
+   "passato col rosso",
+   "semaforo-rosso"
+  ],
+  [
+   "non ha dato la precedenza",
+   "precedenza"
+  ],
+  [
+   "non si è fermato allo stop",
+   "stop"
+  ],
+  [
+   "investito pedone sulle strisce",
+   "pedoni-precedenza"
+  ],
+  [
+   "contromano",
+   "contromano"
+  ],
+  [
+   "sorpasso con linea continua",
+   "sorpasso-vietato"
+  ],
+  [
+   "eccesso di velocità 30 km/h",
+   "velocita-10-40"
+  ],
+  [
+   "autovelox 70 km/h oltre",
+   "velocita-oltre-60"
+  ],
+  [
+   "revisione scaduta",
+   "revisione"
+  ],
+  [
+   "senza assicurazione",
+   "assicurazione"
+  ],
+  [
+   "assicurazione scaduta",
+   "assicurazione"
+  ],
+  [
+   "non ha la patente con sé",
+   "documenti-non-al-seguito"
+  ],
+  [
+   "dimenticato il libretto",
+   "documenti-non-al-seguito"
+  ],
+  [
+   "patente scaduta",
+   "patente-scaduta"
+  ],
+  [
+   "non ha mai preso la patente",
+   "guida-senza-patente"
+  ],
+  [
+   "guida con patente sospesa",
+   "guida-patente-sospesa"
+  ],
+  [
+   "targa illeggibile",
+   "targa-illeggibile"
+  ],
+  [
+   "targa di un'altra auto",
+   "targa-non-propria"
+  ],
+  [
+   "ubriaco al volante",
+   "ebbrezza-lieve"
+  ],
+  [
+   "tasso alcolemico 1,2",
+   "ebbrezza-media"
+  ],
+  [
+   "rifiuta etilometro",
+   "rifiuto-alcoltest"
+  ],
+  [
+   "neopatentato ha bevuto",
+   "alcol-neopatentati"
+  ],
+  [
+   "ha fumato canne e guida",
+   "stupefacenti"
+  ],
+  [
+   "scappa dopo incidente",
+   "incidente-fuga-cose"
+  ],
+  [
+   "tamponamento fuga feriti",
+   "fuga-lesioni"
+  ],
+  [
+   "non si ferma all'alt",
+   "alt-non-ottemperato"
+  ],
+  [
+   "non vuole dare i documenti",
+   "rifiuto-esibire-documenti"
+  ],
+  [
+   "monopattino senza casco",
+   "mono-casco"
+  ],
+  [
+   "monopattino in due",
+   "mono-trasporto"
+  ],
+  [
+   "monopattino sul marciapiede",
+   "mono-marciapiede"
+  ],
+  [
+   "monopattino senza targa",
+   "mono-contrassegno"
+  ],
+  [
+   "ragazzino di 12 anni su monopattino",
+   "mono-minore-14"
+  ],
+  [
+   "motore acceso aria condizionata",
+   "motore-acceso-sosta"
+  ],
+  [
+   "stallo farmacia",
+   "sosta-stallo-riservato"
+  ],
+  [
+   "carico e scarico",
+   "sosta-carico-scarico"
+  ],
+  [
+   "fuori dalle strisce del parcheggio",
+   "sosta-fuori-stalli"
+  ],
+  [
+   "auto messa di traverso",
+   "sosta-non-margine"
+  ],
+  [
+   "passaggio di proprietà non fatto",
+   "passaggio-proprieta"
+  ],
+  [
+   "freccia non messa",
+   "svolta-segnalazione"
+  ],
+  [
+   "troppo vicino a quello davanti",
+   "distanza-sicurezza"
+  ],
+  [
+   "due persone sul motorino",
+   "moto-trasporto"
+  ],
+  [
+   "posto rosa donne incinte",
+   "sosta-rosa"
+  ],
+  [
+   "cassonetto bloccato da auto",
+   "sosta-cassonetti"
+  ],
+  [
+   "colonnina elettrica",
+   "sosta-ricarica-elettrici"
+  ],
+  [
+   "proprietario non dice chi guidava",
+   "omessa-comunicazione-conducente"
+  ]
+ ],
+ "verifica": [
+  [
+   "macchina parcheggiata sul marciapiede davanti al bar",
+   "sosta-marciapiede"
+  ],
+  [
+   "scooter senza casco con passeggero",
+   "casco"
+  ],
+  [
+   "guidava scrivendo messaggi",
+   "cellulare"
+  ],
+  [
+   "non aveva le cinture allacciate",
+   "cinture"
+  ],
+  [
+   "ha superato il limite di 20 km/h",
+   "velocita-10-40"
+  ],
+  [
+   "ha attraversato con il semaforo rosso",
+   "semaforo-rosso"
+  ],
+  [
+   "auto senza revisione da tre anni",
+   "revisione"
+  ],
+  [
+   "polizza rca scaduta",
+   "assicurazione"
+  ],
+  [
+   "patente scaduta da un mese",
+   "patente-scaduta"
+  ],
+  [
+   "ha guidato dopo aver bevuto birra",
+   "ebbrezza-lieve"
+  ],
+  [
+   "si rifiuta di soffiare",
+   "rifiuto-alcoltest"
+  ],
+  [
+   "guida senza aver mai fatto la patente",
+   "guida-senza-patente"
+  ],
+  [
+   "auto ferma sul posto per invalidi",
+   "sosta-disabili"
+  ],
+  [
+   "auto lasciata sulla fermata dei pullman",
+   "sosta-fermata-bus"
+  ],
+  [
+   "sosta nella zona a traffico limitato",
+   "sosta-ztl"
+  ],
+  [
+   "auto parcheggiata a cavallo di due stalli",
+   "sosta-fuori-stalli"
+  ],
+  [
+   "monopattino senza assicurazione",
+   "mono-assicurazione"
+  ],
+  [
+   "monopattino sul marciapiede veloce",
+   "mono-marciapiede"
+  ],
+  [
+   "passato senza fermarsi allo stop",
+   "stop"
+  ],
+  [
+   "ha investito un pedone sulle strisce",
+   "pedoni-precedenza"
+  ],
+  [
+   "il proprietario non ha comunicato chi era alla guida",
+   "omessa-comunicazione-conducente"
+  ],
+  [
+   "ha urtato un'auto ed è andato via",
+   "incidente-fuga-cose"
+  ],
+  [
+   "auto davanti al passo carrabile",
+   "passo-carrabile"
+  ],
+  [
+   "auto in seconda fila",
+   "doppia-fila"
+  ],
+  [
+   "svolta senza mettere la freccia",
+   "svolta-segnalazione"
+  ]
+ ]
+}

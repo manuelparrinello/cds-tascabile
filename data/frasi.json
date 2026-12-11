@@ -1,0 +1,506 @@
+{
+ "_nota": "Modi di dire da strada -> schede (id) o procedure (proc:id). La frase si cerca dentro la ricerca normalizzata (minuscole, senza accenti).",
+ "frasi": {
+  "telefono": [
+   "cellulare"
+  ],
+  "telefonino": [
+   "cellulare"
+  ],
+  "parla al telefono": [
+   "cellulare"
+  ],
+  "messaggi": [
+   "cellulare"
+  ],
+  "whatsapp": [
+   "cellulare"
+  ],
+  "auricolari": [
+   "cellulare"
+  ],
+  "col rosso": [
+   "semaforo-rosso"
+  ],
+  "con il rosso": [
+   "semaforo-rosso"
+  ],
+  "passato col rosso": [
+   "semaforo-rosso"
+  ],
+  "bruciato il rosso": [
+   "semaforo-rosso"
+  ],
+  "rosso": [
+   "semaforo-rosso"
+  ],
+  "precedenza": [
+   "precedenza",
+   "pedoni-precedenza"
+  ],
+  "non ha dato la precedenza": [
+   "precedenza"
+  ],
+  "da destra": [
+   "precedenza"
+  ],
+  "stop": [
+   "stop"
+  ],
+  "allo stop": [
+   "stop"
+  ],
+  "non si e fermato allo stop": [
+   "stop"
+  ],
+  "linea continua": [
+   "sorpasso-vietato",
+   "segnaletica"
+  ],
+  "sorpass": [
+   "sorpasso-vietato"
+  ],
+  "patente con se": [
+   "documenti-non-al-seguito"
+  ],
+  "patente a casa": [
+   "documenti-non-al-seguito"
+  ],
+  "libretto a casa": [
+   "documenti-non-al-seguito"
+  ],
+  "dimenticato": [
+   "documenti-non-al-seguito"
+  ],
+  "mai preso la patente": [
+   "guida-senza-patente"
+  ],
+  "mai presa la patente": [
+   "guida-senza-patente"
+  ],
+  "senza patente": [
+   "guida-senza-patente"
+  ],
+  "patente sospesa": [
+   "guida-patente-sospesa"
+  ],
+  "patente ritirata": [
+   "guida-patente-sospesa"
+  ],
+  "targa di un'altra": [
+   "targa-non-propria"
+  ],
+  "targa di un altra": [
+   "targa-non-propria"
+  ],
+  "targa falsa": [
+   "targa-non-propria"
+  ],
+  "targa clonata": [
+   "targa-non-propria"
+  ],
+  "neopatentato": [
+   "alcol-neopatentati"
+  ],
+  "ha bevuto": [
+   "ebbrezza-lieve",
+   "alcol-neopatentati"
+  ],
+  "ubriaco": [
+   "ebbrezza-lieve",
+   "ebbrezza-media"
+  ],
+  "alcol": [
+   "ebbrezza-lieve",
+   "ebbrezza-media",
+   "ebbrezza-grave"
+  ],
+  "etilometro": [
+   "proc:ebbrezza",
+   "rifiuto-alcoltest"
+  ],
+  "canne": [
+   "stupefacenti"
+  ],
+  "canna": [
+   "stupefacenti"
+  ],
+  "fumato": [
+   "stupefacenti"
+  ],
+  "cocaina": [
+   "stupefacenti"
+  ],
+  "drogato": [
+   "stupefacenti"
+  ],
+  "droga": [
+   "stupefacenti"
+  ],
+  "alt": [
+   "alt-non-ottemperato"
+  ],
+  "non si ferma": [
+   "alt-non-ottemperato"
+  ],
+  "paletta": [
+   "alt-non-ottemperato"
+  ],
+  "scappa al controllo": [
+   "alt-non-ottemperato"
+  ],
+  "non vuole dare i documenti": [
+   "rifiuto-esibire-documenti"
+  ],
+  "rifiuta i documenti": [
+   "rifiuto-esibire-documenti"
+  ],
+  "non mostra i documenti": [
+   "rifiuto-esibire-documenti"
+  ],
+  "dodici anni": [
+   "mono-minore-14"
+  ],
+  "12 anni": [
+   "mono-minore-14"
+  ],
+  "13 anni": [
+   "mono-minore-14"
+  ],
+  "ragazzino": [
+   "mono-minore-14",
+   "proc:minori"
+  ],
+  "bambino su monopattino": [
+   "mono-minore-14"
+  ],
+  "di traverso": [
+   "sosta-non-margine"
+  ],
+  "messa storta": [
+   "sosta-non-margine"
+  ],
+  "parcheggiata male": [
+   "sosta-non-margine",
+   "sosta-fuori-stalli"
+  ],
+  "freccia": [
+   "svolta-segnalazione"
+  ],
+  "frecce": [
+   "svolta-segnalazione",
+   "mono-frecce"
+  ],
+  "lampeggiatore": [
+   "svolta-segnalazione"
+  ],
+  "troppo vicino": [
+   "distanza-sicurezza"
+  ],
+  "attaccato al paraurti": [
+   "distanza-sicurezza"
+  ],
+  "tamponamento": [
+   "distanza-sicurezza",
+   "proc:incidente-stradale"
+  ],
+  "incinta": [
+   "sosta-rosa"
+  ],
+  "incinte": [
+   "sosta-rosa"
+  ],
+  "posto rosa": [
+   "sosta-rosa"
+  ],
+  "stallo rosa": [
+   "sosta-rosa"
+  ],
+  "cassonetto": [
+   "sosta-cassonetti"
+  ],
+  "cassonetti": [
+   "sosta-cassonetti"
+  ],
+  "spazzatura": [
+   "sosta-cassonetti"
+  ],
+  "incrocio": [
+   "sosta-intersezione",
+   "precedenza"
+  ],
+  "angolo": [
+   "sosta-intersezione"
+  ],
+  "chi guidava": [
+   "omessa-comunicazione-conducente"
+  ],
+  "dati del conducente": [
+   "omessa-comunicazione-conducente"
+  ],
+  "cancello": [
+   "passo-carrabile"
+  ],
+  "garage": [
+   "passo-carrabile"
+  ],
+  "passo carraio": [
+   "passo-carrabile"
+  ],
+  "biglietto": [
+   "sosta-tariffata"
+  ],
+  "grattino": [
+   "sosta-tariffata"
+  ],
+  "strisce blu": [
+   "sosta-tariffata"
+  ],
+  "parchimetro": [
+   "sosta-tariffata"
+  ],
+  "fermata del bus": [
+   "sosta-fermata-bus"
+  ],
+  "fermata autobus": [
+   "sosta-fermata-bus"
+  ],
+  "farmacia": [
+   "sosta-stallo-riservato"
+  ],
+  "posto riservato": [
+   "sosta-stallo-riservato"
+  ],
+  "aria condizionata": [
+   "motore-acceso-sosta"
+  ],
+  "motore acceso": [
+   "motore-acceso-sosta"
+  ],
+  "in due sul motorino": [
+   "moto-trasporto"
+  ],
+  "due persone sul motorino": [
+   "moto-trasporto"
+  ],
+  "in due sul monopattino": [
+   "mono-trasporto"
+  ],
+  "monopattino in due": [
+   "mono-trasporto"
+  ],
+  "scappato": [
+   "incidente-fuga-cose",
+   "fuga-lesioni"
+  ],
+  "fuga": [
+   "incidente-fuga-cose",
+   "fuga-lesioni"
+  ],
+  "pirata": [
+   "fuga-lesioni"
+  ],
+  "incidente": [
+   "proc:incidente-stradale"
+  ],
+  "sinistro": [
+   "proc:incidente-stradale"
+  ],
+  "carro attrezzi": [
+   "proc:rimozione"
+  ],
+  "rimozione": [
+   "proc:rimozione"
+  ],
+  "ganascia": [
+   "proc:rimozione"
+  ],
+  "targa estera": [
+   "proc:straniero"
+  ],
+  "straniero": [
+   "proc:straniero"
+  ],
+  "turista": [
+   "proc:straniero"
+  ],
+  "sequestro": [
+   "proc:assicurazione-sequestro"
+  ],
+  "minorenne": [
+   "proc:minori"
+  ],
+  "minore": [
+   "proc:minori"
+  ],
+  "posto di controllo": [
+   "proc:fermo-veicolo"
+  ],
+  "controllo veicolo": [
+   "proc:fermo-veicolo"
+  ],
+  "non ha con se": [
+   "documenti-non-al-seguito"
+  ],
+  "documenti a casa": [
+   "documenti-non-al-seguito"
+  ],
+  "bevuto": [
+   "ebbrezza-lieve",
+   "alcol-neopatentati"
+  ],
+  "birra": [
+   "ebbrezza-lieve"
+  ],
+  "vino": [
+   "ebbrezza-lieve"
+  ],
+  "alcolici": [
+   "ebbrezza-lieve"
+  ],
+  "brillo": [
+   "ebbrezza-lieve"
+  ],
+  "soffiare": [
+   "rifiuto-alcoltest",
+   "proc:ebbrezza"
+  ],
+  "non vuole soffiare": [
+   "rifiuto-alcoltest"
+  ],
+  "rifiuta di soffiare": [
+   "rifiuto-alcoltest"
+  ],
+  "alcoltest": [
+   "proc:ebbrezza",
+   "rifiuto-alcoltest"
+  ],
+  "pullman": [
+   "sosta-fermata-bus"
+  ],
+  "corriera": [
+   "sosta-fermata-bus"
+  ],
+  "fermata": [
+   "sosta-fermata-bus"
+  ],
+  "investito": [
+   "pedoni-precedenza",
+   "proc:incidente-stradale"
+  ],
+  "pedone": [
+   "pedoni-precedenza"
+  ],
+  "pedoni": [
+   "pedoni-precedenza"
+  ],
+  "andato via": [
+   "incidente-fuga-cose",
+   "fuga-lesioni"
+  ],
+  "andata via": [
+   "incidente-fuga-cose",
+   "fuga-lesioni"
+  ],
+  "urtato": [
+   "proc:incidente-stradale",
+   "incidente-fuga-cose"
+  ],
+  "ha urtato": [
+   "incidente-fuga-cose"
+  ],
+  "si e allontanato": [
+   "incidente-fuga-cose",
+   "fuga-lesioni"
+  ],
+  "chi era alla guida": [
+   "omessa-comunicazione-conducente"
+  ],
+  "chi era al volante": [
+   "omessa-comunicazione-conducente"
+  ],
+  "non ha comunicato": [
+   "omessa-comunicazione-conducente"
+  ],
+  "revisione": [
+   "revisione"
+  ],
+  "collaudo": [
+   "revisione"
+  ],
+  "assicurazione": [
+   "assicurazione"
+  ],
+  "polizza": [
+   "assicurazione"
+  ],
+  "km/h": [
+   "velocita-10-40",
+   "velocita-fino-10",
+   "velocita-40-60",
+   "velocita-oltre-60"
+  ],
+  "velocita": [
+   "velocita-10-40",
+   "velocita-non-adeguata"
+  ],
+  "correva": [
+   "velocita-10-40",
+   "velocita-non-adeguata"
+  ],
+  "posto per invalidi": [
+   "sosta-disabili"
+  ],
+  "invalidi": [
+   "sosta-disabili"
+  ],
+  "disabili": [
+   "sosta-disabili"
+  ],
+  "handicap": [
+   "sosta-disabili"
+  ],
+  "due stalli": [
+   "sosta-fuori-stalli"
+  ],
+  "a cavallo": [
+   "sosta-fuori-stalli"
+  ],
+  "fuori dallo stallo": [
+   "sosta-fuori-stalli"
+  ],
+  "fuori dalle strisce": [
+   "sosta-fuori-stalli"
+  ],
+  "marciapiede": [
+   "sosta-marciapiede"
+  ],
+  "seconda fila": [
+   "doppia-fila"
+  ],
+  "doppia fila": [
+   "doppia-fila"
+  ],
+  "passo carrabile": [
+   "passo-carrabile"
+  ],
+  "scrivendo": [
+   "cellulare"
+  ],
+  "smartphone": [
+   "cellulare"
+  ],
+  "cinture": [
+   "cinture"
+  ],
+  "cintura": [
+   "cinture"
+  ],
+  "seggiolino": [
+   "cinture"
+  ],
+  "casco": [
+   "casco"
+  ]
+ }
+}

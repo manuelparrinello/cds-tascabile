@@ -1,7 +1,7 @@
 name: Controllo albo pretorio Marsala
 on:
   schedule:
-    - cron: "41 5,8,11,14,17 * * *"   # 5 controlli al giorno (orari UTC)
+    - cron: "23 5-20 * * *"   # ogni ora dalle 6 alle 21 (GitHub può ritardare: vedi README)
   workflow_dispatch:
 permissions:
   contents: write

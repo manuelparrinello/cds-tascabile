@@ -1,16 +1,38 @@
-// Service worker: app shell in cache, dati aggiornati in background (stale-while-revalidate)
-const V = 'cds-v10';
-const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
-  'data/cds.json', 'data/prontuario.json', 'data/sinonimi.json', 'data/ordinanze.json', 'data/auto.json', 'data/altre-norme.json', 'data/procedure.json'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => Promise.all(SHELL.map(u => c.add(u).catch(() => {})))).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
+// Service worker di CdS Tascabile.
+// IMPORTANTE: a ogni rilascio cambia V, così i telefoni scaricano la nuova versione e mostrano il banner "Aggiorna".
+const V = 'cds-v11';
+const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png'];
+const DATI = ['data/prontuario.json', 'data/sinonimi.json', 'data/procedure.json', 'data/frasi.json', 'data/config.json', 'data/altre-norme.json', 'data/cds.json', 'data/auto.json', 'data/ordinanze.json'];
+
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(V).then(c => Promise.all([...SHELL, ...DATI].map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+
+// Dati: prima la rete (contenuti sempre aggiornati), con ripiego sulla copia salvata se la rete è lenta o assente.
+async function networkFirst(req) {
+  const c = await caches.open(V);
+  const net = fetch(req, { cache: 'no-cache' }).then(r => { if (r.ok) c.put(req, r.clone()); return r; });
+  const timeout = new Promise(res => setTimeout(res, 3500));
+  try {
+    const r = await Promise.race([net, timeout]);
+    if (r) return r;
+  } catch (_) { }
+  const cached = await c.match(req, { ignoreSearch: true });
+  return cached || net;
+}
+// App: copia salvata subito, aggiornata in background.
+async function staleWhileRevalidate(req) {
+  const c = await caches.open(V);
+  const u = new URL(req.url);
+  const cached = await c.match(req, { ignoreSearch: true }) || (u.pathname.endsWith('/') ? await c.match('index.html') : null);
+  const net = fetch(req).then(r => { if (r.ok) c.put(req, r.clone()); return r; }).catch(() => cached);
+  return cached || net;
+}
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-  e.respondWith(caches.open(V).then(async c => {
-    const key = u.pathname.endsWith('/') ? u.pathname + 'index.html' : u.pathname;
-    const cached = await c.match(e.request, { ignoreSearch: true }) || await c.match(key);
-    const net = fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => cached);
-    return cached || net;
-  }));
+  e.respondWith(u.pathname.includes('/data/') ? networkFirst(e.request) : staleWhileRevalidate(e.request));
 });

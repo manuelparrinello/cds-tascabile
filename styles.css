@@ -327,3 +327,35 @@ details.titolo[open] > summary svg { transform: rotate(90deg); }
 .atto.done .box::after { content: ""; width: 6px; height: 11px; border: solid #fff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg) translate(-1px, -1px); }
 .atto .an2 { font-weight: 650; }
 .atto .aq { font-size: 13.5px; color: var(--muted); }
+
+/* ---------- banner aggiornamento ---------- */
+.upd { position: fixed; left: 12px; right: 12px; bottom: calc(var(--tab-h) + 12px + env(safe-area-inset-bottom)); z-index: 60; background: var(--brand); color: #fff; border-radius: 14px; padding: 10px 10px 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; box-shadow: 0 8px 24px rgba(0,0,0,.25); font-size: 14.5px; font-weight: 600; max-width: 736px; margin: 0 auto; }
+.upd .btn.primary { background: #fff; color: var(--brand); border-color: #fff; }
+
+/* ---------- contrasto (WCAG AA) ---------- */
+.cat-chip, .cinf a, .refs a, .badge.conc { color: color-mix(in srgb, var(--cat, var(--accent)) 62%, #000); }
+.cinf a { background: color-mix(in srgb, var(--cat, var(--accent)) 9%, var(--surface)); }
+.tile .lbl, .tile .sub, .stat .txt b { opacity: 1; }
+.tile.rid { color: #11603c; }
+.stat.acc, .callout { color: #864000; }
+.badge.conc { color: #3730a3; }
+:root[data-theme="dark"] .cat-chip, :root[data-theme="dark"] .cinf a, :root[data-theme="dark"] .refs a { color: color-mix(in srgb, var(--cat, var(--accent)) 45%, #fff); }
+:root[data-theme="dark"] .cinf a { background: color-mix(in srgb, var(--cat, var(--accent)) 18%, var(--surface)); }
+:root[data-theme="dark"] .tile.rid { color: var(--ok-ink); }
+:root[data-theme="dark"] .stat.acc, :root[data-theme="dark"] .callout { color: var(--warn); }
+:root[data-theme="dark"] .badge.conc { color: var(--indigo); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .cat-chip, :root:not([data-theme="light"]) .cinf a, :root:not([data-theme="light"]) .refs a { color: color-mix(in srgb, var(--cat, var(--accent)) 45%, #fff); }
+  :root:not([data-theme="light"]) .cinf a { background: color-mix(in srgb, var(--cat, var(--accent)) 18%, var(--surface)); }
+  :root:not([data-theme="light"]) .tile.rid { color: var(--ok-ink); }
+  :root:not([data-theme="light"]) .stat.acc, :root:not([data-theme="light"]) .callout { color: var(--warn); }
+  :root:not([data-theme="light"]) .badge.conc { color: var(--indigo); }
+}
+.callout.info { color: var(--text); }
+.callout.danger { color: var(--danger); }
+:root[data-theme="dark"] mark { color: #fff; background: #7a5d00; }
+:root[data-theme="dark"] .badge.pen { background: #b42318; color: #fff; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) mark { color: #fff; background: #7a5d00; }
+  :root:not([data-theme="light"]) .badge.pen { background: #b42318; color: #fff; }
+}
