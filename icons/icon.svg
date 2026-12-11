@@ -1,48 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1d4fa8"/>
-      <stop offset="1" stop-color="#0c2457"/>
-    </linearGradient>
-    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#e8edf6"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2a5c"/><stop offset="1" stop-color="#081a3d"/></linearGradient>
+    <radialGradient id="disc" cx="0.45" cy="0.38" r="0.7"><stop offset="0" stop-color="#2f6fd6"/><stop offset="1" stop-color="#1546a3"/></radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="0.55" stop-color="#f2b632"/><stop offset="1" stop-color="#c98a12"/></linearGradient>
   </defs>
   <rect width="512" height="512" fill="url(#bg)"/>
-  <!-- strada -->
-  <path d="M0 410 H512 V512 H0 Z" fill="#0a1d47"/>
-  <path d="M0 410 H512" stroke="#f5c542" stroke-width="6"/>
-  <g fill="#f5f7fb"><rect x="40" y="452" width="62" height="12" rx="3"/><rect x="152" y="452" width="62" height="12" rx="3"/><rect x="298" y="452" width="62" height="12" rx="3"/><rect x="410" y="452" width="62" height="12" rx="3"/></g>
-  <g fill="url(#stone)">
-    <!-- torri campanarie -->
-    <rect x="96" y="180" width="62" height="230"/>
-    <rect x="354" y="180" width="62" height="230"/>
-    <path d="M90 182 H164 V170 H90 Z"/><path d="M348 182 H422 V170 H348 Z"/>
-    <path d="M102 170 Q127 118 152 170 Z"/><path d="M360 170 Q385 118 410 170 Z"/>
-    <rect x="124" y="104" width="6" height="22"/><rect x="382" y="104" width="6" height="22"/>
-    <!-- ordine inferiore -->
-    <rect x="150" y="270" width="212" height="140"/>
-    <rect x="142" y="262" width="228" height="14" rx="2"/>
-    <!-- ordine superiore -->
-    <rect x="196" y="172" width="120" height="92"/>
-    <path d="M196 264 Q176 262 168 276 H196 Z"/><path d="M316 264 Q336 262 344 276 H316 Z"/>
-    <rect x="188" y="164" width="136" height="12" rx="2"/>
-    <!-- timpano e croce -->
-    <path d="M186 166 L256 116 L326 166 Z"/>
-    <rect x="252" y="80" width="8" height="40"/><rect x="242" y="92" width="28" height="7"/>
+  <!-- segnale tondo: bordo rosso (gonfalone), anello bianco, disco blu -->
+  <circle cx="256" cy="256" r="204" fill="#c62828"/>
+  <circle cx="256" cy="256" r="190" fill="#ffffff"/>
+  <circle cx="256" cy="256" r="172" fill="url(#disc)"/>
+  <!-- alloro -->
+  <g fill="#7ccf7a">
+    <g id="ramo">
+      <path d="M150 352 C 120 300, 118 230, 146 172" fill="none" stroke="#7ccf7a" stroke-width="7" stroke-linecap="round"/>
+      <ellipse cx="128" cy="318" rx="10" ry="22" transform="rotate(-28 128 318)"/>
+      <ellipse cx="150" cy="300" rx="9" ry="20" transform="rotate(38 150 300)"/>
+      <ellipse cx="118" cy="276" rx="10" ry="22" transform="rotate(-12 118 276)"/>
+      <ellipse cx="140" cy="258" rx="9" ry="20" transform="rotate(48 140 258)"/>
+      <ellipse cx="116" cy="232" rx="9" ry="21" transform="rotate(4 116 232)"/>
+      <ellipse cx="137" cy="216" rx="8" ry="19" transform="rotate(55 137 216)"/>
+      <ellipse cx="124" cy="190" rx="8" ry="19" transform="rotate(18 124 190)"/>
+    </g>
+    <use href="#ramo" transform="translate(512 0) scale(-1 1)"/>
   </g>
-  <g fill="#173f8a">
-    <!-- portali -->
-    <path d="M232 410 V346 Q256 318 280 346 V410 Z"/>
-    <path d="M170 410 V364 Q184 348 198 364 V410 Z"/>
-    <path d="M314 410 V364 Q328 348 342 364 V410 Z"/>
-    <!-- finestrone e finestre torri -->
-    <path d="M238 252 V212 Q256 192 274 212 V252 Z"/>
-    <path d="M115 250 V222 Q127 208 139 222 V250 Z"/><path d="M373 250 V222 Q385 208 397 222 V250 Z"/>
-    <circle cx="256" cy="148" r="9"/>
+  <!-- lira -->
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- bracci: si allargano e terminano con riccioli verso l'esterno -->
+    <path d="M232 322 C 196 300, 178 258, 186 214 C 190 190, 182 170, 164 162 C 150 156, 146 140, 160 134" stroke-width="17"/>
+    <path d="M280 322 C 316 300, 334 258, 326 214 C 322 190, 330 170, 348 162 C 362 156, 366 140, 352 134" stroke-width="17"/>
   </g>
-  <!-- colonne -->
-  <g fill="#c9d4e8"><rect x="214" y="282" width="7" height="128"/><rect x="291" y="282" width="7" height="128"/><rect x="157" y="282" width="6" height="128"/><rect x="349" y="282" width="6" height="128"/>
-  <rect x="226" y="184" width="6" height="76"/><rect x="280" y="184" width="6" height="76"/></g>
+  <!-- traversa -->
+  <rect x="178" y="191" width="156" height="14" rx="7" fill="#f5c040"/>
+  <!-- corde -->
+  <g stroke="#fff4cf" stroke-width="3.4" stroke-linecap="round">
+    <line x1="230" y1="204" x2="234" y2="318"/><line x1="245" y1="204" x2="247" y2="318"/><line x1="259" y1="204" x2="259" y2="318"/><line x1="273" y1="204" x2="271" y2="318"/><line x1="288" y1="204" x2="284" y2="318"/>
+  </g>
+  <!-- cassa armonica -->
+  <path d="M204 312 H308 C 308 344, 286 364, 256 364 C 226 364, 204 344, 204 312 Z" fill="url(#gold)"/>
+  <rect x="228" y="322" width="56" height="6" rx="3" fill="#b77a0c"/>
 </svg>

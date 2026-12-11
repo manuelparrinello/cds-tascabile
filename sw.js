@@ -1,6 +1,6 @@
 // Service worker di CdS Tascabile.
 // IMPORTANTE: a ogni rilascio cambia V, così i telefoni scaricano la nuova versione e mostrano il banner "Aggiorna".
-const V = 'cds-v12';
+const V = 'cds-v13';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 const DATI = ['data/prontuario.json', 'data/sinonimi.json', 'data/procedure.json', 'data/frasi.json', 'data/config.json', 'data/altre-norme.json', 'data/cds.json', 'data/auto.json', 'data/ordinanze.json'];
 
