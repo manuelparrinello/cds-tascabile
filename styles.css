@@ -359,3 +359,26 @@ details.titolo[open] > summary svg { transform: rotate(90deg); }
   :root:not([data-theme="light"]) mark { color: #fff; background: #7a5d00; }
   :root:not([data-theme="light"]) .badge.pen { background: #b42318; color: #fff; }
 }
+
+/* ---------- ordinanze: sintesi e mappe ---------- */
+.mapbox { height: 300px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); margin: 10px 0 6px; background: var(--surface-2); z-index: 0; position: relative; }
+.maperr { padding: 20px; color: var(--muted); text-align: center; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); margin: 4px 2px 6px; }
+.legend i { display: inline-block; width: 18px; height: 6px; border-radius: 3px; margin-right: 6px; vertical-align: 2px; }
+.stato { display: inline-block; font-size: 12.5px; font-weight: 800; color: #fff; background: var(--c); border-radius: 999px; padding: 3px 10px; }
+.stato.big { font-size: 13.5px; padding: 4px 12px; }
+.mchips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 7px; }
+.mchip { font-size: 12px; font-weight: 700; border-radius: 7px; padding: 2px 8px; color: color-mix(in srgb, var(--c) 65%, #000); background: color-mix(in srgb, var(--c) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--c) 30%, transparent); }
+.misura { border-left: 5px solid var(--c); padding: 12px 14px; }
+.misura .mh { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.misura .mt { font-weight: 800; color: color-mix(in srgb, var(--c) 70%, #000); }
+.misura .mo { font-size: 13px; font-weight: 700; background: var(--surface-2); border-radius: 7px; padding: 2px 8px; }
+.misura .md { margin-top: 6px; font-size: 14.5px; }
+.luoghi { margin: 8px 0 0; padding-left: 18px; font-size: 14.5px; }
+.luoghi li { margin: 3px 0; }
+.luoghi span { color: var(--muted); }
+ul.plain { margin: 0; padding-left: 18px; } ul.plain li { margin: 4px 0; }
+.chips.seg .chip { font-weight: 700; }
+.leaflet-popup-content { font: 14px/1.4 system-ui, sans-serif; }
+:root[data-theme="dark"] .misura .mt, :root[data-theme="dark"] .mchip { color: color-mix(in srgb, var(--c) 45%, #fff); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .misura .mt, :root:not([data-theme="light"]) .mchip { color: color-mix(in srgb, var(--c) 45%, #fff); } }

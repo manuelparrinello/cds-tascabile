@@ -13,13 +13,29 @@ ABBR = [(r"\bp\.?\s?zz?a\b\.?", "piazza"), (r"\bp\.?za\b\.?", "piazza"), (r"\bv\
 TIPI = r"^(via|viale|vicolo|piazza|piazzale|largo|corso|lungomare|contrada|strada|traversa|cortile|salita|discesa|baglio|rotatoria|banchina|molo|lungo)\b"
 
 
+ROMANI = {"i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8, "ix": 9, "x": 10, "xi": 11, "xii": 12, "xiii": 13, "xiv": 14, "xv": 15, "xvi": 16, "xvii": 17, "xviii": 18, "xix": 19, "xx": 20, "xxi": 21, "xxii": 22, "xxiii": 23, "xxiv": 24, "xxv": 25, "xxvi": 26, "xxvii": 27, "xxviii": 28, "xxix": 29, "xxx": 30, "xxxi": 31}
+PAROLE = {"uno": 1, "primo": 1, "due": 2, "tre": 3, "quattro": 4, "cinque": 5, "sei": 6, "sette": 7, "otto": 8, "nove": 9, "dieci": 10, "undici": 11, "dodici": 12, "tredici": 13, "quattordici": 14, "quindici": 15, "sedici": 16, "diciassette": 17, "diciotto": 18, "diciannove": 19, "venti": 20, "ventuno": 21, "ventidue": 22, "ventitre": 23, "ventiquattro": 24, "venticinque": 25, "ventisei": 26, "ventisette": 27, "ventotto": 28, "ventinove": 29, "trenta": 30, "trentuno": 31}
+MESI = r"(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre)"
+
+
+def numeri(s):
+    # "via xi maggio" / "via undici maggio" -> "via 11 maggio" (solo davanti ai mesi, per non toccare i nomi)
+    def r(m):
+        w = m.group(1)
+        n = ROMANI.get(w) or PAROLE.get(w)
+        return f"{n} {m.group(2)}" if n else m.group(0)
+    return re.sub(r"\b([a-z]+|\d+)\s+" + MESI + r"\b", r, s)
+
+
 def norm(s):
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
     for a, b in ABBR:
         s = re.sub(a, b, s)
     s = re.sub(r"[’'`\".,;:()\-–/]", " ", s)
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\bs\s?s\s?(\d+)", r"ss\1", s)
+    s = re.sub(r"\bs\s?p\s?(\d+)", r"sp\1", s)
+    return numeri(re.sub(r"\s+", " ", s).strip())
 
 
 def senza_tipo(s):
@@ -28,6 +44,18 @@ def senza_tipo(s):
 
 class Strade:
     def __init__(self, data):
+        data = dict(data)
+        unione = {}
+        for nome, e in list(data.items()):
+            if " / " in nome:
+                for parte in nome.split(" / "):
+                    u = unione.setdefault(parte.strip(), {"tipo": "linea", "seg": []})
+                    u["seg"].extend(e["seg"])
+        for k, v in unione.items():
+            if k in data:
+                data[k] = {"tipo": data[k]["tipo"], "seg": data[k]["seg"] + v["seg"]}
+            else:
+                data[k] = v
         self.data = data
         self.idx = {}
         for nome in data:

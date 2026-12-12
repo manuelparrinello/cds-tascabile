@@ -1,8 +1,8 @@
 // Service worker di CdS Tascabile.
 // IMPORTANTE: a ogni rilascio cambia V, così i telefoni scaricano la nuova versione e mostrano il banner "Aggiorna".
-const V = 'cds-v13';
+const V = 'cds-v14';
 const SHELL = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
-const DATI = ['data/prontuario.json', 'data/sinonimi.json', 'data/procedure.json', 'data/frasi.json', 'data/config.json', 'data/altre-norme.json', 'data/cds.json', 'data/auto.json', 'data/ordinanze.json'];
+const DATI = ['data/prontuario.json', 'data/sinonimi.json', 'data/procedure.json', 'data/frasi.json', 'data/config.json', 'data/altre-norme.json', 'data/cds.json', 'data/auto.json', 'data/ordinanze.json', 'data/ordinanze-sintesi.json', 'data/ordinanze-geo.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => Promise.all([...SHELL, ...DATI].map(u => c.add(new Request(u, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting()));

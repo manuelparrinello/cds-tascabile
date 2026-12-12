@@ -747,33 +747,161 @@ function viewCodice() {
 
 function fmtDate(s) { if (!s) return '—'; const m = String(s).match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[3]}/${m[2]}/${m[1]}` : s; }
 
+/* ---------------- ordinanze di Marsala: sintesi e mappe ---------------- */
+const MIS = {
+  divieto_transito: { l: 'Divieto di transito', c: '#dc2626', inf: 'ordinanza-comunale' },
+  divieto_sosta_rimozione: { l: 'Divieto di sosta con rimozione', c: '#2563eb', inf: 'sosta-divieto-centro' },
+  divieto_fermata: { l: 'Divieto di fermata', c: '#1d4ed8', inf: 'ordinanza-comunale' },
+  senso_unico: { l: 'Senso unico', c: '#7c3aed', inf: 'ordinanza-comunale' },
+  senso_unico_alternato: { l: 'Senso unico alternato', c: '#d97706' },
+  obbligo_direzione: { l: 'Obbligo di direzione', c: '#0d9488', inf: 'segnaletica' },
+  limitazione_mezzi: { l: 'Limitazione mezzi pesanti', c: '#475569', inf: 'ordinanza-comunale' },
+  stallo_riservato: { l: 'Stallo riservato', c: '#0284c7', inf: 'sosta-disabili' },
+  altro: { l: 'Altra disciplina', c: '#64748b' },
+};
+const misInfo = t => MIS[t] || MIS.altro;
+const oggiISO = () => { const d = new Date(); return new Date(d.getTime() - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
+const ddmm = s => s ? s.slice(8, 10) + '/' + s.slice(5, 7) : '';
+function statoOrd(s) {
+  if (!s) return null;
+  const t = oggiISO(), p = s.periodo || {};
+  if (s.annullata_da) return { k: 'annullata', l: 'Annullata', c: '#64748b' };
+  if (s.giorni) {
+    if (s.giorni.includes(t)) return { k: 'attiva', l: 'Oggi', c: '#16a34a' };
+    const next = s.giorni.find(g => g > t);
+    return next ? { k: 'futura', l: 'Prossima: ' + ddmm(next), c: '#d97706' } : { k: 'scaduta', l: 'Scaduta', c: '#64748b' };
+  }
+  if (p.dal && t < p.dal) return { k: 'futura', l: 'Dal ' + ddmm(p.dal), c: '#d97706' };
+  if (p.al && t > p.al) return { k: 'scaduta', l: 'Scaduta', c: '#64748b' };
+  if (p.dal === t && p.al === t) return { k: 'attiva', l: 'Oggi', c: '#16a34a' };
+  return { k: 'attiva', l: s.permanente ? 'In vigore' : 'In vigore' + (p.al ? ' fino al ' + ddmm(p.al) : ''), c: '#16a34a' };
+}
+const misAttiva = (m, s) => { const t = oggiISO(); return !(m.dal && t < m.dal) && !(m.al && t > m.al) && statoOrd(s).k === 'attiva'; };
+let ordExtraPromise = null;
+function loadOrdExtra() {
+  return ordExtraPromise ||= Promise.all([loadJSON('data/ordinanze-sintesi.json', { sintesi: {} }), loadJSON('data/ordinanze-geo.json', {})])
+    .then(([s, g]) => { DATA.ordSint = s.sintesi || {}; DATA.ordGeo = g || {}; });
+}
+let leafletPromise = null;
+function loadLeaflet() {
+  if (window.L) return Promise.resolve();
+  return leafletPromise ||= new Promise((res, rej) => {
+    const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css'; document.head.append(css);
+    const js = document.createElement('script'); js.src = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'; js.onload = res; js.onerror = rej; document.head.append(js);
+  });
+}
+// disegna i luoghi di una o più ordinanze; ritorna l'elenco dei luoghi non trovati
+async function disegnaMappa(el, items) {
+  try { await loadLeaflet(); } catch { el.innerHTML = '<div class="maperr">Mappa non disponibile senza connessione.</div>'; return; }
+  const map = L.map(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, tap: true });
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
+  const b = L.latLngBounds([]);
+  for (const { id, s, feats, soloAttive } of items) {
+    for (const f of feats || []) {
+      if (!f.coords) continue;
+      const m = s.misure[f.m]; if (!m) continue;
+      if (soloAttive && !misAttiva(m, s)) continue;
+      const mi = misInfo(m.tipo);
+      const pop = `<b>${esc(mi.l)}</b><br>${esc(f.nome)}${m.orari ? '<br>' + esc(m.orari) : ''}${items.length > 1 ? `<br><a href="#/ord/${id}">Apri la sintesi ›</a>` : ''}`;
+      for (const seg of f.coords) {
+        let lay;
+        if (seg.length === 1) lay = L.circleMarker(seg[0], { radius: 9, color: mi.c, weight: 3, fillOpacity: .35 });
+        else if (f.tipo === 'area') lay = L.polygon(seg, { color: mi.c, weight: 3, fillOpacity: .3 });
+        else lay = L.polyline(seg, { color: mi.c, weight: f.tratto_non_trovato ? 5 : 7, opacity: .85, dashArray: f.tratto_non_trovato ? '8 8' : null });
+        lay.bindPopup(pop).addTo(map); b.extend(lay.getBounds ? lay.getBounds() : L.latLng(seg[0]));
+      }
+    }
+  }
+  if (b.isValid()) map.fitBounds(b.pad(0.15), { maxZoom: 17 }); else map.setView([37.7988, 12.4363], 14);
+  setTimeout(() => map.invalidateSize(), 200);
+}
+function ordCard(o) {
+  const s = DATA.ordSint[o.id], st = statoOrd(s);
+  const nuova = o.rilevata && Date.now() - Date.parse(o.rilevata) < 7 * 864e5;
+  const href = s ? `#/ord/${o.id}` : (o.pdf || o.url);
+  return `<a class="card item ordc" href="${esc(href)}" ${s ? '' : 'target="_blank" rel="noopener"'}><div class="row"><div class="grow">
+    <div class="kicker">${esc(o.tipo || 'Ordinanza')} n. ${esc(o.numero || '—')} del ${esc(fmtDate(o.data))} ${nuova ? '<span class="badge acc">Nuova</span>' : ''}</div>
+    <div class="ttl ${s ? '' : 'clamp'}">${esc(s ? s.titolo : o.oggetto)}</div>
+    ${s ? `<div class="sub">${esc(s.periodo?.testo || '')}</div><div class="mchips">${st ? `<span class="stato" style="--c:${st.c}">${esc(st.l)}</span>` : ''}${[...new Set(s.misure.map(m => m.tipo))].map(t => `<span class="mchip" style="--c:${misInfo(t).c}">${esc(misInfo(t).l)}</span>`).join('')}</div>`
+      : (o.pubblicazione ? `<div class="sub">In pubblicazione ${esc(o.pubblicazione)} · sintesi non disponibile</div>` : '')}
+    </div>${s ? ICON.chev : ICON.ext}</div></a>`;
+}
 function viewMarsala(params) {
   setTitle('Ordinanze Marsala'); setTab('marsala');
-  if (!DATA.ordLoaded) { view.innerHTML = '<div class="loading">Caricamento delle ordinanze…</div>'; loadOrd().then(() => { if (location.hash.startsWith('#/marsala')) viewMarsala(params); }); return; }
+  if (!DATA.ordLoaded || !DATA.ordSint) {
+    view.innerHTML = '<div class="loading">Caricamento delle ordinanze…</div>';
+    Promise.all([loadOrd(), loadOrdExtra()]).then(() => { if (location.hash.startsWith('#/marsala')) viewMarsala(params); }); return;
+  }
   const { meta = {}, ordinanze = [] } = DATA.ord;
   const q = params.get('q') || '';
-  const tipi = [...new Set(ordinanze.map(o => o.tipo).filter(Boolean))];
-  const sel = params.get('tipo');
+  const vista = params.get('v') || 'oggi';
+  const attive = ordinanze.filter(o => { const st = statoOrd(DATA.ordSint[o.id]); return st && st.k === 'attiva'; });
+  const prossime = ordinanze.filter(o => { const st = statoOrd(DATA.ordSint[o.id]); return st && st.k === 'futura'; });
   view.innerHTML = `
-  <div class="searchbox"><label class="searchfield">${ICON.search}
-    <input id="oq" type="search" placeholder="Cerca nelle ordinanze (via, oggetto, numero)" value="${esc(q)}" autocomplete="off"></label></div>
-  ${tipi.length > 1 ? `<div class="chips"><a class="chip ${!sel ? 'sel' : ''}" href="#/marsala">Tutte</a>${tipi.map(t => `<a class="chip ${sel === t ? 'sel' : ''}" href="#/marsala?tipo=${encodeURIComponent(t)}">${esc(t)}</a>`).join('')}</div>` : ''}
-  <div id="olist"></div>
-  <p class="foot">${meta.ultimo_controllo ? 'Ultimo controllo dell’albo: ' + esc(fmtDateTime(meta.ultimo_controllo)) + '<br>' : ''}Fonte: Albo pretorio online del Comune di Marsala. Fa fede il provvedimento pubblicato.</p>`;
+  <div class="chips seg"><a class="chip ${vista === 'oggi' ? 'sel' : ''}" href="#/marsala?v=oggi">In vigore oggi · ${attive.length}</a><a class="chip ${vista === 'tutte' ? 'sel' : ''}" href="#/marsala?v=tutte">Tutte · ${ordinanze.length}</a></div>
+  ${vista === 'oggi' ? `
+    <div class="mapbox" id="mapAll"></div>
+    <div class="legend">${Object.entries(MIS).filter(([k]) => attive.some(o => DATA.ordSint[o.id].misure.some(m => m.tipo === k))).map(([k, v]) => `<span><i style="background:${v.c}"></i>${esc(v.l)}</span>`).join('')}</div>
+    <div class="section-title">In vigore oggi · ${attive.length}</div>
+    <div class="list">${attive.map(ordCard).join('') || '<div class="empty"><p>Nessuna ordinanza sintetizzata in vigore oggi.</p></div>'}</div>
+    ${prossime.length ? `<div class="section-title">Prossime</div><div class="list">${prossime.map(ordCard).join('')}</div>` : ''}`
+  : `<div class="searchbox"><label class="searchfield">${ICON.search}
+    <input id="oq" type="search" placeholder="Cerca per via, oggetto o numero" value="${esc(q)}" autocomplete="off"></label></div>
+    <div id="olist"></div>`}
+  <p class="foot">${meta.ultimo_controllo ? 'Ultimo controllo dell’albo: ' + esc(fmtDateTime(meta.ultimo_controllo)) + '<br>' : ''}Le sintesi aiutano la consultazione: fa fede il provvedimento pubblicato all'albo pretorio.</p>`;
+  if (vista === 'oggi') {
+    disegnaMappa($('#mapAll'), attive.map(o => ({ id: o.id, s: DATA.ordSint[o.id], feats: DATA.ordGeo[o.id], soloAttive: true })));
+    return;
+  }
   const render = () => {
     const nq = norm($('#oq').value);
-    const list = ordinanze.filter(o => (!sel || o.tipo === sel) && (!nq || nq.split(' ').every(w => norm([o.numero, o.oggetto, o.tipo, o.data, o.testo].join(' ')).includes(w))));
-    const now = Date.now();
-    $('#olist').innerHTML = list.length ? `<div class="list">${list.map(o => {
-      const nuova = o.rilevata && now - Date.parse(o.rilevata) < 7 * 864e5;
-      return `<a class="card item" href="${esc(o.pdf || o.url)}" target="_blank" rel="noopener"><div class="row"><div class="grow">
-        <div class="kicker">${esc(o.tipo || 'Ordinanza')} n. ${esc(o.numero || '—')} del ${esc(fmtDate(o.data))} ${nuova ? '<span class="badge acc">Nuova</span>' : ''}</div>
-        <div class="ttl clamp">${esc(o.oggetto)}</div>
-        ${o.pubblicazione ? `<div class="sub">In pubblicazione ${esc(o.pubblicazione)}</div>` : ''}</div>${ICON.ext}</div></a>`;
-    }).join('')}</div>` : `<div class="empty">${ICON.doc}<p>${ordinanze.length ? 'Nessuna ordinanza corrisponde alla ricerca.' : 'L’archivio delle ordinanze si popolerà con il primo controllo automatico dell’albo pretorio.'}</p></div>`;
+    const list = ordinanze.filter(o => !nq || nq.split(' ').every(w => norm([o.numero, o.oggetto, o.tipo, o.data, o.testo, JSON.stringify(DATA.ordSint[o.id] || '')].join(' ')).includes(w)));
+    $('#olist').innerHTML = list.length ? `<div class="list">${list.map(ordCard).join('')}</div>` : `<div class="empty">${ICON.doc}<p>Nessuna ordinanza corrisponde alla ricerca.</p></div>`;
   };
   $('#oq').addEventListener('input', render);
   render();
+}
+function viewOrd(id) {
+  setTab('marsala');
+  if (!DATA.ordLoaded || !DATA.ordSint) {
+    setTitle('Ordinanza', true); view.innerHTML = '<div class="loading">Caricamento…</div>';
+    Promise.all([loadOrd(), loadOrdExtra()]).then(() => { if (location.hash.startsWith('#/ord/')) viewOrd(id); }); return;
+  }
+  const o = DATA.ord.ordinanze.find(x => x.id === id), s = DATA.ordSint[id];
+  if (!o || !s) { setTitle('Ordinanza', true); view.innerHTML = '<div class="empty"><p>Sintesi non disponibile.</p></div>'; return; }
+  setTitle('Ordinanza n. ' + o.numero, true);
+  const st = statoOrd(s), feats = DATA.ordGeo[id] || [];
+  const nonTrov = feats.filter(f => !f.trovato).map(f => f.nome);
+  const tratti = feats.filter(f => f.tratto_non_trovato).map(f => f.nome);
+  const contest = [...new Set(s.misure.map(m => m.inf || misInfo(m.tipo).inf).filter(Boolean))];
+  const rel = s.annulla ? DATA.ord.ordinanze.find(x => x.id === s.annulla) : s.annullata_da ? DATA.ord.ordinanze.find(x => x.id === s.annullata_da) : null;
+  view.innerHTML = `
+  <div class="inf-head"><span class="stato big" style="--c:${st.c}">${esc(st.l)}</span><h2>${esc(s.titolo)}</h2>
+    <div class="crumbs">${esc(o.tipo)} n. ${esc(o.numero)} del ${esc(fmtDate(o.data))}${s.motivo ? ' · ' + esc(s.motivo) : ''}</div></div>
+  ${rel ? `<a class="callout ${s.annullata_da ? 'danger' : ''}" style="display:block" href="#/ord/${rel.id}">${s.annullata_da ? 'Annullata e sostituita dalla' : 'Questa ordinanza annulla la'} n. ${esc(rel.numero)} ›</a>` : ''}
+  <div class="citbox" style="font-size:16px;font-weight:700"><span>${esc(s.periodo?.testo || '')}</span></div>
+  ${feats.some(f => f.coords) ? `<div class="mapbox" id="mapOrd"></div>
+    <div class="legend">${[...new Set(s.misure.map(m => m.tipo))].map(t => `<span><i style="background:${misInfo(t).c}"></i>${esc(misInfo(t).l)}</span>`).join('')}</div>` : ''}
+  ${nonTrov.length ? `<p class="hint">Non disegnati sulla mappa: ${nonTrov.map(esc).join(', ')}.</p>` : ''}
+  ${tratti.length ? `<p class="hint">Tratto non individuato con precisione (linea tratteggiata = intera strada): ${[...new Set(tratti)].map(esc).join(', ')}.</p>` : ''}
+  ${s.misure.length ? `<div class="section-title">Misure</div>` : ''}
+  <div class="list">${s.misure.map(m => { const mi = misInfo(m.tipo); const att = misAttiva(m, s); return `
+    <div class="card misura" style="--c:${mi.c}">
+      <div class="mh"><span class="mt">${esc(mi.l)}</span>${m.orari ? `<span class="mo">${esc(m.orari)}</span>` : ''}${m.al && oggiISO() > m.al ? '<span class="badge">conclusa</span>' : ''}</div>
+      ${m.dettagli ? `<div class="md">${esc(m.dettagli)}</div>` : ''}
+      <ul class="luoghi">${(m.luoghi || []).map(l => `<li><b>${esc(l.strada)}</b>${l.da ? ` · da ${esc(l.da)} a ${esc(l.a || '')}` : ''}${l.nota ? `<span> · ${esc(l.nota)}</span>` : ''}</li>`).join('')}</ul>
+    </div>`; }).join('')}</div>
+  ${s.deroghe && s.deroghe.length ? `<div class="section-title">Chi può passare o sostare</div><div class="card note" style="color:var(--text)"><ul class="plain">${s.deroghe.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : ''}
+  ${s.da_sapere && s.da_sapere.length ? `<div class="section-title">Da sapere</div>${s.da_sapere.map(d => `<div class="callout">${esc(d)}</div>`).join('')}` : ''}
+  ${contest.length ? `<div class="section-title">Cosa contestare</div>${infChips(contest)}` : ''}
+  <div class="toolbar" style="margin-top:16px">
+    ${o.pdf ? `<a class="btn primary" href="${esc(o.pdf)}" target="_blank" rel="noopener">${ICON.doc}Testo integrale (PDF)</a>` : ''}
+    <a class="btn" href="${esc(o.url)}" target="_blank" rel="noopener">${ICON.ext}Albo pretorio</a>
+    ${segnalaBtn('ordinanza ' + o.numero)}
+  </div>
+  <p class="foot">Sintesi a supporto della consultazione: fa fede il provvedimento pubblicato.</p>`;
+  if ($('#mapOrd')) disegnaMappa($('#mapOrd'), [{ id, s, feats }]);
+  window.scrollTo(0, 0);
 }
 function fmtDateTime(s) { const d = new Date(s); return isNaN(d) ? s : d.toLocaleString('it-IT', { dateStyle: 'short', timeStyle: 'short' }); }
 
@@ -824,6 +952,7 @@ function route() {
     case 'violazioni': return viewViolazioni(p[1], params);
     case 'procedure': return viewProcList();
     case 'proc': return viewProc(p[1]);
+    case 'ord': return viewOrd(p[1]);
     case 'infrazioni': return viewInfList(params);
     case 'codice': return viewCodice();
     case 'marsala': return viewMarsala(params);

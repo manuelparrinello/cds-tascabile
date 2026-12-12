@@ -11,6 +11,7 @@ QUERY = """
 area["boundary"="administrative"]["admin_level"="8"]["name"="Marsala"]->.m;
 (
   way["highway"]["name"](area.m);
+  way["highway"]["ref"~"^S[SP]"](area.m);
   way["place"="square"]["name"](area.m);
   relation["place"="square"]["name"](area.m);
   node["place"="square"]["name"](area.m);
@@ -38,7 +39,7 @@ def main():
     js = fetch()
     out = {}
     for el in js["elements"]:
-        name = el.get("tags", {}).get("name")
+        name = el.get("tags", {}).get("name") or el.get("tags", {}).get("ref")
         if not name:
             continue
         tags = el["tags"]
@@ -61,6 +62,10 @@ def main():
         if tipo == "area":
             e["tipo"] = "area"
         e["seg"].append(seg)
+        # strade statali e provinciali anche per sigla: "SS115", "SP21"
+        ref = tags.get("ref", "").replace(" ", "").upper()
+        if ref.startswith(("SS", "SP")) and tipo == "linea":
+            out.setdefault(ref, {"tipo": "linea", "seg": []})["seg"].append(seg)
     json.dump(out, open("scripts/strade-marsala.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"{len(out)} nomi di strade e piazze")
 
