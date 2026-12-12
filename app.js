@@ -817,13 +817,16 @@ async function disegnaMappa(el, items) {
           ? L.polyline(seg, { color: mi.c, weight: 14, opacity: .45, lineCap: 'butt', dashArray: f.tratto_non_trovato ? '10 8' : null })
           : L.polyline(seg, { color: mi.c, weight: 5, opacity: .95, dashArray: f.tratto_non_trovato ? '8 8' : null });
         lay.bindPopup(pop).addTo(map);
-        // tratti molto corti (pochi metri): aggiungo un cerchio perché a zoom basso la linea sparisce
-        if (seg.length > 1 && f.tipo !== 'area' && lay.getBounds().getNorthWest().distanceTo(lay.getBounds().getSouthEast()) < 60)
-          L.circleMarker(lay.getBounds().getCenter(), { radius: 8, color: '#fff', weight: 2, fillColor: mi.c, fillOpacity: 1 }).bindPopup(pop).addTo(map);
         const lb = lay.getBounds ? lay.getBounds() : L.latLng(seg[0]);
         b.extend(lb);
         const cc = lb.getCenter ? lb.getCenter() : lb;
         if (!extraurbano(f.nome) && L.latLng(37.7988, 12.4363).distanceTo(cc) < 2500) bu.extend(lb);
+      }
+      // tratto intero di pochi metri: aggiungo un pallino, perché a zoom basso la linea sparisce
+      if (f.tipo !== 'area' && f.coords.some(sg => sg.length > 1)) {
+        const fb = L.latLngBounds(f.coords.flat());
+        if (fb.getNorthWest().distanceTo(fb.getSouthEast()) < 60)
+          L.circleMarker(fb.getCenter(), { radius: 8, color: '#fff', weight: 2, fillColor: mi.c, fillOpacity: 1 }).bindPopup(pop).addTo(map);
       }
     }
   }
