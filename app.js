@@ -818,7 +818,9 @@ async function disegnaMappa(el, items) {
           : L.polyline(seg, { color: mi.c, weight: 5, opacity: .95, dashArray: f.tratto_non_trovato ? '8 8' : null });
         lay.bindPopup(pop).addTo(map);
         const lb = lay.getBounds ? lay.getBounds() : L.latLng(seg[0]);
-        b.extend(lb); if (!extraurbano(f.nome)) bu.extend(lb);
+        b.extend(lb);
+        const cc = lb.getCenter ? lb.getCenter() : lb;
+        if (!extraurbano(f.nome) && L.latLng(37.7988, 12.4363).distanceTo(cc) < 2500) bu.extend(lb);
       }
     }
   }
