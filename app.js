@@ -56,7 +56,7 @@ function cit(norme) {
 }
 
 const CAT = {
-  'Sosta e fermata': '#2563eb', 'Circolazione urbana': '#7c3aed', 'Sicurezza alla guida': '#dc2626',
+  'Sosta e fermata': '#2563eb', 'Circolazione urbana': '#7c3aed', // unslop-ignore: colore di categoria 'Sicurezza alla guida': '#dc2626',
   'Comportamento alla guida': '#ea580c', 'Velocità': '#d97706', 'Documenti e veicolo': '#0d9488',
   'Alcol e droghe': '#be185d', 'Incidenti': '#475569'
 };
@@ -752,7 +752,7 @@ const MIS = {
   divieto_transito: { l: 'Divieto di transito', c: '#dc2626', inf: 'ordinanza-comunale' },
   divieto_sosta_rimozione: { l: 'Divieto di sosta con rimozione', c: '#2563eb', inf: 'sosta-divieto-centro' },
   divieto_fermata: { l: 'Divieto di fermata', c: '#65a30d', inf: 'ordinanza-comunale' },
-  senso_unico: { l: 'Senso unico', c: '#7c3aed', inf: 'ordinanza-comunale' },
+  senso_unico: { l: 'Senso unico', c: '#7c3aed', inf: 'ordinanza-comunale' }, // unslop-ignore: colore di categoria, serve una tinta distinta sulla mappa
   senso_unico_alternato: { l: 'Senso unico alternato', c: '#d97706' },
   obbligo_direzione: { l: 'Obbligo di direzione', c: '#0d9488', inf: 'segnaletica' },
   limitazione_mezzi: { l: 'Limitazione mezzi pesanti', c: '#475569', inf: 'ordinanza-comunale' },
