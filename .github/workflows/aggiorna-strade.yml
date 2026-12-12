@@ -1,0 +1,23 @@
+name: Aggiorna mappa strade di Marsala (OpenStreetMap)
+on:
+  schedule:
+    - cron: "37 3 1 * *"   # una volta al mese
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  strade:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/build_strade.py
+      - run: python scripts/build_geo.py
+      - name: Salva
+        run: |
+          git config user.name "cds-bot"; git config user.email "cds-bot@users.noreply.github.com"
+          git add scripts/strade-marsala.json data/ordinanze-geo.json
+          if git diff --cached --quiet; then echo "Nessuna modifica"; exit 0; fi
+          git commit -m "Mappa strade di Marsala aggiornata da OpenStreetMap"
+          git pull --rebase -q && git push

@@ -23,7 +23,7 @@ jobs:
       - name: Salva archivio
         run: |
           git config user.name "cds-bot"; git config user.email "cds-bot@users.noreply.github.com"
-          git add data/ordinanze.json ordinanze || true
+          git add data/ordinanze.json ordinanze data/ordinanze-testi || true
           if git diff --cached --quiet; then echo "Niente di nuovo"; exit 0; fi
           git commit -m "Albo Marsala: aggiornamento $(date +%d/%m/%Y\ %H:%M)"
           git pull --rebase -q && git push

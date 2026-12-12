@@ -1,0 +1,135 @@
+#!/usr/bin/env python3
+"""Costruisce data/ordinanze-geo.json: i tracciati sulla mappa delle strade citate nelle schede di sintesi.
+
+Legge data/ordinanze-sintesi.json e scripts/strade-marsala.json (OpenStreetMap).
+Per ogni luogo di ogni misura cerca la strada per nome e, se è indicato un tratto
+("da" / "a" con nomi di strade che la incrociano), ritaglia solo quella parte.
+"""
+import difflib, json, math, re, unicodedata
+
+ABBR = [(r"\bp\.?\s?zz?a\b\.?", "piazza"), (r"\bp\.?za\b\.?", "piazza"), (r"\bv\.?\s?le\b\.?", "viale"), (r"\bc\.?\s?so\b\.?", "corso"),
+        (r"\bc/da\b|\bc\.?\s?da\b\.?", "contrada"), (r"\bl\.?\s?go\b\.?", "largo"), (r"\bs\.?\s?s\.?\b", "strada statale"),
+        (r"\bs\.\s", "san "), (r"\bvic\.?\b", "vicolo")]
+TIPI = r"^(via|viale|vicolo|piazza|piazzale|largo|corso|lungomare|contrada|strada|traversa|cortile|salita|discesa|baglio|rotatoria|banchina|molo|lungo)\b"
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", s.lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    for a, b in ABBR:
+        s = re.sub(a, b, s)
+    s = re.sub(r"[’'`\".,;:()\-–/]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def senza_tipo(s):
+    return re.sub(TIPI, "", s).strip()
+
+
+class Strade:
+    def __init__(self, data):
+        self.data = data
+        self.idx = {}
+        for nome in data:
+            self.idx.setdefault(norm(nome), nome)
+        self.nt = {}
+        for k, nome in self.idx.items():
+            self.nt.setdefault(senza_tipo(k), []).append(nome)
+
+    def trova(self, nome):
+        n = norm(nome)
+        if n in self.idx:
+            return self.idx[n]
+        st = senza_tipo(n)
+        if st in self.nt and len(self.nt[st]) == 1:
+            return self.nt[st][0]
+        # cognome/parola principale: "via isgro" -> "via calogero isgro"
+        cand = [k for k in self.idx if k.split(" ")[0] == n.split(" ")[0] and senza_tipo(k).endswith(st) and st]
+        if len(cand) == 1:
+            return self.idx[cand[0]]
+        m = difflib.get_close_matches(n, list(self.idx), n=1, cutoff=0.86)
+        return self.idx[m[0]] if m else None
+
+
+def dist(a, b):
+    dy = (a[0] - b[0]) * 111320
+    dx = (a[1] - b[1]) * 111320 * math.cos(math.radians(a[0]))
+    return math.hypot(dx, dy)
+
+
+def punto_vicino(seg_strada, seg_altra):
+    best = (1e18, None)
+    for s in seg_strada:
+        for p in s:
+            for s2 in seg_altra:
+                for q in s2[:: max(1, len(s2) // 60)]:
+                    d = dist(p, q)
+                    if d < best[0]:
+                        best = (d, p)
+    return best
+
+
+def ritaglia(segs, A, B):
+    """Tiene le parti della strada comprese tra i punti A e B (proiezione sul segmento AB)."""
+    ay, ax = A
+    by, bx = B
+    L2 = (by - ay) ** 2 + (bx - ax) ** 2 or 1e-12
+    out = []
+    for s in segs:
+        run = []
+        for p in s:
+            t = ((p[0] - ay) * (by - ay) + (p[1] - ax) * (bx - ax)) / L2
+            proj = (ay + t * (by - ay), ax + t * (bx - ax))
+            if -0.02 <= t <= 1.02 and dist(p, proj) < 250:
+                run.append(p)
+            elif len(run) > 1:
+                out.append(run); run = []
+            else:
+                run = []
+        if len(run) > 1:
+            out.append(run)
+    return out
+
+
+def main():
+    sintesi = json.load(open("data/ordinanze-sintesi.json", encoding="utf-8"))["sintesi"]
+    try:
+        strade = Strade(json.load(open("scripts/strade-marsala.json", encoding="utf-8")))
+    except FileNotFoundError:
+        print("Mappa strade assente: esegui prima scripts/build_strade.py")
+        return
+    geo, non_trovati = {}, []
+    for oid, s in sintesi.items():
+        feats = []
+        for mi, mis in enumerate(s.get("misure", [])):
+            for lu in mis.get("luoghi", []):
+                nome = strade.trova(lu["strada"])
+                f = {"m": mi, "nome": lu["strada"], "trovato": bool(nome)}
+                if not nome:
+                    non_trovati.append(f"{oid}: {lu['strada']}")
+                    feats.append(f); continue
+                e = strade.data[nome]
+                segs = e["seg"]
+                f["tipo"] = e["tipo"]
+                if lu.get("da") and lu.get("a") and e["tipo"] == "linea":
+                    na, nb = strade.trova(lu["da"]), strade.trova(lu["a"])
+                    if na and nb:
+                        da, A = punto_vicino(segs, strade.data[na]["seg"])
+                        db, B = punto_vicino(segs, strade.data[nb]["seg"])
+                        if A and B and da < 120 and db < 120 and A != B:
+                            cut = ritaglia(segs, A, B)
+                            if cut:
+                                segs = cut; f["tratto"] = True
+                    if not f.get("tratto"):
+                        f["tratto_non_trovato"] = True
+                f["coords"] = segs
+                feats.append(f)
+        geo[oid] = feats
+    json.dump(geo, open("data/ordinanze-geo.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"mappe: {len(geo)} ordinanze; luoghi non trovati: {len(non_trovati)}")
+    for n in non_trovati:
+        print("  non trovato:", n)
+
+
+if __name__ == "__main__":
+    main()

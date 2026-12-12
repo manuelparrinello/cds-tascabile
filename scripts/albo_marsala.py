@@ -185,7 +185,11 @@ def main():
                 pdf, testo = estrai_pdf(s, princ["url"], f"{PDF_DIR}/{nome}.pdf")
                 if pdf:
                     o["pdf"] = pdf
-                    o["testo"] = clean(testo)[:4000]
+                    o["testo"] = clean(testo)[:1500]
+                    # testo integrale a parte: serve per la scheda di sintesi, l'app non lo carica
+                    os.makedirs("data/ordinanze-testi", exist_ok=True)
+                    with open(f"data/ordinanze-testi/{r['id']}.txt", "w", encoding="utf-8") as ft:
+                        ft.write(testo)
             except Exception as e:
                 print("Allegato non scaricato", r["id"], e)
         archivio[r["id"]] = o
