@@ -796,8 +796,13 @@ async function disegnaMappa(el, items) {
   const map = L.map(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, tap: true });
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
   const b = L.latLngBounds([]);
-  for (const { id, s, feats, soloAttive } of items) {
-    for (const f of feats || []) {
+  // la sosta va sotto (fascia larga e trasparente), le altre misure sopra (linea piena)
+  const ordine = f => f.mt === 'divieto_sosta_rimozione' ? 0 : 1;
+  const tutte = items.flatMap(it => (it.feats || []).map(f => ({ ...f, mt: (it.s.misure[f.m] || {}).tipo, it })));
+  tutte.sort((x, y) => ordine(x) - ordine(y));
+  for (const f of tutte) {
+    const { id, s, soloAttive } = f.it;
+    {
       if (!f.coords) continue;
       const m = s.misure[f.m]; if (!m) continue;
       if (soloAttive && !misAttiva(m, s)) continue;
@@ -807,7 +812,9 @@ async function disegnaMappa(el, items) {
         let lay;
         if (seg.length === 1) lay = L.circleMarker(seg[0], { radius: 9, color: mi.c, weight: 3, fillOpacity: .35 });
         else if (f.tipo === 'area') lay = L.polygon(seg, { color: mi.c, weight: 3, fillOpacity: .3 });
-        else lay = L.polyline(seg, { color: mi.c, weight: f.tratto_non_trovato ? 5 : 7, opacity: .85, dashArray: f.tratto_non_trovato ? '8 8' : null });
+        else lay = f.mt === 'divieto_sosta_rimozione'
+          ? L.polyline(seg, { color: mi.c, weight: 14, opacity: .45, lineCap: 'butt', dashArray: f.tratto_non_trovato ? '10 8' : null })
+          : L.polyline(seg, { color: mi.c, weight: 5, opacity: .95, dashArray: f.tratto_non_trovato ? '8 8' : null });
         lay.bindPopup(pop).addTo(map); b.extend(lay.getBounds ? lay.getBounds() : L.latLng(seg[0]));
       }
     }
