@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: ["Aggiorna testo del Codice della Strada", "Controllo albo pretorio Marsala"]
+    workflows: ["Aggiorna testo del Codice della Strada", "Controllo albo pretorio Marsala", "Aggiorna mappa strade di Marsala (OpenStreetMap)"]
     types: [completed]
   workflow_dispatch:
 permissions:
