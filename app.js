@@ -751,7 +751,7 @@ function fmtDate(s) { if (!s) return '—'; const m = String(s).match(/^(\d{4})-
 const MIS = {
   divieto_transito: { l: 'Divieto di transito', c: '#dc2626', inf: 'ordinanza-comunale' },
   divieto_sosta_rimozione: { l: 'Divieto di sosta con rimozione', c: '#2563eb', inf: 'sosta-divieto-centro' },
-  divieto_fermata: { l: 'Divieto di fermata', c: '#db2777', inf: 'ordinanza-comunale' },
+  divieto_fermata: { l: 'Divieto di fermata', c: '#65a30d', inf: 'ordinanza-comunale' },
   senso_unico: { l: 'Senso unico', c: '#7c3aed', inf: 'ordinanza-comunale' },
   senso_unico_alternato: { l: 'Senso unico alternato', c: '#d97706' },
   obbligo_direzione: { l: 'Obbligo di direzione', c: '#0d9488', inf: 'segnaletica' },
