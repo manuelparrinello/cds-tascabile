@@ -825,7 +825,7 @@ async function disegnaMappa(el, items) {
       // tratto intero di pochi metri: aggiungo un pallino, perché a zoom basso la linea sparisce
       if (f.tipo !== 'area' && f.coords.some(sg => sg.length > 1)) {
         const fb = L.latLngBounds(f.coords.flat());
-        if (fb.getNorthWest().distanceTo(fb.getSouthEast()) < 60)
+        if (fb.getNorthWest().distanceTo(fb.getSouthEast()) < 30)
           L.circleMarker(fb.getCenter(), { radius: 8, color: '#fff', weight: 2, fillColor: mi.c, fillOpacity: 1 }).bindPopup(pop).addTo(map);
       }
     }
