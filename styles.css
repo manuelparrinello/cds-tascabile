@@ -382,3 +382,6 @@ ul.plain { margin: 0; padding-left: 18px; } ul.plain li { margin: 4px 0; }
 .leaflet-popup-content { font: 14px/1.4 system-ui, sans-serif; }
 :root[data-theme="dark"] .misura .mt, :root[data-theme="dark"] .mchip { color: color-mix(in srgb, var(--c) 45%, #fff); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .misura .mt, :root:not([data-theme="light"]) .mchip { color: color-mix(in srgb, var(--c) 45%, #fff); } }
+/* la regola generale delle icone non deve toccare il livello vettoriale della mappa */
+.leaflet-container svg { width: auto; height: auto; max-width: none !important; fill: none; stroke: none; }
+.leaflet-container .leaflet-control-zoom a { color: #222; }
