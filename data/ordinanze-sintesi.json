@@ -19,8 +19,12 @@
       {
        "strada": "Via Roma",
        "da": "Via Crispi",
-       "a": "Via Itria",
-       "nota": "escluso il tratto tra Via G. Bruno e Via Spanò: lì solo transito, vietata la fermata"
+       "a": "Via G. Bruno"
+      },
+      {
+       "strada": "Via Roma",
+       "da": "Via Spanò",
+       "a": "Via Itria"
       },
       {
        "strada": "Via dello Sbarco",
@@ -37,6 +41,19 @@
       },
       {
        "strada": "Via Calogero Isgrò"
+      }
+     ],
+     "dettagli": "In Via Roma il divieto vale tra Via Crispi e Via G. Bruno e tra Via Spanò e Via Itria. Il tratto Via G. Bruno–Via Spanò resta aperto al transito."
+    },
+    {
+     "tipo": "divieto_fermata",
+     "orari": "16:00–20:00",
+     "dettagli": "Tratto aperto al solo transito: vietata la fermata.",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via G. Bruno",
+       "a": "Via Spanò"
       }
      ]
     },

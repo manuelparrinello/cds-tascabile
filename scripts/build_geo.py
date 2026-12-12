@@ -75,6 +75,17 @@ class Strade:
         cand = [k for k in self.idx if k.split(" ")[0] == n.split(" ")[0] and senza_tipo(k).endswith(st) and st]
         if len(cand) == 1:
             return self.idx[cand[0]]
+        # iniziali puntate: "via g bruno" -> "via giordano bruno"
+        tn = n.split(" ")
+        if any(len(w) == 1 for w in tn[1:]):
+            def ok(k):
+                tk = k.split(" ")
+                if tk[0] != tn[0] or tk[-1] != tn[-1] or len(tk) != len(tn):
+                    return False
+                return all(w == x or (len(w) == 1 and x.startswith(w)) for w, x in zip(tn, tk))
+            cand = [k for k in self.idx if ok(k)]
+            if len(cand) == 1:
+                return self.idx[cand[0]]
         m = difflib.get_close_matches(n, list(self.idx), n=1, cutoff=0.86)
         return self.idx[m[0]] if m else None
 
@@ -103,12 +114,22 @@ def ritaglia(segs, A, B):
     by, bx = B
     L2 = (by - ay) ** 2 + (bx - ax) ** 2 or 1e-12
     out = []
+    dens = []
+    for s in segs:
+        d = [s[0]]
+        for q in s[1:]:
+            pr = d[-1]
+            n = max(1, int(dist(pr, q) // 8))
+            for i in range(1, n + 1):
+                d.append([pr[0] + (q[0] - pr[0]) * i / n, pr[1] + (q[1] - pr[1]) * i / n])
+        dens.append(d)
+    segs = dens
     for s in segs:
         run = []
         for p in s:
             t = ((p[0] - ay) * (by - ay) + (p[1] - ax) * (bx - ax)) / L2
             proj = (ay + t * (by - ay), ax + t * (bx - ax))
-            if -0.02 <= t <= 1.02 and dist(p, proj) < 250:
+            if 0.0 <= t <= 1.0 and dist(p, proj) < 250:
                 run.append(p)
             elif len(run) > 1:
                 out.append(run); run = []
