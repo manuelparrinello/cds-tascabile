@@ -795,7 +795,8 @@ async function disegnaMappa(el, items) {
   try { await loadLeaflet(); } catch { el.innerHTML = '<div class="maperr">Mappa non disponibile senza connessione.</div>'; return; }
   const map = L.map(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, tap: true });
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(map);
-  const b = L.latLngBounds([]);
+  const b = L.latLngBounds([]), bu = L.latLngBounds([]);
+  const extraurbano = n => /^(contrada|c\/da|ss|sp|s\.s|strada statale|strada provinciale)/i.test(n || '');
   // la sosta va sotto (fascia larga e trasparente), le altre misure sopra (linea piena)
   const ordine = f => f.mt === 'divieto_sosta_rimozione' ? 0 : 1;
   const tutte = items.flatMap(it => (it.feats || []).map(f => ({ ...f, mt: (it.s.misure[f.m] || {}).tipo, it })));
@@ -815,11 +816,15 @@ async function disegnaMappa(el, items) {
         else lay = f.mt === 'divieto_sosta_rimozione'
           ? L.polyline(seg, { color: mi.c, weight: 14, opacity: .45, lineCap: 'butt', dashArray: f.tratto_non_trovato ? '10 8' : null })
           : L.polyline(seg, { color: mi.c, weight: 5, opacity: .95, dashArray: f.tratto_non_trovato ? '8 8' : null });
-        lay.bindPopup(pop).addTo(map); b.extend(lay.getBounds ? lay.getBounds() : L.latLng(seg[0]));
+        lay.bindPopup(pop).addTo(map);
+        const lb = lay.getBounds ? lay.getBounds() : L.latLng(seg[0]);
+        b.extend(lb); if (!extraurbano(f.nome)) bu.extend(lb);
       }
     }
   }
-  if (b.isValid()) map.fitBounds(b.pad(0.15), { maxZoom: 17 }); else map.setView([37.7988, 12.4363], 14);
+  // con più ordinanze si parte dal centro abitato (le contrade si vedono allontanando la mappa)
+  const fit = items.length > 1 && bu.isValid() ? bu : b;
+  if (fit.isValid()) map.fitBounds(fit.pad(0.12), { maxZoom: 17 }); else map.setView([37.7988, 12.4363], 14);
   setTimeout(() => map.invalidateSize(), 200);
 }
 function ordCard(o) {
