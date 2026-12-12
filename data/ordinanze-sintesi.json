@@ -1,0 +1,566 @@
+{
+ "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
+ "aggiornato": "2026-12-12",
+ "sintesi": {
+  "4545612": {
+   "titolo": "Natale in centro: Via Roma, Piazza Matteotti e vie limitrofe chiuse la sera",
+   "motivo": "Manifestazioni natalizie «Marsala si accende! – Le vie dei sogni» e Presepe vivente di Gravano",
+   "annulla": "4545607",
+   "periodo": {
+    "dal": "2026-12-12",
+    "al": "2026-12-20",
+    "testo": "Dal 12 al 20 dicembre 2026, dalle 16:00 alle 20:00 (sosta vietata dalle 15:00)"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "16:00–20:00",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via Crispi",
+       "a": "Via Itria",
+       "nota": "escluso il tratto tra Via G. Bruno e Via Spanò: lì solo transito, vietata la fermata"
+      },
+      {
+       "strada": "Via dello Sbarco",
+       "da": "Via Finocchiaro Aprile",
+       "a": "Via Roma"
+      },
+      {
+       "strada": "Via Amendola",
+       "da": "Via Gagini",
+       "a": "Piazza Matteotti"
+      },
+      {
+       "strada": "Piazza Matteotti"
+      },
+      {
+       "strada": "Via Calogero Isgrò"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "15:00–20:00",
+     "dettagli": "Su entrambi i lati. Esclusi gli stalli per persone con disabilità (con contrassegno).",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via Crispi",
+       "a": "Via Itria"
+      }
+     ]
+    },
+    {
+     "tipo": "senso_unico",
+     "orari": "16:00–20:00",
+     "dettagli": "Direzione consentita verso Via Itria. In senso opposto possono entrare solo residenti e proprietari di immobili di Via Libertà e traverse, per raggiungere casa.",
+     "luoghi": [
+      {
+       "strada": "Via Libertà",
+       "da": "Via Spanò",
+       "a": "Via Itria"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Forze di polizia, mezzi di soccorso, veicoli di pubblici servizi (solo per esigenze di servizio)",
+    "Titolari di passi carrabili autorizzati, solo per raggiungere l'accesso e senza soste",
+    "Residenti e aventi titolo, solo per i percorsi necessari",
+    "Contrassegno disabili: accesso per raggiungere gli stalli riservati; veicoli che trasportano persone con disabilità, solo per il prelievo",
+    "Autorizzazioni in deroga rilasciate dagli uffici (art. 7 c. 4 C.d.S.)"
+   ],
+   "da_sapere": [
+    "Questa ordinanza (672) annulla la n. 671 del 10/12/2026: applica solo questa.",
+    "Valida «limitatamente al permanere delle esigenze» delle manifestazioni.",
+    "I veicoli in sosta vietata in Via Roma (punto 2) vanno rimossi."
+   ]
+  },
+  "4545607": {
+   "titolo": "ANNULLATA – sostituita dalla n. 672",
+   "annullata_da": "4545612",
+   "periodo": {
+    "dal": "2026-12-12",
+    "al": "2026-12-20",
+    "testo": "Annullata dall'ordinanza n. 672 del 10/12/2026"
+   },
+   "misure": [],
+   "da_sapere": [
+    "Non applicare: vale l'ordinanza n. 672/2026, con le stesse misure."
+   ]
+  },
+  "4544060": {
+   "titolo": "Strasatti, Piazza Fiera: spettacolo «Natale 2026»",
+   "motivo": "Spettacolo «Natale 2026»",
+   "periodo": {
+    "dal": "2026-12-13",
+    "al": "2026-12-13",
+    "testo": "Domenica 13 dicembre 2026"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "15:00–22:00",
+     "dettagli": "Ambo i lati.",
+     "luoghi": [
+      {
+       "strada": "Piazza Fiera"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_transito",
+     "orari": "15:30–21:30",
+     "luoghi": [
+      {
+       "strada": "Piazza Fiera"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "L'organizzatore deve presidiare con proprio personale o volontari i punti più trafficati."
+   ]
+  },
+  "4541853": {
+   "titolo": "Piazza della Vittoria: parcheggio sterrato riservato al Trofeo podistico",
+   "motivo": "26° Trofeo podistico garibaldino (Parco archeologico Lilibeo)",
+   "periodo": {
+    "dal": "2026-12-13",
+    "al": "2026-12-13",
+    "testo": "Domenica 13 dicembre 2026, dalle 06:00 alle 14:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "06:00–14:00",
+     "dettagli": "Su tutta l'area a parcheggio sterrato adiacente a Piazza della Vittoria, fronte Teatro Impero.",
+     "luoghi": [
+      {
+       "strada": "Piazza della Vittoria",
+       "nota": "parcheggio sterrato fronte Teatro Impero"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli autorizzati dei partecipanti e degli addetti, con pass dell'organizzazione ben visibile sul parabrezza"
+   ]
+  },
+  "4541826": {
+   "titolo": "Processione «Presepe vivente di Gravano»: chiusure al passaggio del corteo",
+   "motivo": "Processione itinerante",
+   "periodo": {
+    "dal": "2026-12-12",
+    "al": "2026-12-12",
+    "testo": "Sabato 12 dicembre 2026, dalle 17:00 alle 20:30 e fino a cessate esigenze"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "17:00–20:30",
+     "dettagli": "Chiusura progressiva, solo al passaggio della processione. Percorso: partenza dalla Chiesa San Francesco di Paola, Corso Calatafimi fino al passaggio a livello, Via Roma, Via XI Maggio, arrivo in Piazza della Repubblica.",
+     "luoghi": [
+      {
+       "strada": "Corso Calatafimi",
+       "nota": "dalla Chiesa San Francesco di Paola al passaggio a livello"
+      },
+      {
+       "strada": "Via Roma"
+      },
+      {
+       "strada": "Via XI Maggio"
+      },
+      {
+       "strada": "Piazza della Repubblica"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "La Polizia Municipale in servizio può disporre senso unico alternato o chiusura temporanea dei tratti, secondo traffico e sicurezza.",
+    "L'organizzatore deve schierare movieri davanti e dietro il corteo, che seguono le indicazioni della Polizia Municipale."
+   ]
+  },
+  "4533466": {
+   "titolo": "Piazza San Francesco: cantiere e gru, deviazioni nelle vie limitrofe",
+   "motivo": "Restauro della Chiesa di San Francesco d'Assisi (PNRR)",
+   "periodo": {
+    "dal": "2026-12-09",
+    "al": "2026-12-31",
+    "testo": "Gru e deviazioni dal 9 al 20 dicembre 2026; area del ponteggio fino al 31 dicembre 2026"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "fino al 31/12/2026",
+     "dettagli": "Area del ponteggio, facciate principale e laterale della chiesa.",
+     "luoghi": [
+      {
+       "strada": "Piazza San Francesco"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "dalle 00:00 del 9/12 alle 18:00 del 20/12",
+     "dettagli": "Area della gru a torre e dell'autocarro.",
+     "luoghi": [
+      {
+       "strada": "Piazza San Francesco"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "9/12 00:00–14:00 e 20/12 14:00–20:00",
+     "dettagli": "Tratto antistante Piazza San Francesco, fronte Palazzo Spanò, per le manovre dei mezzi pesanti.",
+     "luoghi": [
+      {
+       "strada": "Via Armando Diaz",
+       "nota": "fronte Palazzo Spanò"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_transito",
+     "orari": "dalle 00:00 del 9/12 alle 20:00 del 20/12",
+     "dettagli": "Area della piazza interessata dal cantiere; transito pedonale garantito su percorsi protetti.",
+     "luoghi": [
+      {
+       "strada": "Piazza San Francesco"
+      }
+     ]
+    },
+    {
+     "tipo": "obbligo_direzione",
+     "orari": "dalle 00:00 del 9/12 alle 20:00 del 20/12",
+     "dettagli": "Da Via A. Barraco: obbligo di svolta a sinistra verso Via Dott. Salvatore Angileri (oppure proseguire per Via Teatro verso Via A. Diaz). Da Via XIX Luglio: obbligo di svolta a destra verso Via B. Grignani.",
+     "luoghi": [
+      {
+       "strada": "Via Antonino Barraco"
+      },
+      {
+       "strada": "Via XIX Luglio"
+      },
+      {
+       "strada": "Via Teatro"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "La ditta EDILZETA S.p.A. doveva installare la segnaletica almeno 48 ore prima dei divieti."
+   ]
+  },
+  "4527085": {
+   "titolo": "Lungomare dello Stagnone e Via A. Giacalone: regime stagionale (ora invernale)",
+   "motivo": "Disciplina permanente con regime estivo e invernale",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-01",
+    "testo": "In vigore dal 1° dicembre 2026, ogni anno. Inverno: 1 novembre – 31 marzo. Estate: 1 aprile – 31 ottobre."
+   },
+   "misure": [
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "1 novembre – 31 marzo",
+     "dettagli": "Via A. Giacalone: senso unico alternato con precedenza ai veicoli che entrano dalla S.P. 21 verso il Lungomare. Non è consentito il doppio senso generalizzato.",
+     "luoghi": [
+      {
+       "strada": "Via Antonio Giacalone"
+      }
+     ]
+    },
+    {
+     "tipo": "limitazione_mezzi",
+     "orari": "tutto l'anno",
+     "dettagli": "Divieto di transito in Via A. Giacalone per autobus M3 oltre 5 t, veicoli merci oltre 3,5 t e veicoli larghi più di 2,30 m, salvo deroghe autorizzate.",
+     "luoghi": [
+      {
+       "strada": "Via Antonio Giacalone"
+      }
+     ]
+    },
+    {
+     "tipo": "senso_unico",
+     "orari": "1 aprile – 31 ottobre",
+     "dettagli": "Estate: Via A. Giacalone a senso unico dalla litoranea dello Stagnone verso la S.P. 21, con obbligo di svolta all'immissione sulla S.P. 21 e divieti di fermata. Senso unico anche sulla litoranea dal primo svincolo di C.da Spagnola fino a Via S. Pantaleo. Divieto di fermata ambo i lati in C.da Ettore Infersa (Casello Bonetto); 2 stalli per autobus M3 nel parcheggio di C.da San Leonardo.",
+     "luoghi": [
+      {
+       "strada": "Via Antonio Giacalone"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Dal 1° aprile torna il regime estivo: controlla la data prima di contestare."
+   ]
+  },
+  "4526232": {
+   "titolo": "Strasatti, Piazza Fiera: cantiere E-Distribuzione con senso unico alternato",
+   "motivo": "Scavo e posa cavo BT (E-Distribuzione), circa 300 m",
+   "periodo": {
+    "dal": "2026-12-07",
+    "al": "2026-12-18",
+    "testo": "Dal 7 al 18 dicembre 2026"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7–18 dicembre",
+     "luoghi": [
+      {
+       "strada": "Piazza Fiera"
+      }
+     ]
+    },
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "durante i lavori",
+     "dettagli": "Regolato con semafori di cantiere e movieri.",
+     "luoghi": [
+      {
+       "strada": "Piazza Fiera"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Accesso consentito a residenti, titolari di garage, esercenti, mezzi di soccorso e forze di polizia",
+    "Durante il senso unico alternato precedenza ai mezzi di soccorso e di polizia"
+   ],
+   "da_sapere": [
+    "Chi passa con il rosso del semaforo di cantiere viola l'art. 146 c. 3 (semaforo)."
+   ]
+  },
+  "4524866": {
+   "titolo": "Potatura alberi: divieto di sosta in Via Mario Nuccio e poi in Corso Gramsci",
+   "motivo": "Potatura alberi con autocestello",
+   "periodo": {
+    "dal": "2026-12-02",
+    "al": "2026-12-18",
+    "testo": "Via Mario Nuccio 2–9 dicembre; Corso Gramsci 10–18 dicembre 2026; dalle 08:30 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "08:30–17:00",
+     "dettagli": "Via Mario Nuccio dal 2 al 9 dicembre (concluso).",
+     "dal": "2026-12-02",
+     "al": "2026-12-09",
+     "luoghi": [
+      {
+       "strada": "Via Mario Nuccio"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "08:30–17:00",
+     "dettagli": "Corso Gramsci dal 10 al 18 dicembre.",
+     "dal": "2026-12-10",
+     "al": "2026-12-18",
+     "luoghi": [
+      {
+       "strada": "Corso Antonio Gramsci"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "La ditta deve installare la segnaletica almeno 48 ore prima e conservare un verbale con foto datate: chiedilo prima di far rimuovere, è la prova in caso di ricorso."
+   ]
+  },
+  "4520768": {
+   "titolo": "C/da Matarocco: senso unico alternato per lavori impianto agrovoltaico",
+   "motivo": "Scavo e posa cavo per impianto agro-fotovoltaico «Capofeto»",
+   "periodo": {
+    "dal": "2026-11-30",
+    "al": "2027-01-31",
+    "testo": "Dal 30 novembre 2026 al 31 gennaio 2027, dalle 07:30 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "07:30–17:00",
+     "dettagli": "Strada che collega la centrale elettrica di Matarocco – Stazzone fino all'intersezione con la SS 188 Via Salemi, nei pressi del civico 30.",
+     "luoghi": [
+      {
+       "strada": "Contrada Matarocco",
+       "nota": "dalla centrale elettrica alla SS 188 Via Salemi"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "La ditta deve segnalare il cantiere con il cartello lavori e la durata."
+   ]
+  },
+  "4517289": {
+   "titolo": "Via Tommaso Pipitone 63: stallo disabili personalizzato (concessione n. 397)",
+   "motivo": "Modifica di stallo riservato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-11-25",
+    "testo": "In vigore dall'installazione della segnaletica"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita solo al veicolo del titolare della concessione n. 397, con contrassegno esposto. La precedente concessione n. 2146 per quello stallo non vale più.",
+     "luoghi": [
+      {
+       "strada": "Via Tommaso Pipitone",
+       "nota": "nei pressi del civico 63"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello."
+   ]
+  },
+  "4514433": {
+   "titolo": "Contrade Giunchi, Addolorata, San Michele Rifugio, Fontana di Leo, Bosco e SS 115: senso unico alternato",
+   "motivo": "Posa nuova linea elettrica BT (E-Distribuzione)",
+   "periodo": {
+    "dal": "2026-11-30",
+    "al": "2027-02-12",
+    "testo": "Dal 30 novembre 2026 al 12 febbraio 2027, dalle 08:00 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "08:00–17:00",
+     "luoghi": [
+      {
+       "strada": "Contrada Giunchi"
+      },
+      {
+       "strada": "Contrada Addolorata"
+      },
+      {
+       "strada": "Contrada San Michele Rifugio"
+      },
+      {
+       "strada": "Contrada Fontana di Leo"
+      },
+      {
+       "strada": "Contrada Bosco"
+      },
+      {
+       "strada": "SS115",
+       "nota": "tratti interessati dal cantiere"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Il cantiere si sposta: verifica sul posto il tratto effettivamente interessato."
+   ]
+  },
+  "4513982": {
+   "titolo": "Contrade Ranna e Tabaccaro e SS 115: senso unico alternato",
+   "motivo": "Posa cavo MT (E-Distribuzione)",
+   "periodo": {
+    "dal": "2026-11-24",
+    "al": "2026-12-18",
+    "testo": "Dal 24 novembre al 18 dicembre 2026, dalle 08:00 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "08:00–17:00",
+     "dettagli": "C/da Ranna dal civ. 20 (incrocio C/da Pispisia) per 80 m; C/da Ranna dal civ. 294 al 316 fino alla SS 115 (820 m); SS 115 Marsala-Trapani dal civ. 270 al 263 (altezza Maf Gomme, 80 m); C/da Tabaccaro dal civ. 263 al 159 (100 m).",
+     "luoghi": [
+      {
+       "strada": "Contrada Ranna"
+      },
+      {
+       "strada": "Contrada Tabaccaro"
+      },
+      {
+       "strada": "SS115",
+       "nota": "dal civ. 270 al 263"
+      }
+     ]
+    }
+   ]
+  },
+  "4508883": {
+   "titolo": "Piazza della Vittoria (Teatro Impero): raduno auto d'epoca la domenica mattina",
+   "motivo": "Raduno «Quelli di Porta Nuova»",
+   "periodo": {
+    "dal": "2026-11-22",
+    "al": "2027-06-27",
+    "testo": "Solo nelle domeniche indicate, dalle 09:00 alle 13:00"
+   },
+   "giorni": [
+    "2026-11-22",
+    "2026-12-13",
+    "2026-12-27",
+    "2027-01-10",
+    "2027-01-24",
+    "2027-02-14",
+    "2027-02-28",
+    "2027-03-14",
+    "2027-03-28",
+    "2027-04-11",
+    "2027-04-25",
+    "2027-05-09",
+    "2027-05-23",
+    "2027-06-13",
+    "2027-06-27"
+   ],
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "09:00–13:00 nelle domeniche indicate",
+     "dettagli": "Area antistante il Teatro Impero.",
+     "luoghi": [
+      {
+       "strada": "Piazza della Vittoria",
+       "nota": "area antistante il Teatro Impero"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Autovetture partecipanti al raduno"
+   ]
+  },
+  "4508244": {
+   "titolo": "Via G. Mazzini angolo Via E. Alagna 83: divieto di sosta per lavori (proroga)",
+   "motivo": "Lavori su prospetto di edificio condominiale – proroga dell'ord. n. 562/2026",
+   "periodo": {
+    "dal": "2026-11-18",
+    "al": "2026-12-18",
+    "testo": "Fino al 18 dicembre 2026, dalle 08:00 alle 17:00, dal lunedì al venerdì (esclusi festivi e prefestivi)"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "08:00–17:00, lun–ven feriali",
+     "dettagli": "Via G. Mazzini: area di ml 10,50 × 4,50 davanti al prospetto. Via Edoardo Alagna: area di ml 8,50 × 3,60. Solo gli spazi delimitati dalla segnaletica temporanea.",
+     "luoghi": [
+      {
+       "strada": "Via Giuseppe Mazzini",
+       "nota": "angolo Via E. Alagna, civ. 83"
+      },
+      {
+       "strada": "Via Edoardo Alagna",
+       "nota": "angolo Via G. Mazzini"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Sabato, domenica, festivi e prefestivi il divieto non vale."
+   ]
+  }
+ }
+}
