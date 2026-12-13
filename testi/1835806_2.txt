@@ -1,0 +1,165 @@
+Fattura elettronica (ver. FPA12) - Visualizzazione Maggioli SPA
+
+
+
+
+         FATTURA ELeTTRONICA - VeRSIONe FPA12
+         SOGGeTTO eMITTeNTe : TERZO
+
+                                                                                          Trasmissione nr. PO6GK verso PA
+                                                                                          Da: IT01641790702 a: M38W74
+                                                                                          Formato: FPA12
+                                                                                          Telefono: 0874-60561
+
+
+
+         Mittente: Licciardi Domenico                                                     Cessionario/committente: COMUNE DI MARSALA
+         Partita IVA: IT02058360815                                                       Identificativo fiscale ai fini IVA: IT00139550818
+         Codice fiscale: LCCDNC65S11E974G                                                 Codice Fiscale: 00139550818
+         Regime fiscale: Ordinario (RF01)                                                 Sede: VIA GARIBALDI 5 - 91025 - MARSALA (TP) IT
+         Sede: Via Mazzini, 72 - 91025 - Marsala (TP) IT
+         Recapiti:
+         Telefono: 0923.953000
+         E-mail: domenicolicciardi@virgilio.it
+
+         Terzo intermediario soggetto emittente:
+         Identificativo fiscale ai fini IVA: IT01641790702
+         Codice Fiscale: 01641790702
+
+
+
+
+          FATTURA NR. 1043 deL 30/12/2021
+          Importo totale documento:                                                                                                            2.729,47 (EUR)
+          Importo da pagare entro il 30/12/2021:                                                                                               2.237,27 (EUR)
+
+          Causale: ACQUISTO CANCELLERIA E TONER PER LA SEGRETERIA AMM.VA DI AGENDA URBANA - PO FESR
+          2014-2020
+
+
+
+         Riassunto dettagli fattura
+                                                                                          Valore unitario            Valore totale
+              Dettaglio doc.                Descrizione             Quantità                                                                   Aliquota IVA
+                                                                                              (EUR)                     (EUR)
+                       1              CARTA A4                        200.00                          3,580000                     716,00                22,00%
+                       2              CARTA A3                        20.00                           7,700000                     154,00                22,00%
+                       3              PENNE BIC ROSSO                 100.00                          0,300000                      30,00                22,00%
+                       4              PENNE BIC NERO                  150.00                          0,300000                      45,00                22,00%
+                       5              PENNE BIC BLU                   150.00                          0,300000                      45,00                22,00%
+                       6              NASTRO ADES. TRASP.             10.00                           0,500000                          5,00             22,00%
+                                      CORRETTORE A
+                       7                                              10.00                           1,150000                      11,50                22,00%
+                                      PENNA
+                                      CUCITRICE GRANDE
+                       8                                               2.00                           8,600000                      17,20                22,00%
+                                      24/6 24/8
+                                      PUNTI PER CUC. 24/6
+                       9                                              20.00                           1,900000                      38,00                22,00%
+                                      24/8
+                      10              CUCITRICE STANDARD               4.00                           3,700000                      14,80                22,00%
+                                      PUNTI PER CUCITRICE
+                      11                                              20.00                           0,700000                      14,00                22,00%
+                                      STANDARD
+                                      RACC. CON ANELLI
+                      12                                              50.00                           2,350000                     117,50                22,00%
+                                      D/10
+                      13              NOTES A4                        50.00                           1,070000                      53,50                22,00%
+                                      CARPETTE CON
+                      14                                              50.00                           0,700000                      35,00                22,00%
+                                      ELASTICO
+                                      RACC. PLASTICA 4
+                      15                                              10.00                           2,000000                      20,00                22,00%
+                                      ANELLI D/2
+                      16              FERMAGLI                         5.00                           0,750000                          3,75             22,00%
+                                      BUSTA PERF. CF. DA
+                      17                                              20.00                           2,380000                      47,60                22,00%
+                                      50
+
+
+
+
+file:///C|/Users/Utente/AppData/Local/Temp/fb2a662532b6017ab5ca83665b999938d84c3914/IT01641790702_FGEpZ.xml.html[28/01/2022 08:53:39]
+Fattura elettronica (ver. FPA12) - Visualizzazione Maggioli SPA
+
+                                      CARPETTA CON
+                        18                                                    50.00                        2,800000                    140,00                 22,00%
+                                      BOTTONE D/10
+                                      CARPETTA CON LACCI
+                        19                                                    50.00                        0,940000                     47,00                 22,00%
+                                      D/10
+                        20            EVID. GIALLO                            10.00                        0,750000                       7,50                22,00%
+                        21            POST IT                                 50.00                        1,350000                     67,50                 22,00%
+                        22            EVID. VERDE                             10.00                        0,750000                       7,50                22,00%
+                        23            EVID. ROSA                              10.00                        0,750000                       7,50                22,00%
+                                      PENNARELLO NERO
+                        24                                                    6.00                         1,000000                       6,00                22,00%
+                                      IND. PUNTA MEDIA
+                                      PENNARELLO ROSSO
+                        25                                                    6.00                         1,000000                       6,00                22,00%
+                                      IND.PUNTA MEDIA
+                                      PENNA ROLLER 0,5
+                        26                                                    6.00                         1,900000                     11,40                 22,00%
+                                      ROSSO
+                                      PENNA ROLLER 0,5
+                        27                                                    6.00                         1,900000                     11,40                 22,00%
+                                      NERO
+                                      PENNA ROLLER 0,1
+                        28                                                    6.00                         1,900000                     11,40                 22,00%
+                                      BLU
+                                      PENNA ROLLER 01
+                        29                                                    6.00                         1,900000                     11,40                 22,00%
+                                      ROSSO
+                                      PENNA ROLLER 0,1
+                        30                                                    6.00                         1,900000                     11,40                 22,00%
+                                      NERO
+                        31            GOMMA BIANCA                            4.00                         0,600000                       2,40                22,00%
+                        32            MATITE                                  10.00                        0,500000                       5,00                22,00%
+                        33            TEMPERAMATITE                           2.00                         0,750000                       1,50                22,00%
+                        34            RIGHELLO DA 60 CM                       1.00                         1,500000                       1,50                22,00%
+                        35            RIGHELLO DA 20 CM                       2.00                         0,900000                       1,80                22,00%
+                                      ROTOLO CARTA
+                        36                                                    4.00                         9,600000                     38,40                 22,00%
+                                      PLOTTER A/0
+                        37            CARTA LUCIDA A4                         2.00                        40,000000                     80,00                 22,00%
+                        38            CART. HP 344 COLORE                     2.00                        59,000000                    118,00                 22,00%
+                        39            CART. HP 338 NER                        2.00                        35,500000                     71,00                 22,00%
+                                      TONER PER OLIVETTI D
+                        40                                                    1.00                        82,500000                     82,50                 22,00%
+                                      COPIA 164 MF
+                                      TONER PER RICOH SP
+                        41                                                    2.00                        60,660000                    121,32                 22,00%
+                                      213 SFNW
+
+
+         Dati generali
+                    Tipologia                                     Documento                                Data                                    CIG
+          Ordine d'acquisto                          0122571                                 29/12/2021                           Z5A34933F1
+
+
+         Dati di riepilogo per aliquota IVA e natura
+                     IVA             Impon./Importo (EUR)                             Imposta (EUR)                Esigibilità                   Rif. normativo
+                                                                                                                                         Imp. 22% con scissione
+                                   22.00%                          2.237,27                         492,20 Scissione dei pagamenti
+                                                                                                                                         pagamenti
+
+
+         Pagamento
+         Pagamento completo
+               Modalità                            Importo (EUR)                         entro il                     Istituto                       IBAN
+          Bonifico                                                 2.237,27 30/12/2021                     CREDEM                        IT51H0303225900010000507341
+
+
+         Allegati
+                                  Nome                                                  Formato                                        Descrizione
+          Fattura.pdf                                             PDF                                                 Documento elettronico
+
+
+                                           Realizzato tramite foglio di presentazione ©Maggioli Spa 2015-2020 (versione 1.3.0)
+                                Software registrato presso il Pubblico Registro Speciale per i Programmi per Elaboratore presso SIAE
+
+
+
+
+file:///C|/Users/Utente/AppData/Local/Temp/fb2a662532b6017ab5ca83665b999938d84c3914/IT01641790702_FGEpZ.xml.html[28/01/2022 08:53:39]
+

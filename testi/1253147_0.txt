@@ -1,0 +1,264 @@
+                                    CITTA’ DI MARSALA
+                                        Medaglia d’oro al Valore Civile
+                                  (Libero Consorzio Comunale di Trapani )
+
+                                  SETTORE - FINANZE E TRIBUTI
+
+
+                        Determinazione n° 17 del 07/04/2021
+
+              Il numero del Registro Generale è riportato nel documento "Allegato Pubblicazione"
+
+OGGETTO: DETERMINA A CONTRARRE E DI AGGIUDICAZIONE MEDIANTE
+AFFIDAMENTO DIRETTO AI SENSI DELL’ART. 36, COMMA 2, LETT. A), DEL D.
+LGS. N. 50/2016 PER LA FORNITURA GESTIONALE SOFTWARE TT DELLA TARIFFA
+RIFIUTI (DAL 01/04/2021 AL 30/06/2021) IN MODALITÀ DI SOLA CONSULTAZIONE;
+ACCESSI (CLIENTS): 1 (UNO) - SOCIETÀ ANDREANI TRIBUTI S.R.L. - IMPEGNO
+DELLA SPESA. CIG ZF9313F91A.
+
+
+
+                    IL DIRIGENTE DEL SETTORE FINANZE E TRIBUTI
+
+
+VISTA la detrmina n. 1446 del 28/12/2020, con la quale nelle more della migrazione dei dati dal
+software Andreani Tributi al nuovo software Maggioli, si era proceduto ad affidare alla socieaà
+Andeani Tributi la Fornitura del software TT Tariffa Rifiuti, gestione amministrativa ordinaria e
+straordinaria della TARI, attività accertativa anni pregressi, attività di formazione ed assistenza
+limitatamente al 1° trimestre 2021;
+CONSIDERATO che si rende necessario poter consultare ancora per qualche mese la Banca dati
+Andreani al fine di confrontare le posizioni TARI con i dati che sono migrati nel nuovo software
+Maggioli;
+VISTA la nota prot. n. 31301 del 02/04/21 presentata dalla società Andreani Tributi S.r.L per il
+servizio di cui all’oggetto al prezzo di € 3.000,00 più IVA;
+VISTO l’art. 1, comma 450, della Legge n. 296/2006 dispone testualmente “Le amministrazioni
+statali centrali e periferiche, ad esclusione degli istituti e delle scuole di ogni ordine e grado, delle
+istituzioni educative e delle istituzioni universitarie, nonché gli enti nazionali di previdenza e
+assistenza sociale pubblici e le agenzie fiscali di cui al decreto legislativo 30 luglio 1999, n. 300,
+per gli acquisti di beni e servizi di importo di importo pari o superiore a 5.000 euro e al di sotto
+della soglia di rilievo comunitario, sono tenute a fare ricorso al mercato elettronico della pubblica
+amministrazione”;
+VALUTATO che per gli acquisti di importo pari o inferiore a € 5.000,00 si può prescindere dal
+fare ricorso al mercato elettronico della pubblica amministrazione ovvero ad altri mercati elettronici
+ai sensi dell’art.1, comma 450, della legge 27 dicembre 2006, n. 296, così come modificato
+dall'art.1, comma 130, legge n. 145 del 2018;
+
+
+                                                                                                   Pagina 1/5
+VISTO il D.Lgs. 18 aprile 2016, n. 50, recante «Codice dei contratti pubblici», come modificato
+dal D.Lgs. 19 aprile 2017, n. 56 (cd. Correttivo);
+VISTI in particolare:
+    - l’art. 32, comma 2, del D.Lgs. 50/2016, il quale prevede che, prima dell’avvio delle
+       procedure di affidamento dei contratti pubblici, le stazioni appaltanti, in conformità ai propri
+       ordinamenti, decretano o determinano di contrarre, individuando gli elementi essenziali del
+       contratto e i criteri di selezione degli operatori economici e delle offerte e che, per gli
+       affidamenti ex art. 36, comma 2, lett. a) del Codice«[...] la stazione appaltante può procedere
+       ad affidamento diretto tramite determina a contrarre, o atto equivalente, che contenga, in
+       modo semplificato, l’oggetto dell’affidamento, l’importo, il fornitore, le ragioni della scelta
+       del fornitore, il possesso da parte sua dei requisiti di carattere generale, nonché il possesso
+       dei requisiti tecnico-professionali, ove richiesti»;
+    - l’art. 35, comma 1, lettera c) “1. Ai fini dell'applicazione del presente codice, le soglie di
+       rilevanza comunitaria sono: c) euro 209.000 per gli appalti pubblici di forniture, di servizi e
+       per i concorsi pubblici di progettazione aggiudicati da amministrazioni aggiudicatrici sub-
+       centrali; tale soglia si applica anche agli appalti pubblici di forniture aggiudicati dalle
+       autorità governative centrali che operano nel settore della difesa, allorché tali appalti
+       concernono prodotti non menzionati nell'allegato VIII;
+     l'art.36, comma 2, lettera a), ai sensi del quale le stazioni appaltanti procedono all'
+       affidamento di lavori, servizi e forniture di importo inferiore alla soglia comunitaria e alla
+       sub-soglia di € 40.000,00 mediante affidamento diretto adeguatamente motivato
+
+VERIFICATO che l’importo complessivo contrattuale della fornitura sopra specificata è
+ampiamente inferiore ad € 40.000,00 e che, pertanto, è possibile procedere, ai sensi e per gli effetti
+dell’art. 36, comma 2, lett. a) del D.lgs. n. 50/2016, mediante affidamento diretto senza
+procedimento di gara;
+
+DATO ATTO che le ragioni del ricorso all’affidamento diretto sono rinvenibili nella necessità di
+coniugare i principi di libera concorrenza, non discriminazione, trasparenza e correttezza con i
+principi di efficacia, economicità, tempestività e proporzionalità di cui all’art. 30 del D.lgs. n.
+50/2016;
+
+RICHIAMATI:
+- l’art.32 comma 2 del D.Lgs. 18 aprile 2016 n.50, il quale dispone che prima dell’avvio delle
+procedure di affidamento dei contratti pubblici, le stazioni appaltanti, in conformità ai propri
+ordinamenti, decretano o determinano di contrarre, individuando gli elementi essenziali del
+contratto e i criteri di selezione degli operatori economici e delle offerte.
+- l’art.192 del D.Lgs. 267/2000, il quale dispone che la stipulazione dei contratti deve essere
+preceduta da apposita determinazione a contrarre indicante:
+a) il fine che con il contratto si intende perseguire;
+b) l'oggetto del contratto, la sua forma e le clausole ritenute essenziali;
+c) le modalità di scelta del contraente ammesse dalle disposizioni vigenti in materia di contratti
+delle pubbliche amministrazioni e le ragioni che ne sono alla base;
+
+CONSIDERATA la presente, quale determina a contrarre, ai sensi               dell’art.192 del D. Lgs
+n.267/2000;
+
+CONSTATATO CHE
+  - si ravvisa l’assoluta urgenza di provvedere all’affidamento di cui trattasi alla ditta
+    ANDREANI TRIBUTI srl con sede in Macerata, via Cluentina n.33/D P.I.01412920439;
+  - tale affidamento è soggetto alle regole della tracciabilità dei flussi finanziari di cui all’art.3
+    della Legge n.136 del 13/08/2010 e ss.mm.ii.;
+  - alla procedura in oggetto è stato attribuito il seguente CIG: ZF9313F91A;
+
+
+                                                                                             Pagina 2/5
+ATTESO che per procedere all'affidamento del servizio in argomento occorre impegnare la somma
+di € 3.000,00 +IVA al 22%, per un importo complessivo di €. 3.660,00;
+
+RITENUTO di provvedere in merito e di assumere il conseguente impegno a carico del bilancio,
+con imputazione agli esercizi in cui l’obbligazione è esigibile;
+
+VISTO il Decreto Legge “Sostegni” che ha previstoall’art. 30, comma 4 il differimento al
+30.04.2021 del termine per la deliberazione del bilancio di previsione 2021 da parte degli Enti
+Locali;
+
+CONSIDERATO che trovandosi in esercizio finanziario provvisorio la spesa rientra nella
+disponibilita' di bilancio e rispetta i dettami dell’art. 163, comma 3 e 5 lett. b) del d.lgs. n. 267/2000.
+
+RICHIAMATI:
+     la delibera di Consiglio Comunale n. 215 del 22/12/2020 di approvazione del DUP
+        2020/2022;
+     la delibera di consiglio Comunale n. 217 del 22/12/2020 con cui è stato approvato il bilancio
+        di previsione 2020/2022;
+     La delibera G.M. n. 10 del 31/01/2021 di assegnazione provvisoria del PEG per l’anno
+        2021;
+RICONOSCIUTA l’opportunità di prendere atto di tutto quanto sopra esposto;
+VISTA la determina Sindacale n.48 del 07/11/2020 di conferimento dell’incarico dirigenziale e la
+competenza ad adottare l'atto ai sensi dell'art.107 del D.Lgs. n. 267/2000 e s.m.i.;
+VISTA la Determina Sindacale n. 65 del 31/12/2018 di conferimento dell’incarico dirigenziale;
+VISTO il D.Lgs n. 50/2016;
+VISTA la L.R. n.12 del 12/07/2011;
+VISTO il vigente Regolamento comunale per i lavori, le forniture e i servizi in economia;
+VISTE le Regole per l’accesso e l’utilizzo del Mercato Elettronico della Pubblica
+Amministrazione predisposte dal Ministero dell’Economia e delle Finanze;
+VISTO lo Statuto Comunale;
+VISTO il D.Lgs. 165/2001 e s.m.i.;
+VISTO il D.Lgs. n. 267/2000;
+VISTO il vigente regolamento sull’ordinamento degli uffici e dei servizi;
+VISTO l’ordinamento degli enti locali in vigore;
+VISTO la vigente struttura organizzativa dell’Ente con la quale sono state attribuite le competenze
+agli uffici ed ai servizi;
+VISTO l’art. 3 , comma 1, lett. d) del D.L. n. 174/2012, che ha sostituito l’art. 147 del TUEL come
+segue: Art. 147-bis – (Controllo di regolarità amministrativa e contabile). -1. Il controllo di
+regolarità amministrativa e contabile è assicurato, nella fase preventiva della formazione dell’atto,
+da ogni responsabile di servizio ed è esercitato attraverso il rilascio del parere di regolarità tecnica
+attestante la regolarità e la correttezza dell’azione amministrativa…”
+PRESO ATTO che l’art. 15, comma 2, del regolamento dei controlli interni , approvato con
+Deliberazione del consiglio comunale n. 3/2013, nel recepire la su richiamata normativa, ribadisce
+che l’attestazione (o parere) di regolarità tecnica deve essere riportata anche nelle premesse delle
+determinazioni dirigenziali e degli atti sindacali (determine -ordinanze);
+PRESO ATTO, altresì, che il citato regolamento dei controlli interni chiarisce che il rilascio del
+parere di regolarità tecnica è subordinato alla verifica circa la conformità della determinazione ai
+criteri ed alle regole tecniche specifiche, il rispetto della normativa di settore e dei principi di
+carattere generale dell’ordinamento, nonché dei principi di buona amministrazione ed opportunità
+ed infine il collegamento con gli obiettivi dell’Ente, nonché il rispetto delle procedure;
+RICONOSCIUTA l’opportunità di prendere atto di tutto quanto sopra esposto;
+RITENUTO che l’istruttoria preordinata alla emanazione del presente atto consenta di attestare la
+regolarità e la correttezza di quest’ultimo ai sensi e per gli effetti di quanto dispone l’art. 147 bis del
+D. Lgs. 267/2000”.
+                                                                                                 Pagina 3/5
+                                             DETERMINA
+
+
+Per le motivazioni di cui in premessa:
+
+    1. di considerare il presente provvedimento quale determina a contrarre, ai sensi dell’art. 192
+       del D. Lgs 267/2000;
+    2. di affidare ai sensi del D.Lgs. 50/2016, art. 36 comma 2 lett. a), alla società ANDREANI
+       TRIBUTI srl con sede in Macerata via Cluentina n.33/D - P.I.01412920439 per l’importo
+       di €. 3.000.00 +IVA 22%, il servizio di elaborazione degli accertamenti e dei
+       solleciti/accertamenti TARI annualità 2014/2017;
+    3. Di impegnare in favore del summenzionato fornitore la spesa complessiva di € 3.660,00
+       IVA compresa, la quale trova copertura al CAP. 206/002 del Bilancio di previsione 2021;
+    4. Dare atto che trovandosi in esercizio finanziario provvisorio la spesa rientra nella
+       disponibilita' di bilancio e rispetta i dettami dell’art. 163, comma 3 e 5 lett. b) del d.lgs. n.
+       267/2000.
+    5. Di dare atto che, ai sensi dell’art. 3, legge 13 Agosto 2010, n.136, come modificata dal
+       decreto legge 12 Novembre 2010, n. 187 convertito in legge, con modificazioni, dalla legge
+       17 Dicembre 2010, n. 217, è stato acquisito il seguente CIG: ZF9313F91A;
+    6. Impegnare, ai sensi dell’articolo 183 del d.Lgs. n 267/2000 e dell’articolo 7 del D.P.C.M.
+       28/12/2011, le somme di seguito indicate:
+
+
+
+
+Creditore            ANDREANI TRIBUTI srl di Macerata
+                  Fornitura gestionale software TT della Tariffa Rifiuti (dal 01/04/2021 al 30/06/2021) in
+                  modalità di sola consultazione;
+Causale           Accessi (clients): 1 (uno)
+
+
+Importo           €.3.660,00
+CIG                ZF9313F91A                                   CUP
+
+
+
+Eserc. Finanz.    2021
+Missione          01           Programma       04         Titolo       1         Macroagg.       03
+Cap./Art.         206/002      Descrizione      Tributi – Prestazioni di Servizi
+PdC finanz.                                    U.1.03.02.99.999
+Importo           €.3.660,00
+
+    7. Di stabilire, ai sensi e per gli effetti di cui all'articolo 9 del decreto legge n. 78/2009 (conv.
+       in legge n. 102/2009), che il seguente programma dei pagamenti è compatibile con gli
+       stanziamenti di bilancio e con i vincoli di finanza pubblica;
+
+  Data scadenza pagamento                    Importo
+            2021                             €3.660,00
+
+    8. Di stabilire, ai sensi e per gli effetti di cui all'articolo 9 del decreto legge n. 78/2009 (conv.
+       in legge n. 102/2009), che il seguente programma dei pagamenti è compatibile con gli
+       stanziamenti di bilancio e con i vincoli di finanza pubblica;
+
+                                                                                                             Pagina 4/5
+    9.   Attestare la regolarità e la correttezza del presente atto ai sensi e per gli effetti di quanto
+        dispone l’art. 147 bis del D. Lgs 267/2000;
+    10. Dare atto che la produzione degli effetti del presente atto è subordinata all’apposizione del
+        visto di regolarità contabile attestante la copertura finanziaria della spesa da parte del
+        Dirigente del Settore “Finanze e Tributi”;
+    11. Dare atto, infine, che la liquidazione avverrà, con successivo provvedimento, dopo l'
+        avvenuta esecuzione del servizio di che trattasi da parte della ditta affidataria, ricezione e
+        accettazione della fattura elettronica e verifica di regolarità del DURC;
+    12. Di dare atto, ai sensi e per gli effetti di quanto disposto dall’art. 147 bis, comma 1, del
+        D.Lgs. n. 267/2000 e dal relativo regolamento comunale sui controlli interni, che:
+il presente provvedimento, oltre all’impegno di cui sopra, non comporta ulteriori riflessi diretti o
+indiretti sulla situazione economico finanziaria o sul patrimonio dell’ente e pertanto sarà sottoposto
+al controllo contabile da parte del Responsabile del servizio finanziario, da rendersi mediante
+apposizione del visto di regolarità contabile e dell’attestazione di copertura finanziaria allegati alla
+presente determinazione;
+    13. Di rendere noto, ai sensi dell’art. 3 della legge n° 241/1990, che il responsabile del
+        procedimento è la dott.ssa Francesca Sardo, Istruttore Direttivo Amministrativo di questo
+        Comune;
+    14. Dare atto che la presente determinazione, munita dell'apposizione visto di regolarità
+        contabile da parte del Dirigente del Settore Finanze e Tributi, sarà trasmessa
+        automaticamente dalla procedura informatica all'Ufficio di Segreteria Generale per la
+        pubblicazione all’Albo Pretorio online;
+    15. Dare atto che la pubblicazione per estratto nella sezione “Archivio atti amministrativi” ai
+        sensi dell’art.18 della legge regionale 22/2008, come modificato dall’art.6 della legge
+        regionale 11/2015, avverrà automaticamente, mentre la pubblicazione nella sezione
+        “Amministrazione Trasparente” sarà curata dal responsabile dell'istruttoria del presente
+        provvedimento;
+    16. Dare atto infine che i sottoscrittori della presente determinazione (Dirigente, Titolare P.O. e
+        responsabile di procedimento) non versano in situazione di conflitto di interesse, neanche
+        potenziale, nei confronti del presente procedimento.
+
+
+.
+
+
+
+Il Responsabile del Procedimento:F.to Dott.ssa Francesca Sardo
+ISTR. DIR. AMM.VO/CONT. Dott.ssa Francesca Sardo
+
+
+
+Marsala,
+                                                          ANGILERI FILIPPO ANTONIO / ArubaPEC
+                                                                         S.p.A.
+
+                   L’originale del presente documento è stato sottoscritto con firma digitale
+
+
+
+
+                                                                                                Pagina 5/5
+

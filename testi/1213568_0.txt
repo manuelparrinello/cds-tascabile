@@ -1,0 +1,333 @@
+                                    CITTA’ DI MARSALA
+                                        Medaglia d’oro al Valore Civile
+                                  (Libero Consorzio Comunale di Trapani )
+
+                                  SETTORE - FINANZE E TRIBUTI
+
+
+                         Determinazione n° 9 del 09/03/2021
+
+              Il numero del Registro Generale è riportato nel documento "Allegato Pubblicazione"
+
+OGGETTO: DETERMINA A CONTRARRE PER L’INDIZIONE DI UNA PROCEDURA
+DI GARA PER L’AFFIDAMENTO DEL SERVIZIO DI STAMPA, IMBUSTAMENTO E
+CONSEGNA/RECAPITO DEGLI AVVISI DI PAGAMENTO DELLA TARI ANNO 2021 E
+CANONE IDRICO MEDIANTE RICHIESTA DI OFFERTA (R.D.O) SUL MERCATO
+ELETTRONICO DELLA P.A (M.E.P.A.) – APPROVAZIONE CAPITOLATO - CIG.
+ZF930D4839
+
+                    IL DIRIGENTE DEL SETTORE FINANZE E TRIBUTI
+
+RICHIAMATO il regolamento comunale per la disciplina della TARI, approvato con
+deliberazione del Consiglio Comunale n. 171 del 03/09/2020, ai sensi dell’art. 52 del D.Lgs
+15/12/1997, n. 446 e in particolare l’art. 30, commi 3 e 4:
+“3. Il pagamento degli importi dovuti deve essere effettuato in 3 rate scadenti il giorno 30 del mese,
+maggio, settembre e dicembre o in unica soluzione entro il 30 settembre.
+4. Annualmente con la delibera di Consiglio Comunale che approva le tariffe possono essere
+stabilite scadenze diverse da quelle stabilite al comma 3.;
+VISTO in particolare il comma 683 il quale stabilisce che: “il Consiglio Comunale deve
+approvare, entro il termine fissato da norme statali per l’approvazione del bilancio di previsione, le
+tariffe della TARI in conformità al piano finanziario del servizio di gestione dei rifiuti urbani…”;
+RICHIAMATO inoltre l’art. 1, comma 169, della Legge 296/06 dove si prevede che gli enti locali
+deliberano le tariffe e le aliquote relative ai tributi di loro competenza entro la data fissata da norme
+statali per la deliberazione del bilancio di previsione. Dette deliberazioni, anche se approvate
+successivamente all’inizio dell’esercizio purché entro il termine innanzi indicato hanno effetto dal
+1° gennaio dell’anno di riferimento;
+RICHIAMATO il Decreto del Ministro dell’interno che ha previsto il differimento al 31.03.2021
+del termine per la deliberazione del bilancio di previsione 2021 da parte degli Enti Locali;
+CONSIDERATO che si rende necessario organizzare in tempi rapidi l'attività di stampa,
+imbustamento, recapito/consegna degli avvisi di pagamento inerenti la Tari per l’anno 2021, stante
+che la prima delle tre rate scadrà il 31/05/2021;
+CONSIDERATO che si rende necessario, altresì, provvedere al servizio di stampa, imbustamento
+e recapito delle bollette del canone idrico 2020 con due invii in periodi diversi;
+DATO ATTO che, ai fini della valutazione della consistenza quantitativa del servizio, si stima in n.
+79.000 il numero degli avvisi di pagamento Tari e canone idrico e in particolare:
+
+
+                                                                                                   Pagina 1/7
+1)      ipotetici n. 39.000 avvisi di pagamento TARI (di cui circa n. 1.000 da consegnare fuori
+Comune e circa n. 2.000 a mezzo PEC).
+2)      Ipotetici n. 40.000 avvisi di pagamento canone idrico (da confezionare e consegnare in due
+periodi diversi : circa n.20.000 da consegnare per l’acconto e circa n. 20.000 per il conguaglio: di
+cui n. 1000 fuori comune per ogni invio);;
+VERIFICATO ed accertato che il Comune di Marsala, non dispone, alla data odierna, di adeguati
+strumenti informatici, strumentali e di risorse umane idonei a garantire con immediatezza, solerzia e
+professionalità, la stampa integrale delle comunicazioni di pagamento, il relativo imbustamento e il
+recapito della consistente corrispondenza;
+RITENUTO, pertanto, necessario ed opportuno avvalersi, per il servizio di stampa, imbustamento,
+recapito delle circa n. 79.000 comunicazioni annuali, di un soggetto esterno in grado di stampare,
+imbustare, recapitare e consegnare i singoli plichi con particolare professionalità;
+RICHIAMATO l’art. 26 della legge n. 488 del 23 dicembre 1999, il quale dispone che le
+amministrazioni pubbliche possono ricorrere alle convenzioni stipulate dal Ministero del tesoro, del
+bilancio e della programmazione economica, ovvero ne utilizzano i parametri di prezzo-qualità,
+come limiti massimi, per l’acquisto di beni e servizi comparabili oggetto delle stesse, anche
+utilizzando procedure telematiche;
+VERIFICATO che, in data odierna, sul sito “acquistinretepa” non è attiva alcuna Convenzione
+Consip ex art. 26 della Legge n. 488/99;
+VISTO l’art. 1, comma 450, della Legge n. 296/2006, come modificato dall’art.7, comma 2 del
+D.L. n. 52/2012, convertito con modifiche dalla Legge n. 94/2012 il quale dispone testualmente “Le
+amministrazioni statali centrali e periferiche, ad esclusione degli istituti e delle scuole di ogni
+ordine e grado, delle istituzioni educative e delle istituzioni universitarie, nonché gli enti nazionali
+di previdenza e assistenza sociale pubblici e le agenzie fiscali di cui al decreto legislativo 30 luglio
+1999, n. 300, per gli acquisti di beni e servizi di importo pari o superiore a 1.000 euro e al di sotto
+della soglia di rilievo comunitario, sono tenute a fare ricorso al mercato elettronico della pubblica
+amministrazione”;
+VISTI
+- il D.lgs. n. 50 del 18 aprile 2016 “Codice dei contratti pubblici” che disciplina i contratti di
+appalto e di concessione delle amministrazioni aggiudicatrici e degli enti aggiudicatori aventi ad
+oggetto l'acquisizione di servizi, forniture, lavori e opere, nonché i concorsi pubblici di
+progettazione e in particolare:
+      l’art. 35, comma 1, lettera c) “1. Ai fini dell'applicazione del presente codice, le soglie di
+        rilevanza comunitaria sono: c) euro 209.000 per gli appalti pubblici di forniture, di servizi e
+        per i concorsi pubblici di progettazione aggiudicati da amministrazioni aggiudicatrici sub-
+        centrali; tale soglia si applica anche agli appalti pubblici di forniture aggiudicati dalle
+        autorità governative centrali che operano nel settore della difesa, allorché tali appalti
+        concernono prodotti non menzionati nell'allegato VIII;
+      l'art.36, comma 2, lettera a), ai sensi del quale le stazioni appaltanti procedono all'
+        affidamento di lavori, servizi e forniture di importo inferiore alla soglia comunitaria e alla
+        sub-soglia di € 40.000,00 mediante affidamento diretto adeguatamente motivato;
+        l’art. 36, comma, 6 del D.lgs. n.50/2016 secondo il quale “Per lo svolgimento delle
+        procedure di cui al presente articolo le stazioni appaltanti possono procedere attraverso un
+        mercato elettronico che consenta acquisti telematici basati su un sistema che attua
+        procedure di scelta del contraente interamente gestite per via elettronica. Il Ministero
+        dell'economia e delle finanze, avvalendosi di CONSIP S.p.A., mette a disposizione delle
+        stazioni appaltanti il mercato elettronico delle pubbliche amministrazioni;
+      l’art. 37, comma 1 “Le stazioni appaltanti, fermi restando gli obblighi di utilizzo di
+        strumenti di acquisto e di negoziazione, anche telematici, previsti dalle vigenti disposizioni
+        in materia di contenimento della spesa, possono procedere direttamente e autonomamente
+        all'acquisizione di forniture e servizi di importo inferiore a 40.000 euro………”
+CONSIDERATO che, a monte dell’acquisto da parte di un’Amministrazione nell’ambito del
+mercato elettronico, vi è un bando e una procedura selettiva che abilita i fornitori a presentare i
+
+
+                                                                                              Pagina 2/7
+propri cataloghi o listini, sulla base di valutazioni del possesso dei requisiti di moralità, nonché di
+capacità economico- finanziaria e tecnici professionali, conformi alla normativa vigente;
+TENUTO CONTO che, sul MEPA (Mercato elettronico delle Pubbliche amministrazioni), per gli
+acquisti di beni e servizi di importo inferiore a € 40.000,00 è possibile effettuare acquisti di prodotti
+e servizi offerti da una pluralità di fornitori, scegliendo quelli che meglio rispondono alle proprie
+esigenze, attraverso le seguenti modalità:
+    - ordine d’acquisto (OdA);
+    - richiesta di offerta (RdO)
+    - trattativa diretta;
+CONSIDERATO che al fine di garantire una maggiore competitività tra tutti gli operatori
+economici accreditati si ritiene opportuno lanciare sul MEPA una RDO (Richiesta di Offerta) aperta
+a tutti gli operatori accreditati al Bando “Servizi Postali di raccolta e recapito”;
+CONSIDERATO
+     che i prezzi unitari della fornitura del servizio, come precisato all’art. 5 dell’allegato
+         capitolato, sui quali la ditta dovrà effettuare un unico ribasso percentuale sono i seguenti:
+     prestazione 1 € 0,10 (prezzo unitario soggetto a ribasso) * n. 2.000=€           200,00
+
+      prestazione 2 € 0,20 (prezzo unitario soggetto a ribasso)* n.79.000=€ 15.800,00
+
+      prestazione 3      € 0,30 (prezzo unitario soggetto a ribasso)* n. 77.000= € 23.100,00
+       e che pertanto il valore stimato del servizio è di € 39.100,00 oltre Iva al 22%;
+
+        che la gara sarà effettuata assumendo quale metodo di valutazione delle offerte il criterio del
+         “prezzo più basso” ai sensi dell'art. 95 del D.lgs. n. 50/2016 e s.m.i., comma 4, lett. c)
+         trattandosi di servizi e forniture standardizzate;
+TENUTO CONTO che le Linee Guida n. 4, di attuazione del D.Lgs. 18 aprile 2016, n. 50, recanti
+“Procedure per l’affidamento dei contratti pubblici di importo inferiore alle soglie di rilevanza
+comunitaria, indagini di mercato e formazione e gestione degli elenchi di operatori economici”,
+approvate dal Consiglio dell’Autorità Nazionale Anticorruzione (ANAC), con delibera n. 1097 del
+26 ottobre 2016, stabiliscono come principio comune che l’affidamento e l’esecuzione di lavori,
+servizi e forniture secondo le procedure semplificate di cui all’art. 36 D.lgs. 50/2016, ivi compreso
+l’affidamento diretto, avvengono nel rispetto dei principi enunciati dall’art. 30, comma 1, D.lgs.
+50/2016 e, in particolare nel rispetto dei principi di economicità, efficacia, tempestività, correttezza,
+libera concorrenza, non discriminazione, trasparenza, proporzionalità, pubblicità, nonché del
+principio di rotazione;
+RICHIAMATI:
+- l’art.32 comma 2 del D.Lgs. 18 aprile 2016 n.50, il quale dispone che prima dell’avvio delle
+procedure di affidamento dei contratti pubblici, le stazioni appaltanti, in conformità ai propri
+ordinamenti, decretano o determinano di contrarre, individuando gli elementi essenziali del
+contratto e i criteri di selezione degli operatori economici e delle offerte.
+- l’art.192 del D.Lgs. 267/2000, il quale dispone che la stipulazione dei contratti deve essere
+preceduta da apposita determinazione a contrarre indicante:
+a) il fine che con il contratto si intende perseguire;
+b) l'oggetto del contratto, la sua forma e le clausole ritenute essenziali;
+c) le modalità di scelta del contraente ammesse dalle disposizioni vigenti in materia di contratti
+delle pubbliche amministrazioni e le ragioni che ne sono alla base;
+
+CONSIDERATA la presente, quale determina a contrarre con la quale si stabilisce:
+A) il fine che con il contratto si intende perseguire (recapito ai contribuenti degli avvisi TARI 2021
+   e canone idrico);
+B) l’oggetto del contratto (stampa, imbustamento e recapito degli avvisi di pagamento);
+C) le modalità di scelta del contraente ammesse dalle disposizioni vigenti in materia di contratti
+   delle P. A. e le ragioni che ne sono alla base (modalità elettronica disciplinata dal MEPA
+   tramite Richiesta di Offerta (R.D.O) aperta a tutti gli operatori abilitati;
+
+                                                                                               Pagina 3/7
+PRECISATO
+      che tale affidamento è soggetto alle regole della tracciabilità dei flussi finanziari di cui
+        all’art.3 della Legge n.136 del 13/08/2010 e ss.mm.ii.;
+      che alla procedura in oggetto è stato attribuito il seguente CIG: ZF930D4839;
+ATTESO che per procedere all'affidamento del servizio in argomento occorre impegnare la somma
+di € 39.100,00+IVA al 22%, per un importo complessivo di €. 47.702,00;
+VISTO il Decreto del Ministro dell’interno che ha previsto il differimento al 31.03.2021 del
+termine per la deliberazione del bilancio di previsione 2021 da parte degli Enti Locali;
+CONSIDERATO che trovandosi in esercizio finanziario provvisorio trattandosi di servizio non
+differibile è necessario procedere al superamento dei dodicesimi ai sensi dell’art. 163, comma 3 e 5
+lett. b) del d.lgs. n. 267/2000 e del punto 8 del principio contabile applicato alla contabilità
+finanziaria (all. 4/2 al d.lgs. n. 118/2011);
+RICHIAMATI:
+      la delibera di Consiglio Comunale n. 215 del 22/12/2020 di approvazione del DUP
+        2020/2022;
+      la delibera di consiglio Comunale n. 217 del 22/12/2020 con cui è stato approvato il bilancio
+        di previsione 2020/2022;
+      La delibera G.M. n. 10 del 31/01/2021 di assegnazione provvisoria del PEG per l’anno
+        2021;
+RICONOSCIUTA l’opportunità di prendere atto di tutto quanto sopra esposto;
+VISTA la determina Sindacale n.48 del 07/11/2020 di conferimento dell’incarico dirigenziale e la
+competenza ad adottare l'atto ai sensi dell'art.107 del D.Lgs. n. 267/2000 e s.m.i.;
+VISTI
+      il D.Lgs n. 50/2016;
+      il vigente Regolamento comunale per i lavori, le forniture e i servizi in economia;
+VISTE le Regole per l’accesso e l’utilizzo del Mercato Elettronico della Pubblica
+Amministrazione predisposte dal Ministero dell’Economia e delle Finanze;
+VISTO lo Statuto Comunale;
+VISTO il D.Lgs. 165/2001 e s.m.i.;
+VISTO il D.Lgs. n. 267/2000;
+VISTO il vigente regolamento sull’ordinamento degli uffici e dei servizi;
+VISTO l’ordinamento degli enti locali in vigore;
+VISTO la vigente struttura organizzativa dell’Ente con la quale sono state attribuite le competenze
+agli uffici ed ai servizi;
+VISTO l’art. 3 , comma 1, lett. d) del D.L. n. 174/2012, che ha sostituito l’art. 147 del TUEL come
+segue: Art. 147-bis – (Controllo di regolarità amministrativa e contabile). -1. Il controllo di
+regolarità amministrativa e contabile è assicurato, nella fase preventiva della formazione dell’atto,
+da ogni responsabile di servizio ed è esercitato attraverso il rilascio del parere di regolarità tecnica
+attestante la regolarità e la correttezza dell’azione amministrativa…”
+PRESO ATTO che l’art. 15, comma 2, del regolamento dei controlli interni , approvato con
+Deliberazione del consiglio comunale n. 3/2013, nel recepire la su richiamata normativa, ribadisce
+che l’attestazione (o parere) di regolarità tecnica deve essere riportata anche nelle premesse delle
+determinazioni dirigenziali e degli atti sindacali (determine -ordinanze);
+PRESO ATTO, altresì, che il citato regolamento dei controlli interni chiarisce che il rilascio del
+parere di regolarità tecnica è subordinato alla verifica circa la conformità della determinazione ai
+criteri ed alle regole tecniche specifiche, il rispetto della normativa di settore e dei principi di
+carattere generale dell’ordinamento, nonché dei principi di buona amministrazione ed opportunità
+ed infine il collegamento con gli obiettivi dell’Ente, nonché il rispetto delle procedure;
+RITENUTO che l’istruttoria preordinata alla emanazione del presente atto consenta di attestare la
+regolarità e la correttezza di quest’ultimo ai sensi e per gli effetti di quanto dispone l’art. 147 bis del
+D. Lgs. 267/2000”.
+
+                                            DETERMINA
+Per le motivazioni di cui in premessa:
+                                                                                                 Pagina 4/7
+ di indire una procedura negoziata tramite Richiesta di Offerta (RDO) sul Mercato Elettronico
+  della PA (MEPA) per l’acquisizione del servizio di stampa, imbustamento, recapito/consegna di
+  circa 79.000 avvisi di pagamento della TARI 2021 e canone idrico, secondo le specifiche
+  meglio definite nell’allegato Capitolato Speciale d’Appalto;
+
+ di approvare, per lo svolgimento della procedura di affidamento del servizio, il “Capitolato
+  Speciale d’Appalto” allegato al presente provvedimento per costituirne parte integrale e
+  sostanziale”;
+
+ di considerare il presente provvedimento quale determina a contrarre, ai sensi dell’art. 192 del
+  D. Lgs 267/2000 e pertanto si rende necessario indicare che:
+      1. il fine del contratto è quello di fornire ai contribuenti l’avviso di pagamento Tari e
+         canone idrico;
+      2. l’oggetto del contratto è la fornitura del servizio di stampa, imbustamento recapito e
+         consegna degli avvisi di pagamento;
+      3. la scelta del contraente avverrà con procedura negoziata, mediante Richiesta di Offerta
+         (R.D.O.) sul MEPA rivolta a tutti gli operatori economici abilitati al Bando SERVIZI –
+         categoria SERVIZI POSTALI DI RACCOLTA E RECAPITO, stabilendo che
+         l’aggiudicazione della fornitura sarà affidata alla ditta che offrirà il “prezzo più basso” ai
+         sensi dell’art. 95 del D.lgs. n. 50/2016 e s.m.i., ai sensi del comma 4, lett. c), inferiore
+         all’importo a base di gara;
+      4. il contratto sarà stipulato nella forma di scrittura privata attraverso la piattaforma del
+         MEPA di Consip;
+      5. per la liquidazione della fattura si terrà conto del numero dei plichi effettivamente
+         predisposti per l’invio;
+
+ di dare atto che trovandosi in esercizio finanziario provvisorio trattandosi di servizio non
+  differibile è necessario procedere al superamento dei dodicesimi ai sensi dell’art. 163, comma 3
+  e 5 lett. b) del d.lgs. n. 267/2000 e del punto 8 del principio contabile applicato alla contabilità
+  finanziaria (all. 4/2 al d.lgs. n. 118/2011);
+
+ Di approvare la spesa complessiva di €. 47.702,00 comprensiva di IVA al 22%, necessaria per
+  l’acquisizione del servizio di stampa, imbustamento recapito/consegna degli avvisi TARI;
+ Di prenotare sul bilancio di previsione 2021 - la spesa complessiva di € 47.702,00 IVA
+  compresa, la quale trova copertura al CAP. 207/000;
+ Di dare atto che, ai sensi dell’art. 3, legge 13 Agosto 2010, n.136, come modificata dal decreto
+  legge 12 Novembre 2010, n. 187 convertito in legge, con modificazioni, dalla legge 17
+  Dicembre 2010, n. 217, è stato acquisito il seguente CIG: ZF930D4839;
+ Di prenotare, ai sensi dell’articolo 183 del d.Lgs. n 267/2000 e dell’articolo 7 del D.P.C.M.
+  28/12/2011, le somme di seguito indicate:
+
+Creditore              Da individuare - Gara ancora da espletare
+                       Determina a contrarre Tramite RDO su MEPA per la fornitura del servizio
+Causale
+                       di stampa, imbustamento e recapito/consegna avvisi Tari e canone idrico
+Importo                €. 47.702,00
+CIG                      CIG: ZF930D4839                      CUP
+
+Eserc. Finanz.    2021
+Missione          01         Programm 04             Titolo     1         Macroagg 03
+                             a                                            .
+
+
+                                                                                             Pagina 5/7
+Cap./Art.         207/000 Descrizione Tributi Spese Postali – Aggi Riscossione Tributi
+PdC finanz.                                U.1.03.02.03.999
+Importo            €. 47.702,00
+ Di stabilire, ai sensi e per gli effetti di cui all'articolo 9 del decreto legge n. 78/2009 (conv. in
+  legge n. 102/2009), che il seguente programma dei pagamenti è compatibile con gli
+  stanziamenti di bilancio e con i vincoli di finanza pubblica;
+ Dare atto che nel rispetto della normativa in materia di acquisti di beni e servizi della Consip
+  S.p.a., in seguito alle disposizioni di cui alla legge 7 Agosto 2012 n.135 con il quale è stato
+  convertito il decreto legge 6 luglio 2012 n. 95 recante disposizioni urgenti per la revisione della
+  spesa pubblica “spending review”, si è proceduto, tramite consultazione del sito
+  “acquistinretepa.it” del Ministero dell’Economia e Finanze, a consultare il MEPA in
+  considerazione del fatto che sono ivi presenti vari ditte specializzate nella fornitura dei servizi
+  oggetto del presente atto;
+ Attestare la regolarità e la correttezza del presente atto ai sensi e per gli effetti di quanto
+  dispone l’art. 147 bis del D. Lgs 267/2000;
+ Dare atto che la produzione degli effetti del presente atto è subordinata all’apposizione del visto
+  di regolarità contabile attestante la copertura finanziaria della spesa da parte del Dirigente del
+  Settore “Finanze e Tributi”;
+ Dare atto, infine, che la liquidazione avverrà, con successivo provvedimento, dopo l' avvenuta
+  esecuzione del servizio di che trattasi da parte della ditta affidataria, ricezione e accettazione
+  della fattura elettronica e verifica di regolarità del DURC nonché della non inadempienza nei
+  confronti dell’agenzia delle Entrate/Riscossione;
+ Di dare atto, ai sensi e per gli effetti di quanto disposto dall’art. 147 bis, comma 1, del D.Lgs. n.
+  267/2000 e dal relativo regolamento comunale sui controlli interni, che:
+ il presente provvedimento, oltre alla prenotazione dell’impegno di cui sopra, non comporta
+  ulteriori riflessi diretti o indiretti sulla situazione economico finanziaria o sul patrimonio
+  dell’ente e pertanto sarà sottoposto al controllo contabile da parte del Responsabile del servizio
+  finanziario, da rendersi mediante apposizione del visto di regolarità contabile e dell’attestazione
+  di copertura finanziaria allegati alla presente determinazione;
+ Di rendere noto, ai sensi dell’art. 3 della legge n° 241/1990, che il responsabile del
+  procedimento è il Sig. Gaspare Signorelli, Istruttore Amministrativo Contabile dell’Ufficio
+  Economato di questo Comune;
+ Dare atto che la presente determinazione, munita dell'apposizione visto di regolarità contabile
+  da parte del Dirigente del Settore Finanze e Tributi, sarà trasmessa automaticamente dalla
+  procedura informatica all'Ufficio di Segreteria Generale per la pubblicazione all’Albo Pretorio
+  online;
+ Dare atto che la pubblicazione per estratto nella sezione “Archivio atti amministrativi” ai sensi
+  dell’art.18 della legge regionale 22/2008, come modificato dall’art.6 della legge regionale
+  11/2015, avverrà automaticamente, mentre la pubblicazione nella sezione “Amministrazione
+  Trasparente” sarà curata dal responsabile dell'istruttoria del presente provvedimento.
+ Dare atto infine che i sottoscrittori della presente determinazione (Dirigente, Titolare P.O. e
+  responsabile di procedimento) non versano in situazione di conflitto di interesse, neanche
+  potenziale, nei confronti del presente procedimento.
+
+
+
+
+Il Responsabile del Procedimento:F.to Gaspare Signorelli
+ISTR. DIR. AMM.VO/CONT. Dott.ssa Francesca Sardo
+
+
+
+
+                                                                                             Pagina 6/7
+Marsala,
+                                                  ANGILERI FILIPPO ANTONIO / ArubaPEC
+                                                                 S.p.A.
+
+           L’originale del presente documento è stato sottoscritto con firma digitale
+
+
+
+
+                                                                                        Pagina 7/7
+

@@ -1,0 +1,864 @@
+       SEZIONE DI CONTROLLO PER LA REGIONE SICILIANA
+       Ufficio II – Supporto controllo Il Magistrato istruttore
+            gestione Enti locali Sicilia
+        SEZIONE DI CONTROLLO PER LA REGIONE SICILIANA
+
+
+
+
+                      REFERTO
+              SULL’ATTUAZIONE DEL PNRR
+               DEL COMUNE DI MARSALA
+              CONTROLLO SULLA GESTIONE
+
+(artt. 3, comma 4, della l. 14/1/1994, n. 20, e 7, comma 7, del d.l. 31/5/2021, n. 77)
+
+
+                        Relatore: Giuseppe Di Prima
+
+
+
+
+                                          1
+Ha collaborato:
+Dott. Massimo Arnone
+
+
+
+
+                       2
+                              SOMMARIO
+
+
+1. INQUADRAMENTO NORMATIVO
+
+2. STATO DI ATTUAZIONE DEGLI INTERVENTI
+2.1 Avanzamento Procedurale
+2.2 Avanzamento finanziario
+
+3. ALTRE INFORMAZIONI
+
+4. VALUTAZIONI CONCLUSIVE
+
+
+
+
+                                          3
+    1. INQUADRAMENTO NORMATIVO
+    La Sezione regionale di controllo per la Regione siciliana svolge il controllo sulla gestione,
+ai sensi del combinato disposto dell’art. 3, comma 4, della l. 14/1/1994, n. 20, e dell’art. 7
+del d.l. 31/5/2021, n. 77, nell’ambito del Piano nazionale di ripresa e resilienza (PNRR) e
+del Piano Nazionale Complementare (PNC).1
+    L’art. 22 del d.l n. 76/2020 aveva previsto che “La Corte dei conti, anche a richiesta del
+Governo o delle competenti Commissioni parlamentari, svolge[sse] il controllo concomitante di cui
+all’articolo 11, comma 2, della legge 4 marzo 2009, n. 15, sui principali piani, programmi e progetti
+relativi agli interventi di sostegno e di rilancio dell’economia nazionale”, tra cui quelli riconducibili
+al PNRR e al PNC.
+    Con l’entrata in vigore della novella legislativa di cui all’art. 1, comma 12 quinques, lett.
+b), del d.l. 22 aprile 2023, n. 44, convertito nella l. 21 giugno 2023, n. 74, sono stati esclusi dal
+controllo concomitante i piani, programmi e progetti previsti o finanziati dal PNRR o PNC.2
+    Ciò premesso, in continuità con l’attività di controllo svolta nel 2024 (v. deliberazione di
+programmazione n. 51/2024/INPR), con la deliberazione n. 61/2025/INPR, avente ad
+oggetto la programmazione dei controlli per l’anno 2025, la Sezione ha reindirizzato il
+controllo dei predetti piani, programmi e progetti previsti o finanziati dal PNRR o dal PNC
+nella materia dei “controlli successivi sulla gestione con specifica rilevanza economico-finanziaria”
+ovvero nell’ambito dei controlli-referto sulla finanza locale e regionale “da avviare in
+collaborazione ed in coordinamento con la Sezione Autonomie, tra i quali assume una particolare
+priorità “la verifica degli avanzamenti degli investimenti PNRR e PNC” e “[dell’] efficienza nella
+utilizzazione delle risorse del FSC, del PNRR e del PNC”.
+    Con particolare riferimento al controllo sulla gestione degli interventi PNRR e PNC, la
+Sezione delle Autonomie, nel ritenere che “i controlli sulla gestione non possono attendere l’esito
+conclusivo delle attività, che, nella maggior parte dei casi, è molto protratto nel tempo”, ha avuto
+
+
+
+1
+  L’art. 7 del d.l. n. 77/2021 prevede che: “La Corte dei conti esercita il controllo sulla gestione di cui all’articolo 3, comma 4, della
+legge 14 gennaio 1994 n. 20, svolgendo in particolare valutazioni di economicità, efficienza ed efficacia circa l’acquisizione e l’impiego
+delle risorse finanziarie provenienti dai fondi di cui al PNRR. Tale controllo si informa a criteri di cooperazione e di coordinamento
+con la Corte dei conti europea, secondo quanto previsto dall’articolo 287, paragrafo 3 del Trattato sul funzionamento dell’Unione
+europea. La Corte dei conti riferisce, almeno semestralmente, al Parlamento sullo stato di attuazione del PNRR, in deroga a quanto
+previsto dall’articolo 3, comma 6, della legge 14 gennaio 1994, n. 20”.
+2 Art. 1, comma 12 quinques, lett. b), del d.l. n. 44/2023: “Al decreto-legge 16 luglio 2020, n. 76, convertito, con modificazioni,
+
+dalla legge 11 settembre 2020, n. 120, sono apportate le seguenti modificazioni: […] b) all’articolo 22, comma 1, primo periodo, sono
+aggiunte, in fine, le seguenti parole: «, ad esclusione di quelli previsti o finanziati dal Piano nazionale di ripresa e resilienza, di cui
+al regolamento (UE) 2021/241 del Parlamento europeo e del Consiglio, del 12 febbraio 2021, o dal Piano nazionale per gli investimenti
+complementari, di cui al decreto-legge 6 maggio 2021, n. 59, convertito, con modificazioni, dalla legge 1° luglio 2021, n. 101»”.
+
+
+                                                                                                                                         4
+occasione di chiarire che detti controlli devono “focalizzarsi su segmenti di gestione connessi
+alla realizzazione degli obiettivi intermedi” (deliberazione n. 1/SEZAUT/2023/INPR).
+   In siffatto assetto normativo e giurisprudenziale, la valutazione gestionale della Corte, a
+fronte di interventi che nella maggior parte dei casi dovrebbero giungere a completamento
+entro il 2026, investe il raggiungimento dei risultati intermedi e la progressione dei relativi
+procedimenti amministrativi da parte dei soggetti attuatori.
+   In particolare, il controllo sulla gestione, secondo quanto stabilito dall’art. 7 del d.l. n.
+77/2021 e dall’art. 3 della l. n. 20/1994, viene svolto “anche in corso di esercizio”, effettuando
+“valutazioni di economicità efficienza ed efficacia circa l’acquisizione e l’impiego” delle relative
+risorse, verificando “la legittimità e la regolarità” dell’utilizzo delle risorse stesse e accertando
+“la rispondenza dei risultati dell'attività amministrativa agli obiettivi stabiliti dalla legge”.
+   La Sezione delle Autonomie nella deliberazione riguardante il “Contributo alla relazione ex
+art. 7, comma 7, D.L. 31 maggio 2021 n. 77” (II semestre 2023) si è soffermata sulle finalità del
+controllo sulla gestione sui progetti del PNRR e PNC, evidenziando che “nella legislazione
+dedicata al PNRR e in particolare, all’art 1, co. 1043, della legge 30 dicembre 2020, n. 178, viene fatto
+riferimento alla responsabilità delle Amministrazioni e degli organismi titolari dei progetti finanziati
+per l’attuazione del programma Next Generation EU «conformemente al principio della sana gestione
+finanziaria e alla normativa nazionale ed europea (…), nel rispetto dei cronoprogrammi per il
+conseguimento dei relativi target intermedi e finali». Inoltre, il Documento della Commissione
+Europea “Commission Staff Working Document Guidance to Member States Recovery and
+Resilience Plans” (SWD-2020 205 final) fa esplicito riferimento a tale profilo, individuando con la
+locuzione “sound financial management”, il concetto di “sana gestione finanziaria”, che ricade nel
+perimetro di controllo che la Corte dei conti è chiamata a garantire. L’esigenza di un’oculata
+programmazione e gestione della spesa è fondamentale nell’ottica di preservare la sana gestione
+finanziaria dell’ente” (deliberazione n.16/2023/FRG).
+   Nel contesto normativo e giurisprudenziale richiamato si inserisce la presente
+deliberazione riguardante il controllo sulla gestione nella fase di attuazione, finanziaria e
+procedurale, degli interventi di cui il Comune di Marsala è soggetto attuatore e/o
+beneficiario.
+
+
+   2. STATO DI ATTUAZIONE DEGLI INTERVENTI
+
+
+
+
+                                                                                                       5
+   La Sezione, in continuità con la suddetta deliberazione n. 61/2025/INPR, ha avviato
+attività istruttoria nel mese di giugno 2025, allo scopo di verificare lo stato di attuazione dei
+progetti del PNRR e del PNC ascrivibili al comune di Marsala.
+   Con nota prot. Cdc n. 4372 del 9/6/2025, è stato chiesto all’Ente di fornire i dati anagrafici
+nonché i dati informativi sull’avanzamento procedurale e finanziario di ciascun progetto,
+alla data del 30 giugno 2025, attraverso la compilazione di una apposita tabella predisposta
+e somministrata da questa Sezione.
+   L’attività istruttoria è stata finalizzata a monitorare tutti gli interventi gestiti direttamente
+dal comune di Marsala in qualità di “soggetto attuatore”, nonché eventuali interventi con una
+ricaduta finanziaria effettiva sul bilancio dell’Ente, in quanto beneficiario dei finanziamenti
+stanziati dal PNRR (di natura esclusivamente europea dal dispositivo RRF o dei fondi del
+PNC) e la cui gestione è sotto il diretto controllo dell’Ente o di enti strumentali o di supporto
+coinvolti a vario titolo nella realizzazione dei progetti e individuati dal soggetto attuatore
+nel rispetto della normativa nazionale e comunitaria vigente (es. in materia di appalti
+pubblici). 3
+    Gli enti locali sono soggetti attuatori qualora provvedano direttamente alla realizzazione
+degli interventi, oppure soggetti beneficiari quando si avvalgono di enti strumentali o di
+altri soggetti, anche privati, per l’esecuzione del progetto.
+   II d.l. n. 77/2021 con l’art. 10, comma 1, consente, infatti, agli enti locali titolari di fondi
+del PNRR di affidare le risorse di cui sono beneficiari ad altri soggetti che attuino
+materialmente gli interventi, tra cui società partecipate in house, qualificate ai sensi dell’art.
+38 del Codice dei contratti.
+   In questo caso, l’amministrazione è tenuta a stipulare una convenzione con l’ente
+strumentale che ne specifichi il ruolo, la responsabilità e la remunerazione.4
+   Ciò premesso, il riscontro del comune di Marsala alla suddetta nota di questa Sezione,
+prot. Cdc n. 4372/2025, è stato acquisito al prot. Cdc n. 5726 del 01/08/2025.
+
+
+3 L’art.9 del decreto-legge 31 maggio 2021 n. 77 (in breve d.l. n.77/2021) stabilisce che “alla realizzazione operativa degli
+
+interventi previsti dal PNRR provvedono le Amministrazioni centrali, le Regioni, le Province autonome di Trento e di Bolzano e gli
+enti locali, sulla base delle specifiche competenze istituzionali, ovvero della diversa titolarità degli interventi definita nel PNRR,
+attraverso le proprie strutture, ovvero avvalendosi di soggetti attuatori esterni individuati nel PNRR, ovvero con le modalità previste
+dalla normativa nazionale ed europea vigente.”
+4 Il beneficiario, anche laddove non figuri come soggetto attuatore, è tenuto a monitorare lo stato di attuazione o dalla
+
+rendicontazione delle risorse, che transitano dal bilancio dell’ente. Nel momento del riparto delle risorse, viene infatti
+siglata una convenzione tra ministero e beneficiario, che stabilisce in dettaglio gli obblighi, tra cui quello di garantire
+l’attuazione del progetto nei tempi stabiliti dal cronoprogramma e la conservazione di tutta la documentazione contabile
+allo scopo di garantire la corretta rendicontazione.
+
+
+                                                                                                                                     6
+    Con nota Cdc prot. n. 8372 in data 10/11/2025 è stata inviata all’Ente la bozza di referto
+ed il Comune di Marsala ha inviato le proprie controdeduzioni in data 19/11/2025, con nota
+prot. n. 8637.
+    La Sezione ha, quindi, verificato lo stato di avanzamento degli interventi di cui il comune
+di Marsala è soggetto attuatore sulla base degli esiti delle informazioni fornite dall’Ente
+medesimo, nonché avvalendosi di ulteriori elementi conoscitivi acquisiti tramite il sistema
+informativo ReGiS5.
+    Dal riscontro istruttorio, prot. Cdc n. 5726/2025, risulta che il comune di Marsala è
+soggetto attuatore di n. 30 progetti, identificati mediante un Codice Unico di Progetto
+(CUP).
+    Tale elenco dei progetti è stato posto a raffronto con quello, acquisito al prot. Cdc n. 5520
+del 23/7/2024, trasmesso dall’Ente nell’ambito del precedente ciclo di monitoraggio e
+contenente i dati aggiornati al 30/6/2024. Al riguardo, è emersa una perfetta
+corrispondenza tra i progetti oggetto di monitoraggio relativi all’anno 2024 e quelli relativi
+all’anno 2025.
+    L’elenco dei progetti fornito dal comune di Marsala è stato confrontato pure con quello
+estratto dalla sezione “Anagrafica progetto” di ReGiS, dalla quale risulta che su n. 7 progetti
+della Missione 1, n. 5 progetti recanti CUP B51F22005150006, B81F22000380006,
+B81F22001030006, B81F22001200006, B81F23000110006 risultano conclusi; i progetti relativi
+alla Missione 2 recanti CUP B89J21008270001, B80I20000000006, B82F22000480001,
+B84J23000570006, B84E21015430001 non sono presenti sulla piattaforma ReGiS.
+    Dal riscontro istruttorio, prot. Cdc n. 5726/2025, risulta che per tutti i n. 30 progetti il
+comune di Marsala non si è avvalso di enti strumentali ai fini dell’attuazione degli
+interventi.
+    Nella seguente tabella si riportano i progetti dell’Ente, aggregati per Missione e
+Componente, sulla scorta di quanto rappresentato nel riscontro istruttorio.
+
+
+
+5 Le informazioni circa gli interventi vengono monitorate attraverso ReGiS, che, come stabilisce la circolare del MEF-RGS
+
+n. 27 del 21/6/2022, è la piattaforma informatica unica alimentata dai soggetti attuatori con i dati relativi ai progetti del
+PNRR. La stessa circolare chiarisce che “I soggetti Attuatori sono responsabili della corretta alimentazione del sistema ReGiS con
+i dati di programmazione ed attuazione finanziaria, fisica e procedurale relativi ai progetti di loro competenza. In particolare,
+provvedono, con cadenza mensile ad aggiornare i dati registrati sul sistema e renderli disponibili per le Amministrazioni titolari delle
+misure ai fini delle operazioni di controllo e validazione di competenza”. Inoltre, la successiva circolare del MEF-RGS n. 29 del
+26/7/2022 ha stabilito che la piattaforma ReGiS costituisce la base informativa su cui vengono registrate le varie fasi di
+attuazione del piano, ovvero avvio, finanziamento, stato di avanzamento dei lavori, fino alla rendicontazione finale, da
+parte delle Amministrazioni titolari degli interventi del PNRR.
+
+
+                                                                                                                                      7
+                  Tabella 1- Progetti PNRR e PNC suddivisi per missione e per tipologia
+
+                                                                                             non nativi
+                                                  Intervento                        n. CUP
+                                                                                               PNRR
+
+                  M1                                                                   7          7
+                  M2                                                                   6          3
+                  M4                                                                   2          0
+                  M5                                                                  15          1
+                  Totale                                                              30         11
+                  Fonte: elaborazioni Cdc sulla base dei riscontri istruttori.
+
+
+
+
+   Dai dati riportati nella superiore tabella emerge che la maggior parte dei progetti
+dell’Ente si concentra nella Missione 5.
+   Nel dettaglio, il 50 per cento (n. 15 progetti) rientra nella Missione 5 – “Coesione e
+Inclusione”.
+   Seguendo l’ordine decrescente, il 23 per cento (n. 7 progetti) rientra nella Missione 1 -
+“Digitalizzazione e innovazione”, il 20 per cento (n. 6 progetti) rientra nella Missione 2
+“Rivoluzione verde e transizione ecologica” ed infine il 7 per cento (n. 2 progetti) rientra nella
+Missione 4 – “Istruzione e ricerca”.
+   Tutti i n. 7 progetti della Missione 1 sono “non nativi PNRR” nel senso che la loro origine
+precede il PNRR e sono stati successivamente ascritti agli interventi finanziabili con risorse
+a valere su tale piano6. Su n. 6 progetti della Missione 2, n. 3 progetti sono nativi PNRR. I n.
+2 progetti della Missione 4 sono entrambi nativi PNRR. La maggior parte dei progetti della
+Missione 5, esattamente n. 14 progetti, sono nativi PNRR.
+   In base a quanto rappresentato con il riscontro istruttorio prot. Cdc n. 5726/2025, il
+comune di Marsala è soggetto attuatore per un ammontare complessivo di fondi pari ad
+euro 30.851.317,13.
+   La seguente tabella mostra le fonti e l’ammontare dei finanziamenti, considerando
+l’insieme dei progetti aggregati per Missione e Componente.
+
+
+
+
+6 Proprio perché questi progetti non sono nati nell’ambito del PNRR, occorre che nella fase di rendicontazione possano
+
+soddisfare i vincoli posti dal piano quale per esempio i vincoli di sostenibilità ambientale, noti con l’acronimo DNSH (Do
+Not Significant Harm), ovvero che non arrechino danni agli obiettivi di salvaguardia ambientale.
+
+
+
+                                                                                                                        8
+   Tabella 2 - Fonti del finanziamento dei Progetti PNRR e PNC
+                                                                                                                                    Totale
+     Missione            Fondi RRF (€)               Fondi PNC (€)       FOI (€)       Fondi Ente (€)   Altri Fondi (€)                           %
+                                                                                                                             finanziamento (€)
+   M1                    1.065.557,00 €                  0,00 €           0,00 €           0,00 €            0,00 €             1.065.557,00 €   3,45
+   M2                    6.217.274,88 €              1.751.840,00 €    903.478,49 €        0,00 €            0,00 €             8.872.593,37 €   28,76
+   M4                    2.880.000,00 €                  0,00 €           0,00 €           0,00 €            0,00 €             2.880.000,00 €   9,34
+   M5                    17.833.166,76 €                 0,00 €        200.000,00 €        0,00 €            0,00 €            18.033.166,76 €   58,45
+   Totale                27.995.998,64 €             1.751.840,00 €   1.103.478,49 €       0,00 €            0,00 €            30.851.317,13 €
+   Fonte: elaborazioni Cdc sulla base dei riscontri istruttori.
+
+
+
+
+  Dalla tabella emerge che i fondi destinati al finanziamento dei progetti della Missione 5
+(euro 18.033.166,76) assorbono il 58,45 per cento, ossia la quota maggiore dei fondi totali
+(euro 30.851.317,13).
+  A seguire, la Missione 2 intercetta il 28,75 per cento delle risorse (euro 8.872.593,37), la
+Missione 4 il 9,33 per cento (euro 2.880.000,00) e la Missione 1 intercetta il 3,45 per cento
+(euro 1.065.557,00).
+  Con il seguente grafico si fornisce una rappresentazione delle fonti dei finanziamenti di
+cui il comune di Marsala risulta titolare.
+
+
+
+                                  Grafico 1 - Fonti dei finanziamenti per i progetti PNRR e PNC
+
+
+                            90,74%
+
+
+
+
+                                                            5,68%
+                                                                                                    0,00%                0,00%
+                                                                            3,58%
+                         Fondi RRF (€)                 Fondi PNC(€)          FOI (€)         Fondi Ente(€)            Altri fondi (€)
+
+
+
+
+  Le risorse provenienti dal dispositivo Recovery and Resilience Facility (RRF), che finanzia il
+PNRR, corrispondono al 90,74 per cento del finanziamento complessivo. L’Ente risulta,
+inoltre, beneficiario di fondi a valere sul Piano per investimenti complementari (PNC) nella
+misura del 5,68 per cento, del Fondo per le Opere indifferibili (FOI) nella misura del 3,58 per
+cento.
+
+
+
+                                                                                                                                                   9
+   Per il dettaglio dei singoli progetti, identificati tramite CUP, si rimanda alla tabella 5 (in
+calce alla relazione) contenente l’elenco dei n. 30 interventi, oggetto del riscontro istruttorio
+prot. Cdc n. 5726/2025.
+
+
+   2.1 Avanzamento procedurale
+   Con la nota prot. Cdc n. 4372/2025, è stato chiesto al comune di Marsala di fornire i dati
+relativi all’avanzamento procedurale dei progetti di cui l’Ente è soggetto attuatore,
+aggiornati al 30 giugno 2025.
+   Segnatamente, in relazione a ciascun progetto, è stato chiesto di indicare la “ultima fase
+procedurale relativa al progetto, con scadenza (data fine prefissata) entro la data del 30/06/2025”, la
+“data fine prevista della fase procedurale indicata” e la “data fine effettiva della fase procedurale
+indicata”.
+   Il seguente grafico riproduce, in termini aggregati per fase procedurale, quanto
+rappresentato dall’Ente con il riscontro istruttorio prot. Cdc n. 5726/2025. Il grafico mostra
+che, alla data del 30/06/2025 si prevede per i vari progetti PNRR la conclusione delle
+seguenti fasi: per il 40,00 per cento la fase di stipula del contratto; per il 33,33 per cento la
+fase di collaudo; per il 20,00 per cento la fase di avvio; per il 6,67 per cento la fase di
+esecuzione lavori.
+
+
+
+
+                              Grafico 2 - Stato di attuazione procedurale
+                                           (% di CUP per fase)
+
+
+
+
+                                           40,00%
+                                                                    33,33%
+
+                  20,00%
+
+                               0,00%                    6,67%                    0,00%
+
+
+
+
+                                                                                                    10
+   La seguente tabella riporta le fasi procedurali comunicate dal comune di Marsala,
+aggregate in funzione delle Missioni.
+    Tabella 3 - Avanzamento procedurale
+                                                                                          Progettazione /
+                                                                                             Esecuzione
+                                                                        Stipula                                                                     CUP in linea con          % CUP in linea
+    Missione In avvio                  Aggiudicazione                                   (appalto integrato) Collaudo   Fase N.D.       somma CUP
+                                                                       contratto                                                                    cronoprogramma          con cronoprogramma
+                                                                                            - Esecuzione
+                                                                                          lavori/fornitura
+    M1                           0                                 0                0                    1         6               0            7                       7                100,00%
+    M2                           0                                 0                2                    0         4               0            6                       6                100,00%
+    M4                           0                                 0                2                    0         0               0            2                       2                100,00%
+    M5                           6                                 0                8                    1         0               0           15                       9                 60,00%
+    Totale                       6                                 0               12                    2        10               0           30                      24                 80,00%
+    Fonte: elaborazioni Cdc sulla base dei riscontri istruttori.
+
+
+
+
+   Dalla precedente tabella emerge che: per la Missione M1 era prevista la conclusione della
+fase di collaudo per n. 6 progetti e la fase di esecuzione per n. 1 progetto; per la Missione
+M2, era prevista la conclusione della fase di collaudo per n. 4 progetti e la fase di stipula del
+contratto per n. 2 progetti; per la Missione M4 era prevista la conclusione della fase di
+stipula del contratto per tutti e due i progetti; per la Missione M5 era prevista la conclusione
+della fase di avvio per n. 6 progetti, la fase di stipula del contratto per n. 8 progetti e la fase
+di progettazione esecutiva per n. 1 progetto.
+   Come pure si evince dalla superiore tabella, gli interventi finanziati con i fondi del PNRR
+seguono un cronoprogramma procedurale predefinito a livello nazionale.7
+   In sintesi, dal riscontro istruttorio prot. Cdc n. 5726/2025 emerge quanto segue:
+     -         per tutti i n. 7 progetti della Missione M1 “Digitalizzazione e innovazione” è possibile
+               esprimere una valutazione positiva sul rispetto del cronoprogramma;
+     -         per tutti i n. 6 progetti della Missione M2 “Rivoluzione verde e transizione ecologica” è
+               possibile esprimere una valutazione positiva sul rispetto del cronoprogramma;
+     -         per i n. 2 progetti della Missione M4 “Istruzione e ricerca” è possibile esprimere una
+               valutazione positiva sul rispetto del cronoprogramma;
+     -         su n. 15 progetti della Missione M5 “Coesione e inclusione sociale” è possibile esprimere
+               una valutazione positiva sul rispetto del cronoprogramma soltanto per n. 9 progetti
+               perché per i restanti n. 6 progetti sono state fornite indicazioni sulla data di fine
+               prevista successive al 30/06/2025.
+
+
+7 Per quanto concerne il cronoprogramma, il decreto del MEF del 6 agosto 2021 (“Assegnazione delle risorse finanziarie previste
+
+per il PNRR – DM ripartizione traguardi e obiettivi”) definisce la data entro la quale gli interventi devono essere conclusi,
+mentre gli accordi operativi (“Operational Arrangements”), firmati dal Ministro Franco il 23-12- 2021 e condivisi dall’Italia
+con la Commissione Europea, stabiliscono le scadenze delle diverse fasi di ciascun intervento del piano
+(https://commission.europa.eu/system/files/2021-12/countersigned_-_italy_-_rrf_-_oa_1.pdf).
+
+
+                                                                                                                                                                                        11
+Per questi n. 6 progetti della Missione 5, data l’impossibilità di esprimere una valutazione
+sul rispetto del cronoprogramma, si è proceduto a visualizzare l’ultima fase procedurale
+scaduta entro il 30 giugno 2025 riportata sulla piattaforma ReGiS.
+Anche a seguito della ricezione della bozza di referto il Comune di Marsala dichiara che
+tutti i progetti sono stati registrati sulla piattaforma ReGiS, dimostrando l’attenzione
+dell’ente alla valorizzazione delle ultime fasi procedurali alla data di riferimento del
+suddetto monitoraggio (30/06/2025). Inoltre, il Comune tiene a precisare che i progetti
+recanti CUP B84H22000200005 e B84H22000250005 sono stati contrassegnati da procedure
+di attuazione molto complesse che hanno richiesto più procedure (procedura di affidamento
+lavori, procedura di affidamento servizi) e che sulla piattaforma ReGiS è stata riportata
+come ultima fase procedurale quella relativa alla prima procedura avviata in ordine di
+tempo.
+Un altro aspetto messo in evidenza dall’Ente attiene all’esistenza di una dicotomia tra il
+numero di progetti, facenti riferimento alla Missione M5, registrati sul foglio excel di
+monitoraggio presentato e i progetti realmente avviati. Ciò perché i progetti recanti CUP
+B84H22000250005, B84H2200020000, B84H22000230005 e B84H22000240005, prevedendo
+procedure sia per i servizi che per i lavori, sono stati riportati due volte, con la conseguenza
+che i progetti effettivi della Missione M5 sarebbero 11 anziché i 15 conteggiati.
+Al riguardo, tuttavia, si ritiene di mantenere fermo il monitoraggio effettuato sui n. 15
+progetti della Missione M5 perché i dati identificativi dei progetti riportati due volte non
+appaiono perfettamente coincidenti tra loro, riservando, comunque, sul punto una ulteriore
+e più approfondita valutazione in occasione del prossimo ciclo di controllo.
+Infine, a correzione di un errore riportato nel file excel di monitoraggio, tutti i progetti di
+competenza del Settore “Servizi alla Persona-Ufficio Sociali”, rientranti nella Missione M5,
+sono nativi PNRR.
+Per il dettaglio circa lo stato di avanzamento procedurale dei progetti dell’Ente, si rimanda
+alla Tabella 6 (in calce alla relazione).
+
+
+  2.2 Avanzamento finanziario
+  Con la nota istruttoria prot. Cdc n. 4372/2025, questa Sezione ha chiesto al comune di
+Marsala, per ciascun progetto identificato mediante CUP, di indicare l’importo totale delle
+
+
+                                                                                             12
+anticipazioni ricevute e degli accertamenti, degli impegni e dei pagamenti effettuati alla
+data del 30/6/2025.
+  In merito agli accertamenti, va richiamata la disposizione contenuta nell’art. 15 del d.l. n.
+77/2021 la quale, al fine di accelerare l’avvio degli interventi, ha previsto che gli enti
+attuatori possano accertare nel loro bilancio le risorse finanziarie che sono loro attribuite dal
+PNRR su specifici capitoli di spesa, già dalla data del decreto o atto di riparto, ovvero,
+ancora prima che le risorse risultino impegnate dall’amministrazione centrale titolare
+dell’intervento. Questa norma ha consentito di derogare alle regole ordinarie fissate dal
+principio contabile applicato 4/2 allegato al d.lgs. n. 118/2011, anticipando il momento in
+cui diviene possibile contabilizzare l’accertamento in entrata necessario alla copertura
+finanziaria della correlata spesa.
+  Inoltre, poiché nel PNRR l’avvio dei progetti precede il finanziamento, per gli enti che
+non abbiano capienza finanziaria sufficiente per avviare gli investimenti, il d.l. n. 152/2021,
+recante “Disposizioni urgenti per l’attuazione del PNRR e per la prevenzione delle infiltrazioni
+mafiose”, prevede all’art. 9, commi 6 e 7, la possibilità di disporre di anticipi di liquidità (nella
+misura del 10 per cento delle risorse complessive assegnate, salvo incremento, da
+riconoscersi in casi eccezionali, debitamente motivati) su un fondo di rotazione del MEF, a
+gestione speciale, da destinare ai soggetti attuatori dei progetti, sulla base di motivate
+richieste presentate dalle Amministrazioni centrali titolari degli interventi ricompresi nel
+PNRR. La contabilizzazione di questi anticipi è normata dal comma 6 dello stesso articolo
+dove si legge: “per i soggetti attuatori, le anticipazioni di cui al presente comma costituiscono
+trasferimenti di risorse per la realizzazione tempestiva degli interventi PNRR”.
+  A ciò vanno aggiunte alcune precisazioni sui progetti della Missione 1 che rientrano
+nell’ambito dell’iniziativa “PA digitale 2026”, atteso che tali interventi seguono un iter
+procedurale differente rispetto a quello delle altre missioni del PNRR.
+  In particolare, è previsto che il finanziamento venga erogato a seguito del completamento
+da parte dell’ente delle attività relative al progetto, previa verifica da parte del Dipartimento
+per la Trasformazione Digitale. Quest’ultimo, in particolare, dovrà asseverare la conformità
+tecnica del progetto e il conseguimento degli obiettivi prefissati, nonché verificare la corretta
+alimentazione della piattaforma PA digitale 2026. Concluse fruttuosamente le verifiche di
+propria competenza, il Dipartimento procede al trasferimento delle risorse; quindi, i
+soggetti attuatori provvedono ai pagamenti dovuti (in merito alla procedura esposta, si
+
+                                                                                                  13
+rinvia a quanto previsto dall’art. 13 degli avvisi pubblicati dal Dipartimento per la
+trasformazione digitale, per la candidatura al finanziamento dei progetti in argomento).
+  Entrando nel merito dei progetti del comune di Marsala, per quanto concerne i n. 7
+progetti della Missione 1, come si è detto, con il riscontro istruttorio prot. Cdc n. 5726/2025
+l’Ente ha comunicato l’ammontare complessivo del finanziamento, correlato a ciascun
+intervento, indicando come unica fonte di finanziamento le risorse derivanti dal dispositivo
+RRF (PNRR). Inoltre, dal riscontro istruttorio emerge che il finanziamento è in fase di
+erogazione per tutti i n. 7 progetti. Per quanto concerne la Missione 2, la principale fonte di
+finanziamento è il dispositivo RRF (PNRR) per il 70 per cento, dal PNC per il 20 per cento e
+dal FOI per il 10 per cento. Inoltre, dal riscontro istruttorio emerge che il finanziamento è in
+fase di erogazione per tutti i n. 6 progetti. Per quanto concerne la Missione 4, l’unica fonte
+di finanziamento è il dispositivo RRF (PNRR). Dal riscontro istruttorio emerge, inoltre, che
+il finanziamento è in fase di erogazione per tutti i n. 2 progetti. Per quanto concerne la
+Missione 5, le fonti di finanziamento sono il dispositivo RRF (PNRR) per il 98 per cento ed
+il FOI per il 2 per cento. Dal riscontro istruttorio emerge, inoltre, che il finanziamento è in
+fase di erogazione per n. 11 progetti, mentre per i restanti n. 4 progetti l’Ente non fornisce
+alcuna indicazione in merito.
+  Dal riscontro istruttorio, prot. Cdc n. 5726/2025 emerge che nessuno dei n. 30 progetti è
+definanziato.
+  Per quanto concerne i dati di dettaglio dell’avanzamento finanziario (anticipazioni,
+accertamenti, impegni e pagamenti), dal riscontro istruttorio prot. Cdc n. 5726/2025 risulta
+quanto segue:
+   Tabella 4 - Anticipazioni, accertamenti, impegni e pagamenti
+   Missione -Componente -                            Totale                                                                                       Pagamenti su
+                                   N. CUP                           Anticipazione (€)    Accertamenti (€)     Impegni (€)      Pagamenti (€)
+        Investimento                            finanziamento (€)                                                                               accertamenti (%)
+   M1                                 7          1.065.557,00 €          0,00 €           661.902,08 €         661.902,08 €     487.756,00 €        73,69%
+   M2                                 6          8.872.593,37 €      3.416.949,84 €      8.872.593,37 €       8.651.430,91 €   2.833.922,04 €       31,94%
+   M4                                 2          2.880.000,00 €       864.000,00 €       2.880.000,00 €       2.880.000,00 €    422.163,53 €        14,66%
+   M5                                 15         18.033.166,76 €     3.935.480,44 €      16.838.025,96 €     16.776.205,21 €   3.119.680,24 €       18,53%
+   Totale                             30          30851317,13          8216430,28         29252521,41           28969538,2       6863521,81         23,46%
+   Fonte: elaborazioni Cdc sulla base dei riscontri istruttori.
+
+
+
+
+  N.        Totale finanziamento                Anticipazione       Accertamenti          Impegni           Pagamenti            Pagamenti su
+ CUP                  (€)                            (€)                 (€)                (€)                (€)              accertamenti (%)
+ 60,00            30.851.317,13                   8.216.430,28      29.252.521,41       28.969.538,20 6.863.521,81                    23,46%
+
+
+
+  Le risorse accertate rappresentano la quasi totalità delle risorse ricevute dal Comune di
+Marsala, da impiegare per il finanziamento di interventi PNRR. Dai riscontri è stato
+
+                                                                                                                                                        14
+possibile rilevare, infatti, una percentuale di risorse accertate pari ad euro 29.252.521,41
+ovvero il 95 per cento del finanziamento totale (euro 30.851.317,13).
+  Più nel dettaglio, dal riscontro istruttorio emerge che l’Ente ha provveduto
+all’accertamento delle risorse finanziarie secondo le modalità previste dal succitato art. 15
+d.l. n. 77/2021, con la conseguenza che, per ogni intervento, l’accertamento sul bilancio
+dell’Ente corrisponde all’ammontare del finanziamento ricevuto per quello specifico
+progetto.
+  Le anticipazioni ammontano ad euro 8.216.430,28 e corrispondono al 27 per cento del
+finanziamento complessivamente previsto per le Missioni in esame (euro 30.851.317,13).
+  A fronte di tali risorse accertate, il Comune di Marsala ha impegnato euro 28.969.538,20
+(ossia il 94 per cento del finanziamento complessivo).
+  Si rileva una bassa percentuale dei pagamenti rispetto al totale delle risorse accertate: in
+particolare i pagamenti costituiscono il 23,46 per cento delle risorse accertate.
+  Al riguardo, alla data del 30/6/2025, si rileva comunque un avanzamento rispetto alla
+situazione al 30/6/2024 (v. riscontro istruttorio prot. Cdc n. 5520/2024) – allorché, per i
+progetti risultavano pagamenti (euro 1.684.472,17) pari a circa il 6,9 per cento degli
+accertamenti (euro 24.366.356,08).
+
+
+  3. ALTRE INFORMAZIONI
+  Con la nota istruttoria prot. Cdc n. 4372/2025, la Sezione ha chiesto di fornire
+informazioni in merito a:
+      •     Eventuali procedure di gara espletate alla fine dell’attuazione degli interventi,
+            indicando la tipologia di affidamento, soggetto incaricato della progettazione,
+            soggetti aggiudicatari;
+      •     Eventuali incarichi esterni, anche tecnici; indicando la modalità di affidamento e
+            la fonte legislativa alla base del conferimento.
+
+
+  Con riferimento al primo aspetto, si riportano le seguenti evidenze fornite dal comune di
+Marsala con il riscontro istruttorio prot. Cdc n. 5726/2025:
+      -     per i n. 7 progetti della Missione M1 “Digitalizzazione e innovazione”, l’Ente ha fatto
+            ricorso esclusivamente alla richiesta d’offerta sul MePa;
+
+
+
+                                                                                                15
+       -   per i n. 6 progetti della Missione M2 “Rivoluzione verde e transizione ecologica”, l’Ente
+           ha fatto ricorso all’affidamento diretto per n. 3 progetti, alla procedura negoziata
+           per n. 2 progetti e ad una procedura con Invitalia per n. 1 progetto;
+       -   per i n. 2 progetti della Missione M4 “Istruzione e ricerca”, l’Ente ha fatto ricorso ad
+           una procedura con Invitalia;
+       -   per i n. 15 progetti della Missione M5 “Coesione e Inclusione sociale”, l’Ente ha fatto
+           ricorso alla procedura negoziata per n. 6 progetti, all’affidamento diretto per n. 1
+           progetto, alla procedura negoziata con appalto integrato per n. 3 progetti, alla
+           coprogettazione per n. 3 progetti, alla selezione di stazioni appaltanti mediante
+           accreditamento per n. 2 progetti.
+
+
+  Da quanto rappresentato emerge il significativo ricorso a procedure negoziate, misure
+originariamente introdotte dal legislatore, nel settore degli appalti pubblici, allo scopo di
+superare le difficoltà connesse all’emergenza epidemiologica da Covid-19.
+  Con riferimento al secondo aspetto, si rileva che soltanto per i progetti relativi alla
+Missione M5 “Coesione e Inclusione sociale”, l’Ente ha affidato incarichi a soggetti esterni, ai
+quali assegnare mansioni di assistente sociale e di supervisori degli operatori sociali. In
+particolare, si far riferimento ai progetti recanti CUP B84H22000200005, B84H22000220005,
+B84H22000230005 e B84H22000240005.
+
+
+
+
+  4. VALUTAZIONI CONCLUSIVE
+
+
+  Alla luce del contraddittorio documentale intercorso con l’Ente, si possono formulare le
+seguenti conclusioni:
+   •   L’Ente risulta soggetto attuatore di n. 30 progetti per un ammontare complessivo di
+       fondi del PNRR e del PNC pari ad € 29.747.838,64 ed un importo totale comprensivo
+       di risorse dell’Ente e di altri fondi pubblici pari ad € 30.851.317,13 €
+   •   Il 58,45% dei fondi complessivi si concentrano nella Missione M5, il 28,75% nella
+       Missione M2, il 9,33% nella Missione M4 e il 2,45% nella Missione M1.
+   •   Il maggior numero di progetti è detenuto nella Missione M5 (il 50,00%,
+       corrispondente a n. 15 progetti);
+
+                                                                                                 16
+•   Tutti i progetti della Missione indicati nel riscontro istruttorio vedono l’Ente quale
+    soggetto attuatore.
+•   Per quanto attiene all’avanzamento procedurale, alla data del 30/06/2025, è emerso
+    che il 20,00% dei progetti si trova nella fase di avvio; il 40,00% nella fase di stipula
+    del contratto; il 33,33% nella fase di collaudo e il 6,67% nella fase di progettazione
+    esecutiva.
+-   Su n. 30 progetti, n. 24 risultano allineati al cronoprogramma, mentre su n. 6 progetti,
+    rientranti nella Missione M5, non è possibile esprimere una valutazione positiva o
+    negativa sul rispetto del cronoprogramma perché l’Ente ha fornito una data di fine
+    prevista/effettiva successiva alla data del presente monitoraggio (30/06/2025).
+•   Per quanto concerne l’avanzamento finanziario, la Sezione ha registrato una
+    percentuale di risorse accertate pari ad euro 29.252.521,41 ossia il 94,81% del
+    finanziamento totale, di cui il 26,63% sono anticipazioni (euro 8.216.430,28). I
+    pagamenti complessivi sono pari ad euro 6.863.521,81 ovvero il 23,46% dei fondi
+    accertati;
+•   Nessun progetto è stato coinvolto nella rimodulazione del costo iniziale;
+•   Per nessuno dei 30 progetti l’Ente riscontra problematiche relative al personale.
+
+
+
+
+                                                                                         17
+Tabella 5 - Elenco dei progetti PNRR e PNC per CUP – Ente
+
+  Missione - Componente -
+                                               CUP                    Denominazione progetto        Totale finanziamento (€)
+       Investimento
+
+M1C1I1.4.5                          B81F22003310006            PIATTAFORMA NOTIFICHE DIIGITALI                   59.966,00 €
+M1C1I1.3.1                          B51F22005150006            PIATTAFORMA DIGITALE NAZIONALE                   162.748,00 €
+M1C1I1.4.1                          B81F22000380006            MIGLIORAMENTO DELL'ESPERIENZA                    328.160,00 €
+M1C1I1.4.4                          B81F22001030006            MIGLIORAMENTO DELL'ESPERIENZA                     14.000,00 €
+M1C1I1.4.3                          B81F22001200006            APPLICAZIONE APP IO ATTIVAZIONE                   35.672,00 €
+M1C1I1.4.3                          B81F23000110006             ADOZIONE PAGOPA ATTIVAZIONE                     114.723,00 €
+M1C1I1.2                            B81C23000010006            ABILITAZIONE E FACILITAZIONE                     350.288,00 €
+M2C3I1.1                            B82C22000150006            ISTITUTO COMPRENSIVO "MARIO                    5.907.995,03 €
+                                                               LAVORI DI EFFICIENTAMENTO
+                                                               ENERGETICO, INTERVENTI VOLTI
+                                                               ALL'EFFICIENTAMENTO
+                                                               DELL'ILLUMINAZIONE PUBBLICA, AL
+                                                               RISPARMIO ENERGETICO DEGLI
+                                                               EDIFICI DI PROPRIETÀ PUBBLICA E DI
+                                                               EDILIZIA RESIDENZIALE PUBBLICA,
+M2C4I2.2                            B89J21008270001            ABBATTIMENTO DELLE BARRIERE                      340.000,00 €
+                                                               ARCHITETTONICHE.*VIA
+                                                               MARCIAPIEDI TRATTO VIA
+                                                               LUNGOMARE BOEO - PIAZZALE
+                                                               ANTISTANTE AL MONUMENTO AI
+                                                               MILLE.*MANUTENZIONE
+                                                               STRAORDINARIA MARCIAPIEDI E
+                                                               PIAZZALE.
+M2C2I4.1                            B80I20000000006            REALIZZAZIONE SISTEMA DI BIKE                    293.199,57 €
+M2C4I2.2                            B82F22000480001            INTERVENTI PER LABBATTIMENTO                     170.000,00 €
+M2C4I2.2                            B84J23000570006            LAVORI DI EFFICIENTAMENTO                        340.000,00 €
+                                                               RISTRUTTURAZIONE EDILIZIA
+                                                               TRAMITE EVENTUALE DEMOLIZIONE
+                                                               E RICOSTRUZIONE DELL’EDIFICIO,
+PNC Intervento C.13                 B84E21015430001            CON AMPLIAMENTO DEL VOLUME                     1.821.398,77 €
+                                                               ENTRO IL 20% DI UNA PALAZZINA IN
+                                                               VIA MAZARA E SISTEMAZIONE AREA
+                                                               ESTERNA
+M4CI1.1                             B85E24000090006            REALIZZAZIONE DI UN NUOVO                      1.440.000,00 €
+M4CI1.1                             B86F24000040006            REALIZZAZIONE DI UN ASILO NIDO                 1.440.000,00 €
+M5C2I2.1                            B81B21002080001            RIGENERAZIONE URBANA PARCO                     8.000.000,00 €
+                                                               RIGENERAZIONE URBANA DELL’AREA
+                                                               COMPRESA TRA LA VIA VERDI ED IL
+                                                               LUNGOMARE MEDITERRANEO, AI FINI
+M5C2I2.1                            B81B21002090001                                                           2.200.000,00 €
+                                                               DEL MIGLIORAMENTO DELLA
+                                                               QUALITA’ DEL DECORO URBANO E
+                                                               DEL TESSUTO SOCIALE E AMBIENTALE
+
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+                                                               GIOVANNI FALCONE 5*SOSTEGNO
+M5C2I1.1.1                          B84H22000190005            ALLE CAPACITÀ GENITORIALI E                      211.500,00 €
+                                                               PREVENZIONE DELLA
+                                                               VULNERABILITÀ DELLE FAMIGLIE E
+                                                               DEI BAMBINI
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+M5C2I1.1.2                          B84H22000200005            GIOVANNI FALCONE 5*AUTONOMIA                   2.460.000,00 €
+                                                               DEGLI ANZIANI NON
+                                                               AUTOSUFFICIENTI
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+M5C2I1.1                            B84H22000200005            GIOVANNI FALCONE 5*AUTONOMIA                            0,00 €
+                                                               DEGLI ANZIANI NON
+                                                               AUTOSUFFICIENTI
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+                                                               GIOVANNI FALCONE
+M5C2I1.1.3                          B84H22000210005            5*RAFFORZAMENTO DEI SERVIZI                      330.000,00 €
+                                                               SOCIALI DOMICILIARI PER
+                                                               GARANTIRE LA DIMISSIONE
+                                                               ANTICIPATA ASSISTITA
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+                                                               GIOVANNI FALCONE
+M5C2I1.1.4                          B84H22000220005            5*RAFFORZAMENTO DEI SERVIZI                       55.000,00 €
+                                                               SOCIALI E PREVENZIONE DEL
+                                                               FENOMENO DEL BURN OUT TRA GLI
+                                                               OPERATORI SOCIALI
+M5 C2 I1.2                          B84H22000230005            PERCORSI DI AUTONOMIA PER                        476.666,76 €
+M5 C2 I1.2                          B84H22000230005            PERCORSI DI AUTONOMIA PER                              0,00 €
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+M5C2I1.3.1                          B84H22000240005                                                             710.000,00 €
+                                                               GIOVANNI FALCONE 5*POVERTÀ
+                                                               ESTREMA -HOUSING FIRST
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+M5C2I1.3.1                          B84H22000240005                                                                    0,00 €
+                                                               GIOVANNI FALCONE 5*POVERTÀ
+                                                               ESTREMA -HOUSING FIRST
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+M5C2I1.3.2                          B84H22000250005                                                           1.090.000,00 €
+                                                               GIOVANNI FALCONE 5*POVERTÀ
+                                                               ESTREMA - STAZIONI DI POSTA
+                                                               SETTORE SERVIZI ALLA PERSONA -
+                                                               UFFICIO SOLIDARIETÀ SOCIALE*VIA
+M5C2I1.3.2                          B84H22000250005                                                                    0,00 €
+                                                               GIOVANNI FALCONE 5*POVERTÀ
+                                                               ESTREMA - STAZIONI DI POSTA
+M5C2I3.1                            B85B22000230006            REALIZZAZIONE DI NUOVI IMPIANTI                1.700.000,00 €
+M5C2I3.2                            B83I22000060006            RIGENERAZIONE IMPIANTI SPORTIVI                  800.000,00 €
+Fonte: elaborazioni Cdc sulla base dei riscontri istruttori.
+
+
+
+
+                                                                                                                         18
+Tabella 6 - Elenco dei progetti per stato di attuazione – Ente
+                                                                                                                              Rispetto del
+  Missione - Componente -
+                                             CUP                            Denominazione progetto      Fase procedurale   cronoprogramma
+       Investimento
+                                                                                                                                 (si/no)
+M1C1I1.4.5                           B81F22003310006           Piattaforma notifiche digitali            COLLAUDO                si
+M1C1I1.3.1                           B51F22005150006           Piattaforma nazionale digitale dati       COLLAUDO                si
+M1C1I1.4.1                           B81F22000380006           Miglioramento dell'esperienza d'uso       COLLAUDO                si
+M1C1I1.4.4                           B81F22001030006           Miglioramento dell'esperienza d'uso       COLLAUDO                si
+M1C1I1.4.3                           B81F22001200006           Applicazione App IO                       COLLAUDO                si
+M1C1I1.4.3                           B81F23000110006           Adozione PagoPa                           COLLAUDO                si
+                                                                                                        ESECUZIONE
+M1C1I1.2                             B81C23000010006           Migrazione al Cloud                                               si
+                                                                                                          LAVORI
+
+                                                               DEMOLIZIONE E RICOSTRUZIONE DI UN
+                                                                                                         STIPULA
+M2C3I1.1                             B82C22000150006           NUOVO EDIFICIO PUBBLICO ADIBITO AD USO                            si
+                                                                                                        CONTRATTO
+                                                               SCOLASTICO
+
+
+
+M2C4I2.2                             B89J21008270001           LAVORI DI EFFICIENTAMENTO ENERGETICO      COLLAUDO                si
+
+
+
+
+M2C2I4.1                             B80I20000000006           REALIZZAZIONE SISTEMA DI BIKE SHARING     COLLAUDO                si
+
+
+
+
+                                                               INTERVENTI PER LABBATTIMENTO DELLE
+M2C4I2.2                             B82F22000480001                                                     COLLAUDO                si
+                                                               BARRIERE ARCHITETTONICHE
+
+
+
+
+M2C4I2.2                             B84J23000570006           LAVORI DI EFFICIENTAMENTO ENERGETICO      COLLAUDO                si
+
+
+
+
+                                                                                                         STIPULA
+PNC Intervento C.13                  B84E21015430001           RISTRUTTURAZIONE EDILIZIA                                         si
+                                                                                                        CONTRATTO
+
+
+                                                               REALIZZAZIONE DI UN NUOVO EDIFICIO        STIPULA
+M4CI1.1                              B85E24000090006                                                                             si
+                                                               DESTINATO AD ASILO NIDO                  CONTRATTO
+
+
+                                                                                                         STIPULA
+M4CI1.1                              B86F24000040006           REALIZZAZIONE DI UN ASILO NIDO                                    si
+                                                                                                        CONTRATTO
+
+
+
+                                                                                                         STIPULA
+M5C2I2.1                             B81B21002080001           RIGENERAZIONE URBANA                                              si
+                                                                                                        CONTRATTO
+
+
+
+                                                                                                         STIPULA
+M5C2I2.1                             B81B21002090001           RIGENERAZIONE URBANA                                              si
+                                                                                                        CONTRATTO
+
+
+                                                                                                         STIPULA
+M5C2I1.1.1                          B84H22000190005            SETTORE SERVIZI ALLA PERSONA                                      si
+                                                                                                        CONTRATTO
+
+
+
+M5C2I1.1.2                          B84H22000200005            SETTORE SERVIZI ALLA PERSONA               IN AVVIO                -
+
+
+
+                                                                                                         STIPULA
+M5C2I1.1                            B84H22000200005            SETTORE SERVIZI ALLA PERSONA                                      si
+                                                                                                        CONTRATTO
+
+
+
+M5C2I1.1.3                          B84H22000210005            SETTORE SERVIZI ALLA PERSONA               IN AVVIO                -
+
+
+
+                                                                                                         STIPULA
+M5C2I1.1.4                          B84H22000220005            SETTORE SERVIZI ALLA PERSONA                                      si
+                                                                                                        CONTRATTO
+
+                                                               PERCORSI DI AUTONOMIA PER PERSONE CON    ESECUZIONE
+M5 C2 I1.2                          B84H22000230005                                                                              si
+                                                               DISABILITA'                                LAVORI
+                                                               PERCORSI DI AUTONOMIA PER PERSONE CON      STIPULA
+M5 C2 I1.2                          B84H22000230005                                                                              si
+                                                               DISABILITA'                              CONTRATTO
+
+
+M5C2I1.3.1                          B84H22000240005            SETTORE SERVIZI ALLA PERSONA               IN AVVIO                -
+
+
+
+
+M5C2I1.3.1                          B84H22000240005            SETTORE SERVIZI ALLA PERSONA               IN AVVIO                -
+
+
+
+
+M5C2I1.3.2                          B84H22000250005            SETTORE SERVIZI ALLA PERSONA               IN AVVIO                -
+
+
+
+
+M5C2I1.3.2                          B84H22000250005            SETTORE SERVIZI ALLA PERSONA               IN AVVIO                -
+
+
+
+
+                                                               REALIZZAZIONE DI NUOVI IMPIANTI           STIPULA
+M5C2I3.1                             B85B22000230006                                                                             si
+                                                               SPORTIVI                                 CONTRATTO
+
+
+
+                                                                                                         STIPULA
+M5C2I3.2                             B83I22000060006           RIGENERAZIONE IMPIANTI SPORTIVI                                   si
+                                                                                                        CONTRATTO
+
+Fonte: elaborazioni Cdc sulla base dei riscontri istruttori.
+
+
+
+
+                                                                                                                                             19
+

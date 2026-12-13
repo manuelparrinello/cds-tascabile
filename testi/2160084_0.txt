@@ -1,0 +1,287 @@
+                                         CITTA’ DI MARSALA
+                                              Medaglia d’oro al Valore Civile
+                                       (Libero Consorzio Comunale di Trapani )
+
+                                      SETTORE - POLIZIA MUNICIPALE
+
+
+                           Determinazione n° 155 del 21/12/2022
+
+                Il numero del Registro Generale è riportato nel documento "Allegato Pubblicazione"
+
+OGGETTO: IMPEGNO DI SPESA PER LA FORNITURA DI N° 5 DISPOSITIVI
+ELETTRONICI DI CONTROLLO ACCESSI ZTL TIPOLOGIA " AUTOSC@N ZTL "-
+AFFIDAMENTO MEDIANTE TRATTATIVA DIRETTA SU MEPA ALLA SOCIETÀ
+MAGGIOLI SPA CON SEDE IN SANT'ARCANGELO DI ROMAGNA VIA DEL
+CARPINO 8 P.IVA 02066400405
+CIG: 9561003545
+
+
+                             IL DIRIGENTE DELLA POLIZIA MUNICIPALE
+Premesso che nel Centro Storico e in alcune zone limitrofe della città è attiva una zona a traffico limitato, istituita con
+deliberazione di Giunta Municipale n° 390 del 02/02/2010 e ss.mm.ii;
+Considerato che il Ministero dei Trasporti e delle Infrastrutture, con provvedimento prot n°5843 del 28/11/2021, ha
+ autorizzato 5 ( cinque ) impianti in corrispondenza dei seguenti varchi:
+1) Via Garibaldi/Piazza Mameli;
+2) Via Garibaldi/Via Abele Damiani;
+3) Via Roma/Via Stefano Bilardello;
+4) Via XI Maggio/Via Correale;
+5) Via XI Maggio/ Via Caturca;
+Considerato che le zone a traffico limitato attualmente vigenti sono interessate da consistenti flussi di movimento
+pedonale, sicchè è necessario attivare un controllo costante dei varchi di accesso alle aree interdette, al fine di
+contrastare efficacemente e costantemente il movimento incontrollato di veicoli al loro interno, a tutela della pubblica
+incolumità;
+Considerato che l'unico capitolo di bilancio del corrente esercizio, dotato della disponibilità finanziaria necessaria per
+acquisire i varchi in oggetto, è il CAP 693/007 ( mobili/macchine/ attrezzature ), il quale consente di procedere alla
+fornitura di detti dispositivi, escludendo invece l'ipotesi del noleggio;
+Rilevato che sono stati richiesti due preventivi per la fornitura di cui si tratta, i quali sono stati formulati dalla ditta
+Maggioli SpA ( per un importo complessivo di € 75.000,00 + I.V.A. al 22% ) e dalla ditta ADS elettronica, per
+l'importo di € 79.000,00 + I.V.A al 22%.
+Considerato che il prezzo richiesto dalla ditta Maggioli si intende comprensivo del servizio di manutenzione ordinaria,
+per anni uno e che la ditta Maggioli ha già espresso, ancorchè informalmente, la disponibilità a concedere un ribasso del
+10% sul prezzo iniziale;
+Rilevato che al seguito di gara con procedura sotto soglia la ditta Maggioli S.pA è risultata
+aggiudicataria della fornitura di un " sistema comunale integrato in cloud computing" con relativa
+assistenza, manutenzione e aggiornamento normativo, migrazione dati storici, formazione e
+supporto specialistico, come da determina di aggiudicazione n° 1232 del 05/11/2019;
+Considerato che il Comando scrivente utilizza il software Concilia Service della ditta Maggioli
+SpA, affidataria del servizio di cui al punto precedente,;
+
+                                                                                                                 Pagina 1/6
+Considerato che il sistema di varchi Autosc@n ZTL si integra con il software " Concilia ", in uso
+per l'importazione automatica e la gestione delle violazioni del CdS;
+Ritenuto che l'acquisto di un sistema diverso di varchi elettronici comporterebbe anche la fornitura
+di un software di interfacciamento con il predetto programma " Concilia ", esponendo l'Ente al
+sostenimento dei relativi costi di acquisto;
+Ritenuto, per le motivazioni anzidette, di procedere all'acquisto di un sistema di n° 5 varchi
+elettronici denominati " Autosc@n ZTL", comprendente le seguenti componenti:
+-n° 5'unità locali di rilevamento / sistemi Autosc@n ZTL, corredati di n° 5 armadi elettrici e n° 5
+pali di supporto ;
+- rete dati che collega le unità locali con il posto centrale;
+- una o più postazioni di lavoro per le attività di controllo;
+- una SUITE SOFTWARE di gestione Autosc@n ZTL, di proprietà Maggioli, di cui ZTL è uno dei
+moduli funzionali disponibili.
+Dette componenti saranno integrate dai seguenti servizi compresi nella fornitura:
+- n° 1 Server in Cloud;
+- Suite Autosc@n integrata nell'ecosistema Concilia in uso;
+- Installazione e posa in opera delle copmponenti forntitre su palo;
+- configurazione di sistema;
+- Collaudo del sistema;
+- corso di formazione effettuato dai tecnici Maggioli presso la sede del Comando della durata di n°
+1 giorno sul funzionamento e configurazione del dispositivo, scarico dati, utilizzo dell'APP "
+Autosc@n ZTL ";
+- Garanzia e manutenzione per mesi 12;
+Complessivamente, la fornitura dovrà essere perfettamente conforme all'offerta n° 24758 del
+25/07/2022 avanzata da Maggioli SPA che, qui si allega, quale parte sostanziale;
+RICHIAMATO l’art. 26 della legge n. 488 del 23 dicembre 1999, il quale dispone che le amministrazioni pubbliche
+possono ricorrere alle convenzioni stipulate dal Ministero del tesoro, del bilancio e della programmazione economica,
+ovvero ne utilizzano i parametri di prezzo-qualità, come limiti massimi, per l’acquisto di beni e servizi comparabili
+oggetto delle stesse, anche utilizzando procedure telematiche;
+VERIFICATO che sul sito “acquistinretepa” non è attiva alcuna Convenzione Consip ex art. 26 della Legge n. 488/99
+Visti i seguenti articoli, i quali consentono l' affidamento diretto per servizi e forniture di importo
+inferiore a 139.000,00 euro, prescrivendo che in tali casi la stazione appaltante procede
+all'affidamento diretto, anche senza consultazione di piu' operatori economici, fermi
+restando il rispetto dei principi di cui all'articolo 30 del codice dei contratti pubblici di cui
+al decreto legislativo 18 aprile 2016, n. 50:
+
+- l'art 51 comma 1, lettera a) punto 2.1. del D.L. 77 del 31 maggio 2021, convertito con legge
+108/2021;
+- l'Art 1 comma 2 lettera a) del D.L. 76/2020 convertito con legge 120/2020;
+VISTA la bozza di trattativa diretta sul MEPA, n° 3365947 del 20/12/2022, già in corso con la ditta MAGGIOLI SpA,
+che qui si allega quale parte sostanziale,
+CONSIDERATA la presente, quale determina a contrarre, ai sensi dell’art.192 del D. Lgs n.267/2000 con il quale si
+stabilisce:
+A) il fine che con il contratto si intende perseguire;
+B) l’oggetto del contratto;
+C) le modalità di scelta del contraente ammesse dalle disposizioni vigenti in materia di contratti delle P.A. e le ragioni
+     che ne sono alla base;
+PRECISATO
+che tale affidamento è soggetto alle regole della tracciabilità dei flussi finanziari di cui all'art 3 della
+legge n° 136 del 13/08/2010 e ss.mm.ii.
+VISTO che alla procedura in oggetto è stato attribuito il seguente CIG : 9561003545
+ATTESO che per procedere all'acquisto in argomento si dovrà impegnare la somma complessiva di €
+82.350,00 compreso IVA al 22%;
+RITENUTO di provvedere in merito e di assumere il conseguente impegno a carico del Bilancio di
+previsione 2023;
+Verificati
+
+                                                                                                               Pagina 2/6
+      VISTO il DURC con scadenza 01/02/2023, dal quale si evince che l’Operatore economico
+sopracitato risulta regolare nei confronti di INPS e INAIL;
+ Richiamati:
+    -     la delibera n° 123 del 27/10/2022 di approvazione del bilancio 2022/2024, con formula di immediata
+       esecutività;
+    -     la delibera n° 122 del 27/10/2022 di approvazione del DUP;
+    -     la Delibera G.M. n. 299 del 09/11/2022 di assegnazione definitiva dei (PEG) Piani Esecutivi di gestione per
+       l’anno 2022 e successiva n° 341 del 06/12/2022 di assegnazione definitiva dei Piani Esecutivi di gestione (
+       PEG )
+    -     la delibera di Consiglio Comunale n. 178 del 29/06/2022 di adozione Piano Comunale Triennale di
+       prevenzione della corruzione per il triennio 2022-2024;
+    -     la delibera di approvazione del bilancio consolidato dell'esercizio finanziario 2021;
+    -       RICONOSCIUTA l’opportunità di prendere atto di tutto quanto sopra esposto;
+Vista la determina Sindacale n° 12 del 09/03/2021 di nomina e conferimento dell'incarico dirigenziale e la competenza
+ad adottare l'atto ai sensi dell'art.107 del D.Lgs. n. 267/2000 e s.m.i.;
+
+VISTO il D.Lgs n. 50/2016;
+VISTA la L.R. n.12 del 12/07/2011;
+VISTO il vigente Regolamento comunale per i lavori, le forniture e i servizi in economia;
+VISTE le Regole per l’accesso e l’utilizzo del Mercato Elettronico della Pubblica Amministrazione
+predisposte dal Ministero dell’Economia e delle Finanze;
+VISTO lo Statuto Comunale;
+VISTO il D.Lgs. 165/2001 e s.m.i.;
+VISTO il D.Lgs. n. 267/2000;
+VISTO il vigente regolamento sull’ordinamento degli uffici e dei servizi;
+VISTO l’ordinamento degli enti locali in vigore;
+VISTO la vigente struttura organizzativa dell’Ente con la quale sono state attribuite le competenze
+agli uffici ed ai servizi;
+VISTO l’art. 3 , comma 1, lett. d) del D.L. n. 174/2012, che ha sostituito l’art. 147 del TUEL come
+segue: Art. 147-bis – (Controllo di regolarità amministrativa e contabile). -1. Il controllo di
+regolarità amministrativa e contabile è assicurato, nella fase preventiva della formazione dell’atto,
+da ogni responsabile di servizio ed è esercitato attraverso il rilascio del parere di regolarità tecnica
+attestante la regolarità e la correttezza dell’azione amministrativa…”
+PRESO ATTO che l’art. 15, comma 2, del regolamento dei controlli interni, approvato con
+Deliberazione del consiglio comunale n. 3/2013, nel recepire la su richiamata normativa, ribadisce
+che l’attestazione (o parere) di regolarità tecnica deve essere riportata anche nelle premesse delle
+determinazioni dirigenziali e degli atti sindacali (determine -ordinanze);
+PRESO ATTO, altresì, che il citato regolamento dei controlli interni chiarisce che il rilascio del
+parere di regolarità tecnica è subordinato alla verifica circa la conformità della determinazione ai
+criteri ed alle regole tecniche specifiche, il rispetto della normativa di settore e dei principi di
+carattere generale dell’ordinamento, nonché dei principi di buona amministrazione ed opportunità
+ed infine il collegamento con gli obiettivi dell’Ente, nonché il rispetto delle procedure;
+RICONOSCIUTA l’opportunità di prendere atto di tutto quanto sopra esposto;
+RITENUTO che l’istruttoria preordinata alla emanazione del presente atto consenta di attestare la
+regolarità e la correttezza di quest’ultimo ai sensi e per gli effetti di quanto dispone l’art. 147 bis del
+D. Lgs. 267/2000”.
+                                             DETERMINA
+Per le motivazioni di cui in premessa:
+1)Approvare la bozza di trattativa diretta n° 3365947 del 20/12/2022, attualmente in itinere con la
+ditta Maggioli SpA, in fase di definizione previa acquisizione di ulteriore offerta con ribasso del 10%
+sul prezzo iniziale richiesto di € 75.000,00;
+2)Affidare alla ditta Maggioli SpA con sede in sant'Arcangelo di Romagna via del Carpino 8 p.iva
+02066400405, la fornitura di n° 5 dispositivi elettronici di controllo ZTL , controllo accessi in ZTL,
+tipologia Autosc@n ZTL comprensivi dei seguenti componenti e servizi:
+- n° 5'unità locali di rilevamento / sistemi Autosc@n ZTL, corredati di n° 5 armadi elettrici e n° 5
+pali di supporto ;
+- rete dati che collega le unità locali con il posto centrale;
+                                                                                                           Pagina 3/6
+- una o più postazioni di lavoro per le attività di controllo;
+- una SUITE SOFTWARE di gestione Autosc@n ZTL, di proprietà Maggioli, di cui ZTL è uno dei
+moduli funzionali disponibili.
+Dette componenti saranno integrate dai seguenti servizi compresi nella fornitura:
+- n° 1 Server in Cloud;
+- Suite Autosc@n integrata nell'ecosistema Concilia in uso;
+- Installazione e posa in opera delle copmponenti forntitre su palo;
+- configurazione di sistema;
+- Collaudo del sistema;
+- corso di formazione effettuato dai tecnici Maggioli presso la sede del Comando della durata di n°
+1 giorno sul funzionamento e configurazione del dispositivo, scarico dati, utilizzo dell'APP "
+Autosc@n ZTL ";
+- Garanzia e manutenzione per mesi 12, dando atto che il presente affidamento viene effettuato ai
+sensi degli articoli 51 comma 1, lettera a) punto 2.1. del D.L. 77 del 31 maggio 2021, convertito con
+legge 108/2021 e dell'Art 1 comma 2 lettera a) del D.L. 76/2020 convertito con legge 120/2020;
+3) Subordinare il presente affidamento all'ottenimento di un ribasso pari al 10% sul prezzo
+inizialmente richiesto dalla ditta Maggioli SpA, pari ad € 75.000,00 oltre IVA di legge;
+Impegnare, al fine di procedere all'acquisto di n° 5 dispositivi elettronici di controllo ZTL di
+controllo accessi in ZTL, tipologia Autosc@n ZTL, le somme di seguito indicate sul bilancio di
+previsione 2022/2024- esercizio 2022, ai sensi dell'art 183 del D.Lgs n° 267/2000 e dell'articolo 7
+del DPCM 28/12/2011:
+€ 82.350 così suddivisi: € 67.500,00 per imponibile ed € 14.850,00 per iva al 22%, dando atto che
+detto importo trova copertura al CAP 693007;
+Dare atto che, ai sensi dell’art. 3, legge 13 Agosto 2010, n.136, come modificata dal decreto legge
+12 Novembre 2010, n. 187 convertito in legge, con modificazioni, dalla legge 17 Dicembre 2010, n.
+217, è stato acquisito il seguente CIG 9561003545;
+Nominare quale RUP, ai sensi del D.Lgs 50/2016, per l'odierna procedura il Commissario di Polizia
+Municipale con P.O. Dott Salvatore Pocorobba;
+ Impegnare, ai sensi dell’articolo 183 del d.Lgs. n. 267/2000 e l’art. 7 del D.P.C.M. 28/12/2011;
+                 Ditta Maggioli Spa con sede in Sant' Arcangelo di Romagna via del
+Creditore
+                 Carpino 8 p.iva 02066400405
+Causale         Acquisto n° 5 dispositivi elettronici Autosc@nZTL
+Importo
+                9561003545                   CUP
+CIG
+
+
+Eserc. Finanz. 2022                                               N.D.
+Missione        03          Programma 01              Titolo      2            Macroagg. 05
+Cap./Art.       693007      Descrizione Polizia mobili macchine attrezzature
+PdC finanz.                               U.2.05.99.99.999
+Importo         € 82.350,00
+
+
+Creditore             ANAC
+
+                        Quota a carico della stazione appaltante per la
+Causale                l'acquisto di n°5 dispositivi elettronici di
+                      controllo accessi ZTL
+Importo
+
+
+                                                                                            Pagina 4/6
+CIG                                                                      CUP
+
+
+Eserc. Finanz.       2022
+Missione             03           Programma 01                 Titolo       2          Macroagg 05
+
+
+
+Cap./Art.            693007       Descrizione Polizia Macchine mobili attrezzature
+PDC finanziario                                    U.2.05.99.99.999
+Importo                                            € 30,00
+Stabilire, ai sensi e per gli effetti di cui all’articolo 9 del decreto legge n. 78/2009 (conv. in legge n.
+102/2009), che il seguente programma dei pagamenti è compatibile con gli stanziamenti di bilancio
+e con i vincoli di finanza pubblica:
+Data scadenza pagamento Importo
+2022                                € 82,350,00
+2022                                € 30,00 Anac
+
+Dare atto che nel rispetto della normativa in materia di acquisti di beni e servizi della Consip S.p.a.,
+in seguito alle disposizioni di cui alla legge 7 Agosto 2012 n.135 con il quale è stato convertito il
+decreto legge 6 luglio 2012 n. 95 recante disposizioni urgenti per la revisione della pubblica
+“spending review”, si è proceduto, tramite consultazione del sito “acquistinretepa.it” del Ministero
+dell’Economia e Finanze, a consultare il MEPA in considerazione del fatto che sono presenti sia i
+prodotti oggetto del presente atto che ditte specializzate nelle fornitura.
+Attestare la regolarità e la correttezza del presente atto ai sensi e per gli effetti di quanto dispone
+l’art. 147 bis del D. Lgs 267/2000.
+Dare atto che la presente determinazione, munita dell'apposizione del visto di regolarità contabile
+da parte del Dirigente del Settore Finanze e Tributi, sarà trasmessa automaticamente dalla procedura
+informatica all'Ufficio di Segreteria Generale per la pubblicazione all’Albo Pretorio online.
+Dare atto, che la liquidazione avverrà, con successivo provvedimento, dopo l'avvenuto servizio di
+che trattasi da parte della ditta affidataria, ricezione e accettazione della fattura elettronica e verifica
+di regolarità del DURC.
+Dare atto, ai sensi e per gli effetti di quanto disposto dall’art. 147 bis, comma 1, del D.Lgs. n.
+267/2000 e dal relativo regolamento comunale sui controlli interni, che il presente provvedimento,
+oltre all’impegno di cui sopra, non comporta ulteriori riflessi diretti o indiretti sulla situazione
+economico finanziaria o sul patrimonio dell’ente e pertanto sarà sottoposto al controllo contabile da
+parte del Responsabile del servizio finanziario, da rendersi mediante apposizione del visto di
+regolarità contabile e dell’attestazione di copertura finanziaria allegati alla presente determinazione;
+Dare atto che il presente provvedimento è rilevante ai fini dell’amministrazione trasparente di cui al
+D.Lgs. n.33/2013 e che lo stesso sarà pubblicato, in adempimento alle disposizioni di cui detto
+decreto, nella sezione “Amministrazione Trasparente” del sito web dell’Ente.
+Dare atto che la pubblicazione per estratto nella sezione “Archivio atti amministrativi” ai sensi
+dell’art.18 della legge regionale 22/2008, come modificato dall’art.6 della legge regionale 11/2015,
+avverrà automaticamente, mentre la pubblicazione nella sezione “Amministrazione Trasparente”
+sarà curata dal responsabile dell'istruttoria del presente provvedimento.
+Dare atto infine che i sottoscrittori della presente determinazione (Dirigente, e Responsabile di Procedimento) non
+versano in situazione di conflitto di interesse, neanche potenziale, nei confronti del presente procedimento.
+
+
+
+
+                                                                                                              Pagina 5/6
+Il Responsabile del Procedimento:F.to Vincenzo Menfi
+
+
+
+
+Marsala,
+                                                         MENFI VINCENZO / InfoCamere S.C.p.A.
+
+                 L’originale del presente documento è stato sottoscritto con firma digitale
+
+
+
+
+                                                                                              Pagina 6/6
+

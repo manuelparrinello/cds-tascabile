@@ -1,0 +1,260 @@
+                 Comune di Marsala – Recupero sussidi e arredi plesso “Terrenove”
+
+
+
+
+                  Comune di Marsala
+                  Via Giuseppe Garibaldi, 47 - 91025 Marsala (TP)
+                  Tel.: 0923 993111
+                  Internet: www.comune.marsala.tp.it - PEC: protocollo@pec.comune.marsala.tp.it
+
+
+
+
+                              PIANO DI SICUREZZA
+                       Recupero sussidi e arredi plesso
+                                “Terrenove”
+
+
+LUOGO e DATA: Marsala, 17/10/2026
+
+   REVISIONE: REV.00
+
+MOTIVAZIONE: Piano di sicurezza per “Recupero sussidi e arredi del Plesso Terrenove dell’I.C.
+             De Gasperi – De Vita” a seguito del passaggio di una violenta tromba d’aria in
+             data 09/10/2026
+                                            IL DIRIGENTE DEL VII SETTORE LAVORI PUBBLICI
+
+
+
+
+                                                              (Arch. Rosa Gandolfo)
+
+
+                                                                per consultazione
+
+                                         IL DIRIGENTE SCOLASTICO I.C. “DE GASPERI – DE VITA”
+
+
+
+
+                                                            (Dott. Leonardo Gulotta)
+
+
+
+
+                                                       CerTus-LdL by Guido Cianciulli - Copyright ACCA software S.p.A.
+
+
+                                                 1
+                          Comune di Marsala – Recupero sussidi e arredi plesso “Terrenove”
+
+
+
+                                       PIANO DI SICUREZZA
+
+
+
+1. OGGETTO E CAMPO DI APPLICAZIONE
+Il presente Piano di Sicurezza stabilisce i criteri organizzativi, le misure di prevenzione e
+protezione e le procedure operative da adottare rigorosamente per le attività di sgombero,
+movimentazione, classificazione e recupero del materiale didattico, dei sussidi multimediali e degli
+arredi ancora integri o parzialmente recuperabili all'interno del Plesso Terrenove dell'Istituto
+Comprensivo “De Gasperi-De Vita” di Marsala.
+Il plesso è stato pesantemente danneggiato dal passaggio di una violenta tromba d'aria in data 09
+ottobre 2026, riportando ingenti danni, anche strutturali, rottura di infissi e vetrate, crollo dei
+controsoffitti e consistenti danni agli impianti.
+
+
+
+
+2. ATTORI DELLA SICUREZZA E REFERENTI
+Le attività si svolgono in un regime sussidiario e coordinato di emergenza. I soggetti di riferimento
+sono:
+    •   Comando Provinciale dei Vigili del Fuoco di Trapani: Coordinamento tecnico superiore,
+        accertamento delle condizioni statiche macroscopiche e rilascio delle autorizzazioni
+        d'accesso settoriali.
+    •   Comune di Marsala: Ente proprietario dell'immobile, responsabile della messa in sicurezza
+        esterna e del supporto logistico generale.
+    •   Dirigente Scolastico: Datore di lavoro per il personale scolastico incaricato dell'inventario e
+        della supervisione della ricollocazione dei beni.
+    •   Capisquadra dei gruppi di volontari coinvolti: Responsabili tecnici incaricati della direzione
+        operativa del personale addetto allo sgombero e al carico.
+
+
+Il datore di lavoro di ciascuno di questi soggetti coinvolti risponde della sicurezza e della salute del
+proprio personale durante le operazioni di recupero e garantisce che il presente piano venga
+diffuso e applicato.
+
+
+
+
+                                                         2
+                           Comune di Marsala – Recupero sussidi e arredi plesso “Terrenove”
+
+
+
+3. ANALISI DEI RISCHI SPECIFICI POST-CALAMITÀ
+L'accesso a un edificio scolastico colpito da tornado presenta rischi atipici che non rientrano nelle
+normali attività di trasloco. Si evidenziano:
+    •   Rischio di crollo e caduta materiali dall'alto: Presenza di pannelli di controsoffitto
+        danneggiati e instabili, plafoniere pendenti, porzioni di intonaco o tramezzi danneggiati in
+        seguito all’evento, elementi portanti e non portanti in c.a. precompresso potenzialmente
+        pericolosi (in particolare necessita attenzione a tale proposito la situazione della palestra).
+    •   Rischio di taglio, perforazione e lesione: Grandi quantità di vetri infranti nei corridoi e nelle
+        aule, profilati di alluminio o ferro deformati con lamine taglienti, schegge di legno e chiodi
+        sporgenti dagli infissi divelti.
+    •   Rischio elettrico: Linee di distribuzione elettrica danneggiate, quadri danneggiati, presenza
+        di conduttori scoperti in ambienti potenzialmente umidi.
+    •   Rischio di scivolamento e caduta a livello: Pavimentazioni umide o bagnate, presenza di
+        fango, detriti diffusi ed accumuli di materiale plastico o cartaceo che rendono la superficie
+        sdrucciolevole.
+    •   Rischio biologico e inalazione polveri: Inalazione di polveri sottili derivanti da cartongesso,
+        isolanti termici polverizzati e intonaci, nonché potenziale esposizione a muffe e spore
+        batteriche nelle aree rimaste umide per più giorni.
+
+
+
+
+4. DOTAZIONE OBBLIGATORIA DI DISPOSITIVI DI PROTEZIONE INDIVIDUALE (DPI)
+È fatto assoluto divieto di ingresso e di operazione a chiunque sia sprovvisto dei seguenti DPI:
+
+
+Obbligatori
+    •   Casco protettivo (elmetto): Conforme alla norma EN 397, dotato di sottogola per evitare lo
+        scalzamento in caso di urto o movimenti repentini.
+    •   Calzature antinfortunistiche: Certificate EN ISO 20345 categoria S3, munite di puntale
+        d'acciaio o composito e lamina antiforatura (fondamentale per la presenza di vetri e chiodi).
+Facoltativi
+    •   Guanti meccanici antitaglio: Conforme alla norma EN 388 con livello minimo di protezione
+        al taglio pari a 4 o 5 (o livello C/D secondo la nuova classificazione), specifici per
+        manipolazione di vetri e lamiere.
+    •   Mascherina FFP2: Semimaschera filtrante monouso conforme alla norma EN 149,
+        necessaria per proteggere le vie respiratorie dalle polveri e dalle spore di muffa.
+    •   Occhiali protettivi di sicurezza: Conformi alla norma EN 166 ad alta resistenza agli impatti,
+        per la protezione degli occhi da polveri e schegge aerodisperse.
+
+
+
+                                                          3
+                          Comune di Marsala – Recupero sussidi e arredi plesso “Terrenove”
+
+
+
+5. PROTOCOLLO OPERATIVO E PROCEDURE COMPORTAMENTALI
+
+
+
+5.1 Fasi preliminari obbligatorie
+
+Prima di accedere a qualsiasi locale, verificare visivamente che sul varco di ingresso non vi siano
+cartelli di interdizione posti dai Vigili del Fuoco o da altri soggetti.
+Eseguire un rapido check visivo del soffitto dell'aula prima di introdursi all'interno.
+Le operazioni devono essere eseguite esclusivamente alla luce del giorno. È vietato operare in
+condizioni di scarsa visibilità o illuminazione insufficiente.
+È tassativamente vietato operare da soli. Ciascuna squadra deve essere composta da un minimo
+di 3 operatori (2 addetti alla movimentazione interna e 1 osservatore/coordinatore esterno alla
+stanza con funzioni di sentinella della sicurezza).
+
+
+5.2 Priorità di sgombero e salvataggio beni
+
+Per massimizzare l'efficienza e ridurre i tempi di permanenza nell'edificio vulnerabile, si stabilisce
+la seguente scala di priorità:
+Priorità 1 Documentazione d'archivio e dispositivi tecnologici: Registri cartacei storici, documenti
+            d'ufficio, server di segreteria, hard disk esterni, computer portatili dell'amministrazione
+            e materiale didattico digitale (PC d'aula, tablet, proiettori, LIM).
+Priorità 2 Sussidi didattici specialistici, arredi dei laboratori e oggetti di proprietà di alunni e
+            docenti: materiale dai laboratori, strumenti musicali, materiale per il sostegno didattico,
+            zaini, borse, libri e quaderni, materiale didattico minuto.
+Priorità 3 Arredi scolastici: Banchi, sedie, cattedre, armadiature metalliche o lignee, purché stabili
+            e non deformate
+
+
+5.3 Regole per la movimentazione dei carichi
+
+Non sovraccaricare i singoli operatori. Per banchi, armadi o faldoni pesanti ricorrere sempre alla
+movimentazione in coppia.
+Utilizzare, ove possibile, carrelli manuali a due o quattro ruote dotati di ruote gommate adatte a
+superare piccoli detriti sul pavimento.
+I percorsi di transito interni (corridoi e atrio) devono essere mantenuti costantemente liberi da
+accumuli temporanei: il materiale prelevato va portato direttamente all'esterno nell'area di carico.
+
+
+
+
+                                                         4
+                        Comune di Marsala – Recupero sussidi e arredi plesso “Terrenove”
+
+
+
+6. GESTIONE DELLE EMERGENZE ED EVACUAZIONE
+In caso di cedimento strutturale localizzato, evento improvviso, peggioramento repentino delle
+condizioni meteo o qualsiasi situazione di imminente pericolo, si applicherà il seguente protocollo:
+   •   Segnale di allarme e di evacuazione immediata: Sarà dato dal coordinatore delle operazioni
+       mediante l'utilizzo di un segnale acustico o di un megafono.
+   •   Comportamento degli operatori: Abbandonare immediatamente l'oggetto o l'arredo che si
+       sta movimentando e dirigersi senza correre, né farsi prendere dal panico verso l'uscita di
+       sicurezza utilizzabile più vicina (per quanto possibile rispettare le uscite di emergenza della
+       scuola).
+   •   Punto di raccolta sicuro: È individuato esclusivamente nei piazzali esterni del plesso
+       Terrenove, a distanza di sicurezza di almeno 1,5 volte l'altezza dell'edificio da qualsiasi
+       muro perimetrale per evitare di trovarsi sulla traiettoria di eventuali pannelli perimetrali in
+       caduta.
+   •   Controllo delle presenze: Il Caposquadra effettuerà immediatamente l'appello visivo dei
+       presenti per sincerarsi che nessuno sia rimasto bloccato all'interno.
+
+
+
+
+                                                       5
+                          Comune di Marsala – Recupero sussidi e arredi plesso “Terrenove”
+
+
+
+7. NUMERI UTILI E CONTATTI DI EMERGENZA
+
+
+  CARABINIERI                                                                                       112
+
+  POLIZIA                                                                                           113
+
+  VIGILI DEL FUOCO                                                                                  115
+
+  PRONTO SOCCORSO                                                                                   118
+
+  EMERGENZE SALUTE PUBBLICA                                                                        1500
+
+  ENEL                                                                                           803500
+
+  GAS                                                                                         800900999
+
+  ACQUEDOTTO                                                                                 0923-993550
+
+  GUARDIA MEDICA                                                                             0923-782359
+
+  OSPEDALE                                                                                   0923-753111
+
+  NETTEZZA URBANA                                                                             800601167
+
+  COMUNE DI MARSALA (centralino)                                                             0923-993111
+
+  POLIZIA MUNICIPALE                                                                         0923-993100
+
+  DIRIGENTE SCOLASTICO (Prof. Leonardo Gulotta)                                              0923-961292
+
+
+
+NOTE FINALI DI RESPONSABILITÀ
+Il presente documento costituisce una linea guida operativa di sicurezza per la gestione
+dell'emergenza specifica.
+Ogni operatore è tenuto a prenderne visione e ad applicare con la massima prudenza e diligenza
+le direttive impartite.
+Qualora si ravvisino variazioni repentine della stabilità delle strutture, le attività dovranno essere
+sospese all'istante in attesa di un nuovo sopralluogo dei Vigili del Fuoco.
+
+
+
+
+                                                         6
+

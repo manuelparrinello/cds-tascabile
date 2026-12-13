@@ -1,0 +1,516 @@
+                                          CITTA’ DI MARSALA
+                                               Medaglia d’oro al Valore Civile
+                                         (Libero Consorzio Comunale di Trapani )
+
+           UFFICIO SPECIALE ATTUAZIONE P.N.R.R., AGENDA URBANA E F.U.A.
+
+
+                             Determinazione n° 22 del 17/03/2026
+
+
+OGGETTO: NUOVO “PIANO PER ASILI NIDO E SCUOLE DELL’INFANZIA E
+SERVIZI DI EDUCAZIONE E CURA PER LA PRIMA INFANZIA” [M4C1I1.1] - PIANO
+DI INVESTIMENTO PER LA FASCIA 0- 6 ANNI M4C1I1.18.
+“REALIZZAZIONE DI UN ASILO NIDO IN CONTRADA BOSCO, PREVIA
+DEMOLIZIONE DELL'EDIFICIO SCOLASTICO ESISTENTE” - CUP B86F24000040006
+PRESA D'ATTO DELLA VARIANTE IN CORSO D’OPERA E RELATIVA MODIFICA
+CONTRATTUALE AI SENSI DELL’ART. 120 C.1 LETT A DEL D.LGS 36/2023 E SS. MM.
+E II.
+APPROVAZIONE QUADRO ECONOMICO DI VARIANTE E CRONOPROGRAMMA DI
+SPESA
+
+
+
+
+                              IL RESPONSABILE UNICO DEL PROGETTO
+
+
+
+VISTA la legge 7 agosto 1990, n. 241, recante «Nuove norme in materia di procedimento amministrativo e di diritto di
+accesso ai documenti amministrativi»;
+VISTO il decreto legislativo 18 agosto 2000, n. 267, recante «Testo Unico delle leggi sull’ordinamento degli Enti Locali»;
+VISTO il decreto legislativo 7 marzo 2005, n. 82, recante «Codice dell’amministrazione digitale»;
+VISTA la legge 31 dicembre 2009, n. 196, recante «Legge di contabilità e finanza pubblica»;
+VISTI gli articoli 54 e 59 del decreto legislativo 31 marzo 1998, n. 112, recante «Conferimento di funzioni e compiti
+amministrativi dello Stato alle regioni ed agli enti locali, in attuazione del capo I della legge 15 marzo 1997, n. 59»;
+VISTO il decreto legislativo 31 marzo 2023, n. 36, recante «Codice dei contratti pubblici in attuazione dell'articolo 1
+della legge 21 giugno 2022, n. 78, recante delega al Governo in materia di contratti pubblici» (di seguito, “Codice dei
+Contratti”);
+VISTI, in particolare, gli articoli 62 e 63 del Codice dei Contratti;
+VISTO il Regolamento (UE) 12 febbraio 2021, n. 2021/241, che istituisce il Dispositivo per la ripresa e la resilienza;
+VISTO il Piano Nazionale di Ripresa e Resilienza (di seguito, “PNRR”) approvato con Decisione del Consiglio ECOFIN
+del 13 luglio 2021 notificata all’Italia dal Segretariato generale del Consiglio con nota LT161/21 del 14 luglio 2021, come
+successivamente modificato, una prima volta, con Decisione di esecuzione del Consiglio approvata l'8 dicembre 2023
+(16051/23) e, in seguito, il 14 maggio 2024 (9399/24);
+
+                                                                                                                Pagina 1/9
+VISTA la Missione 4 “Istruzione e Ricerca” – Componente 1 “Potenziamento dell’offerta dei servizi di istruzione: dagli
+asili nido alle Università” – Ambito di intervento 1: “Miglioramento qualitativo e ampliamento quantitativo dei servizi
+di istruzione e formazione” - Investimento 1.1 “Piano per asili nido e scuole dell’infanzia e servizi di educazione e cura
+per la prima infanzia” del PNRR (M4.C1- I1.1);
+VISTO il decreto-legge 16 luglio 2020, n. 76, convertito con modificazioni dalla legge 11 settembre 2020, n. 120, recante
+«Misure urgenti per la semplificazione e l’innovazione digitale»;
+VISTO il decreto-legge 31 maggio 2021, n. 77, convertito con modificazioni dalla legge 29 luglio 2021, n. 108, recante
+«Governance del Piano nazionale di ripresa e resilienza e prime misure di rafforzamento delle strutture amministrative
+e di accelerazione e snellimento delle procedure»;
+VISTO il decreto-legge 9 giugno 2021, n. 80, convertito con modificazioni, dalla legge 6 agosto 2021, n. 113, recante
+«Misure urgenti per il rafforzamento della capacità amministrativa delle pubbliche amministrazioni funzionale
+all'attuazione del Piano nazionale di ripresa e resilienza (PNRR) e per l'efficienza della giustizia»;
+VISTO il decreto-legge 6 novembre 2021 n. 152 recante «Disposizioni urgenti per l’attuazione del Piano nazionale di
+ripresa e resilienza (PNRR)»;
+VISTO il decreto-legge 30 aprile 2022, n. 36, convertito con modificazioni dalla legge 29 giugno 2022, n. 79, recante
+«Ulteriori misure urgenti per l’attuazione del Piano nazionale di ripresa e resilienza», e in particolare l’articolo 47;
+VISTO il decreto-legge 24 febbraio 2023, n. 13, convertito con modificazioni dalla legge 21 aprile 2023, n. 41, recante
+«Disposizioni urgenti per l'attuazione del Piano nazionale di ripresa e resilienza (PNRR) e del Piano nazionale degli
+investimenti complementari al PNRR (PNC), nonché per l'attuazione delle politiche di coesione e della politica agricola
+comune» e, in particolare, l’articolo 24, che ha esteso l’applicazione delle deroghe al codice dei contratti pubblici previste
+dall'articolo 7-ter del citato decreto-legge n. 22/2020, anche agli accordi quadro definiti e stipulati da parte della società
+Invitalia S.p.A., anche per l'affidamento congiunto della progettazione e dell'esecuzione;
+VISTO, in particolare, l’articolo 10, comma 6-quater, del D.L. n. 77/2021, così come modificato dall’articolo 14, co. 2,
+del D.L. n. 13/2023, ai sensi del quale, al fine di accelerare l’attuazione degli investimenti pubblici, in particolare di quelli
+previsti dal PNRR, l’Agenzia nazionale per l'attrazione degli investimenti e lo sviluppo d'impresa S.p.A. (di seguito,
+“INVITALIA”) promuove la definizione e la stipulazione di appositi Accordi Quadro, recanti l'indicazione dei termini e
+delle condizioni che disciplinano le prestazioni ai sensi dell'articolo 59, co. 4, lett. a), del Codice dei Contratti, per
+l’affidamento dei lavori, garantendo, laddove necessario, l’applicazione uniforme dei principi e delle priorità trasversali
+previsti dal PNRR e ai quali i Soggetti Attuatori possono ricorrere senza oneri aggiuntivi per gli stessi, essendo questi
+ultimi posti a carico di apposite convenzioni di cui al comma 5 del predetto articolo 10;
+VISTA la legge 16 gennaio 2003, n. 3, recante “Disposizioni ordinamentali in materia di pubblica amministrazione” e,
+in particolare, l’articolo 11, comma 2-bis, ai sensi del quale “Gli atti amministrativi anche di natura regolamentare
+adottati dalle Amministrazioni di cui all’articolo 1, comma 2, del decreto legislativo 30 marzo 2001, n. 165, che
+dispongono il finanziamento pubblico o autorizzano l’esecuzione di progetti di investimento pubblico, sono nulli in
+assenza dei corrispondenti codici di cui al comma 1, che costituiscono elemento essenziale dell'atto stesso”;
+VISTA la delibera del CIPE 26 novembre 2020, n. 63, che introduce la normativa attuativa della riforma del codice CUP;
+VISTO il decreto del Ministro dell’economia e delle finanze 6 agosto 2021, con il quale sono state assegnate le risorse
+in favore di ciascuna Amministrazione titolare degli interventi PNRR e corrispondenti milestone e target;
+VISTO il decreto del Ministro dell’Istruzione 2 dicembre 2021, n. 343, che ha definito i criteri di riparto su base regionale
+delle risorse del PNRR, nonché le modalità di individuazione degli interventi da ammettere a finanziamento e, in
+particolare, l’articolo 2, che, per l’attuazione della Missione 4, Componente 1 – Investimento 1.1, ha previsto una
+dotazione finanziaria complessiva pari a € 3.000.000.000,00, destinando almeno il 40% di dette risorse alle regioni del
+Mezzogiorno;
+VISTO l’Avviso pubblico del Ministero dell’Istruzione del 2 dicembre 2021 prot. n. 48047, pubblicato in attuazione del
+citato D.M. n. 343/2021, per la presentazione di proposte per la realizzazione di strutture da destinare ad asili nido e scuole
+di infanzia, da finanziare nell’ambito del PNNR, Missione 4 – Istruzione e Ricerca – Componente 1 - Investimento 1.1:
+“Piano per asili nido e scuole dell’infanzia e servizi di educazione e cura per la prima infanzia”, finanziato dall’Unione
+europea – Next Generation EU;
+VISTI i decreti Direttoriali dell’8 settembre 2022, n. 57 e del 26 ottobre 2022, n. 74, di approvazione in via definitiva
+delle graduatorie di taluni interventi ammessi a finanziamento nell’ambito dell’Avviso pubblico del 2 dicembre 2021;
+VISTO il decreto Direttoriale del Ministero dell’Istruzione e del Merito n. 79 del 30 aprile 2024, ai sensi del quale le
+risorse - in quanto economie e non assegnazioni - relative all’Avviso pubblico prot. n. 48047 del 2 dicembre 2021, nonché
+quelle del precedente Avviso pubblico del 22 marzo 2021, emanato in attuazione degli articoli 59-61 della legge 27
+dicembre 2019, n. 160, e del decreto del Presidente del Consiglio dei ministri del 30 dicembre 2020, possono essere
+reinvestite in un nuovo Piano per asili nido nell’ambito della Missione 4 – Componente 1 – Investimento 1.1 del PNRR
+finanziato dall’Unione europea – Next Generation EU, così per come definito in sede di revisione del PNRR (dicembre
+2023) sia in relazione alle tempistiche di attuazione, spostate dalla fine del 2025 alla metà del 2026 (T2 2026), che in
+relazione al numero di nuovi posti da assicurare - ridotti da 264.480 a 150.480 nuovi posti per servizi di educazione e
+
+                                                                                                                     Pagina 2/9
+cura per la prima infanzia (fascia 0-6 anni) [M4C1-18] (di seguito, “Nuovo Piano per asili nido”), complessivamente
+finanziato per euro 734.955.734,85, incluse anche tutte le risorse di cui all’annualità 2026 di cui al citato articolo 1,
+comma 59 della legge n. 160 del 2019, come rimodulate con la citata legge 30 dicembre 2023, n. 213, nella misura
+complessiva di euro 400.000.000,00, iscritte nel bilancio del Ministero dell’interno;
+VISTO l’Avviso pubblico prot. n. 68047 del 15 maggio 2024, pubblicato dal Ministero dell’Istruzione e del Merito, in
+attuazione del citato decreto Direttoriale del 30 aprile 2024, n. 79, per la candidatura di nuovi progetti da finanziare per
+la costruzione e realizzazione di nuovi asili nido ovvero la riconversione di edifici pubblici non già destinati ad asili nido,
+al fine di creare nuovi posti nido per bambini nella fascia di età 0-2 anni;
+VISTO il decreto Direttoriale del Ministero dell’Istruzione e del Merito n. 23 del 13 giugno 2024, con il quale è stata
+approvata la graduatoria degli interventi ammessi al finanziamento, ai sensi dell’articolo 3, commi 2, 3 e 4 (adesione in
+forma singola), e ai sensi dell’articolo 3, commi 5 e 6 (adesione in forma aggregata), dell’Avviso pubblico del 15 maggio
+2024, n. 68047, nell’ambito del Nuovo Piano per asili nido;
+CONSIDERATO che il Comune di Marsala (di seguito, “Soggetto Attuatore”), in risposta all’Avviso pubblico del 15
+maggio 2024, ha inteso dare attuazione al progetto denominato REALIZZAZIONE DI UN ASILO NIDO IN
+CONTRADA BOSCO, PREVIA DEMOLIZIONE DELL'EDIFICIO SCOLASTICO ESISTENTE CUP
+B86F24000040006, presentando apposita proposta di inserimento dell’intervento nel Nuovo Piano per asili nido (di
+seguito, “Intervento”);
+CONSIDERATO che l’Intervento è risultato destinatario del finanziamento, a valere sulle risorse PNRR, essendo
+ricompreso nell’elenco degli Interventi ammessi di cui all’Allegato 1 al succitato decreto Direttoriale del 13 giugno 2024,
+n. 23;
+CONSIDERATO che, come previsto dall’art. 19 dell’Avviso pubblico del 15 maggio 2024, per gli appalti di lavori con
+importo a base di gara pari o superiore a euro 500.000,00 è stato possibile richiedere “in sede di adesione o di candidatura
+il supporto di Invitalia S.p.a. […] in qualità di centrale di committenza, predisponendo e approvando, per ciascun
+intervento (CUP), il documento di indirizzo alla progettazione (DIP), che sarà reso disponibile da Invitalia”,
+esclusivamente a titolo informativo e per la consultazione, agli operatori economici che intendono partecipare alla
+procedura di gara;
+CONSIDERATO che, pertanto, è necessario che l’Intervento ammesso a finanziamento sia completato entro il 30 giugno
+2026;
+VISTO l’articolo 17 del Regolamento UE 2020/852, che definisce gli obiettivi ambientali, tra cui il principio di non
+arrecare un danno significativo (DNSH, “Do no significant harm”), e la Comunicazione della Commissione UE 2021/C
+58/01 recante “Orientamenti tecnici sull’applicazione del principio «non arrecare un danno significativo» a norma del
+regolamento sul dispositivo per la ripresa e la resilienza”;
+VISTA la circolare del Ragioniere generale dello Stato n. 32 del 30 dicembre 2021 con allegata la “Guida operativa per
+il rispetto del principio di non arrecare danno significativo all’ambiente (c.d. DNSH)”, aggiornata con le successive
+circolari n. 33 del 13 ottobre 2022 e n. 22 del 14 maggio 2024;
+VISTO l’Allegato alla Decisione di Esecuzione del Consiglio (c.d. Annex CiD) n. 16051/23 del 27 novembre 2023 che
+prevede la seguente lista di esclusione delle attività contrarie al rispetto del principio del DNSH:
+         - attività connesse ai combustibili fossili, compreso l’uso a valle;
+         - attività nell’ambito del sistema di scambio di quote di emissione dell’UE (ETS) che conseguono proiezioni
+           delle emissioni di gas a effetto serra che non sono inferiori ai pertinenti parametri di riferimento;
+         - attività connesse alle discariche di rifiuti, inceneritori e agli impianti di trattamento meccanico biologico;
+         - attività in cui lo smaltimento a lungo termine dei rifiuti può causare danni all’ambiente;
+         - l’installazione di caldaie a gas;
+fermo restando la selezione di progetti conformi alla legislazione ambientale nazionale e dell’Unione Europea;
+DATO ATTO della necessità che la citata lista di esclusione sia espressamente riportata nei provvedimenti di
+aggiudicazione e nei relativi contratti;
+VISTI i principi trasversali previsti dal PNRR, quali, tra l’altro, il principio del contributo all’obiettivo climatico e digitale
+(c.d. tagging), il principio di parità di genere e l’obbligo di protezione e valorizzazione dei giovani;
+CONSIDERATI gli obblighi di assicurare il conseguimento di target e milestone e degli obiettivi finanziari stabiliti nel
+PNRR;
+VISTA la Circolare n. 21 del 14 ottobre 2021 del Ragioniere Generale dello Stato, recante “Trasmissione delle Istruzioni
+tecniche per la selezione dei progetti PNRR”;
+CONSIDERATO che, al fine di ridurre la tempistica di attuazione dell’Intervento ed avere un adeguato supporto per la
+fase procedurale e gestionale dell’affidamento dei lavori per le opere di cui trattasi, il Soggetto Attuatore con propria
+Decisione a Contrarre, Det. Dir. n. reg. Gen. 743 del 15/07/2024 ha disposto di:
+                                                                                                                      Pagina 3/9
+            •   avvalersi di INVITALIA come Centrale di Committenza, affinché quest’ultima proceda, per suo conto,
+                alla indizione, gestione e aggiudicazione della procedura d’appalto per l’affidamento dei lavori relativi
+                agli Interventi summenzionati, stipulando, all’esito della stessa, un Accordo Quadro con gli operatori
+                economici risultati aggiudicatari;
+
+            •   prendere atto e approvare la documentazione di gara, trasmessa da INVITALIA, ritenendola coerente con
+                gli impegni convenzionalmente già assunti, o in corso di assunzione, con il Ministero dell’Istruzione e
+                del Merito;
+
+            •   fare ricorso all’Accordo Quadro, una volta aggiudicato, salvo diversa determinazione, che sarà
+                espressamente motivata ed oggetto di previa formale comunicazione a INVITALIA per le necessarie
+                attività conseguenti;
+VISTA la scheda di progetto, compilata a corredo del DIP approvato con D.G.M. n.215 del 12/06/2024 e caricato sul
+portale del MIM, che costituisce parte integrante e sostanziale della presente determina, ancorché non materialmente
+allegata alla stessa, ai fini dell’attivazione di Invitalia per l’indizione della procedura per l’aggiudicazione dell’Accordo
+Quadro: PROCEDURA DI GARA APERTA, AI SENSI DEGLI ARTT. 59 E 71 DEL D.LGS. N. 36/2023, PER LA
+CONCLUSIONE DI UN ACCORDO QUADRO CON PIU’ OPERATORI ECONOMICI PER L’AFFIDAMENTO DI
+LAVORI PER LA COSTRUZIONE, AMPLIAMENTO E RICONVERSIONE DI NUOVI ASILI NIDO;
+RICHIAMATA le det. dir. n. Reg. Gen. 1388 del 13/11/2024 e n. 15 del 17/01/2025 di PRESA ATTO del provvedimento
+n. 429965 del 28/10/2024 come rettificato con cui INVITALIA determina di aggiudicare, ai sensi dell’articolo 17, co. 5,
+del Codice dei Contratti, la “PROCEDURA DI GARA APERTA AI SENSI DEGLI ARTICOLI 59 E 71 DEL D.LGS N.
+36/2023 PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON PIU’ OPERATORI ECONOMICI PER
+L’AFFIDAMENTO DI LAVORI (OG1 – OG11 – OS32) PER LA COSTRUZIONE, AMPLIAMENTO E
+RICONVERSIONE DI NUOVI ASILI NIDO - AQ2 SICILIA – CIG: B280C7AE21” per come di seguito riportato:
+
+ Tabella n. 2 - Elenco Aggiudicatari. AQ2 SICILIA – CIG: B280C7AE21
+                                               IMPORTO                                                  RIBASSO UNICO
+                                            STIMATO DEI                                                  PERCENTUALE
+      SOGGETTO ATTUATORE      INTERVENTO                        OPERATORE ECONOMICO
+                                                LAVORI                                                    OFFERTO DA
+                                                                AGGIUDICATARIO
+                                           DELL’INTERVE                                                  APLLICARE AI
+                              AQ2                NTO           RT COSTITUENDO PITAGORA S.R.L.         CONTRATTI SPECIFICI
+      COMUNE DI MARSALA                      1.049.455,42 €                                                28,92000 %
+                               SICILIA -                      (Mandataria) - RE.CO.MAN. S.R.L.,
+                               Marsala - A                    METALLEGNO S.R.L. (Mandanti)
+CONSIDERATO CHE:
+    che con Delib. G.M. n.215 del 12/06/2024 si approvava il DIP con il relativo Quadro Economico, contenente un
+    importo di Lavori pari a €1.049. 455,41 ed € 390.544,59 per Somme in Amministrazione;
+    che con Det. Dir. n. Reg. Gen 865 del 09/08/2024 si è provveduto ad accertare in entrata, ai sensi dell’art. 179 del D.
+    Lgs. 267/2000, al capitolo E 556020 (U 694120) del Bilancio di previsione 2024/2026 la somma di €1.440.00,00
+    assegnata all’intervento “Realizzazione di un asilo nido in contrada Bosco, previa demolizione dell'edificio
+    scolastico esistente”, CUP B86F24000040006, con DDG n.23 del 13/ 06/2023 di approvazione graduatoria ed
+    elenco interventi ammessi a finanziamento a valere sui Fondi stanziati con Decreto interministeriale n.79/2024 di
+    accertamento delle economie e assegnazione risorse alla Missione 4: Istruzione e Ricerca Componente 1 –
+    Potenziamento dell’offerta dei servizi di istruzione: dagli asili nido alle Università Investimento 1.1: Piano per asili
+    nido e scuole dell’infanzia e servizi di educazione e cura per la prima infanzia, Fondo Next Generation – EU e
+    prenotata la spesa di € 1.305.499,23;
+    che con Det. Dir. n. Reg. Gen 1031 del 19/09/2024 si è aggiudicato efficacemente il servizio di redazione del PFTE,
+    della Progettazione esecutiva e PSC dell’intervento in oggetto, all’o.e. Opera Studio Magni Paci Architetti, giusto id
+    121784 del bilancio 2024/2026, nell’esercizio 2025, già liquidata;
+    che con Det. Dir. n. Reg. Gen 1737 del 18/12/2024 si è assunto impegno di spesa per il pagamento dei diritti VV.FF.
+    per la valutazione del progetto esecutivo da parte del Comando Provinciale dei VV.FF. di Trapani, id. 124004,
+    bilancio di previsione 2024/2026, esercizio 2024, già liquidata;
+VISTA la D.G.M. n. 30 del 28/01/2025 con la quale si approvava il Progetto esecutivo per l’intervento denominato
+“REALIZZAZIONE DI UN ASILO NIDO IN CONTRADA BOSCO, PREVIA DEMOLIZIONE
+DELL'EDIFICIO SCOLASTICO ESISTENTE” - CUP B86F24000040006
+VISTA la Determina Dirigenziale R.G. n. 56 del 29/01/2025 di affidamento dei lavori a seguito della procedura di gara
+aperta ai sensi degli articoli 59 e 71 del d.lgs n. 36/2023 per la conclusione di un accordo quadro con più operatori
+economici per l’affidamento di lavori (og1 – og11 – os32) dell’intervento in oggetto a favore dell’R.T.I. PITAGORA
+S.R.L., PARTITA IVA N. 02775270123, RE.CO.MAN. S.R.L PARTITA IVA N. 08364800725, METALLEGNO
+S.R.L., PARTITA IVA N. 03119440836, CIG DERIVATO B557573940, con importo pari ad € 827.052,60 oltre iva ai
+sensi di legge e la rimodulazione del quadro economico;
+VISTA la Det. Liq. N 378 del 20/02/2025 con la quale si impegnavano le somme in favore di e- distribuzione spa per la
+
+                                                                                                                 Pagina 4/9
+rimozione del contatore identificato con POD. IT001E93412210, matricola contatore n. 355216 nell’area dell’intervento,
+C.da Bosco n. 413, Marsala, pari a €100,00 oltre IVA 22%, per complessivi € 122,00, così come previsto dall’art. 33
+dell’allegato C alla Delibera dell’Autorità di Regolazione per Energia Reti Ambiente 568/2019/R/eel, a garanzia delle
+attività di progettazione e sopralluogo da scontare al buon esito della richiesta;
+
+
+DATO ATTO che si è proceduto con verbale del 31/01/2025 alla consegna anticipata dei lavori in via d’urgenza;
+
+VISTO il contratto d’appalto relativo ai lavori per la “REALIZZAZIONE DI UN ASILO NIDO IN CONTRADA
+BOSCO, PREVIA DEMOLIZIONE DELL'EDIFICIO SCOLASTICO ESISTENTE CUP B86F24000040006, CIG
+Derivato B557573940, n. rep. 12132 del 26/03/2025, registrato presso l’A.E. di Marsala serie 1T n. 1617 il
+07/04/2025;
+
+Vista la Det. Dir. R.G. n. 265 del 25/03/2025 di affidamento a FiberCop Spa per lo spostamento di cavi telefonici
+presenti nell’area dell’intervento;
+
+Vista la Det. Dir. R.G. n. 861 del 23/04/2025 di liquidazione a favore della ditta Pitagora Srl a titolo di
+anticipazione del 20% (quota 82,79) dei lavori in oggetto, pari a € 150.637,70, ID 124701;
+
+Vista la Det. Dir. R.G. n. 878 del 28/04/2025 di liquidazione a favore della ditta Metallegno Srl a titolo di
+anticipazione del 20% (quota 17,21) dei lavori in oggetto, pari a € 31.313,87, ID 124701;
+
+Vista la Det. Dir. R.G. n. 578 del 21/05/2025 di affidamento diretto ai sensi dell’art. 50, comma 1 lett. b), sulla
+piattaforma telematica Maggioli Spa, (Trattativa diretta n. G00743), all’Operatore Economico Studio Tecnico
+Fragapane, p.iva 05809520827, rappresentante legale Ing. Fragapane Salvatore, c.f. FRGSVT79H08A089C,
+residente in Campofelice di Roccella (PA) Via Papa Giovanni XXIII n. 11, per l’incarico professionale di Direttore
+Operativo, misura e contabilità a supporto del Direttore dei lavori dell’intervento in oggetto, ;
+
+Viste le Determine di Liquidazioni per l’anno 2025 di seguito elencate:
+
+    -   Atto di Liquidazione n° 7 del 20/02/2025, in favore di E-distribuzione spa, in partita di giro, per €122,00;
+
+    -   Atto di Liquidazione n° 27 del 10/07/2025, in favore di 3ENERGY S.R.L., ID 121784, per €43.040,21;
+
+    -   Atto di Liquidazione n° 29 del 11/07/2025, in favore di OPERASTUDIO MAGNI PACI ARCHITETTI, ID
+        121748, per € 72.630,36;
+
+    -   Atto di Liquidazione n° 30 del 11/07/2025, in favore di DEL FEDELE MASSIMO, ID121748, per € 15.434,50;
+
+    -   Atti di Liquidazione n° 61 e 62 del 19/11/2025, relativi a compensi incentivanti prima fase, Gruppo di Lavoro
+        per complessivi €5.910,14;
+
+    -   Atto di Liquidazione n° 2 del 26/01/2026, in favore di Fibercop spa, ID 130788, per € 712,26;
+
+    -   Atto di Liquidazione n° 9 del 05/03/2026, in favore di Anac per affidamento progettazione, per €35,00.
+
+PRESO ATTO della DELIBERA DI GIUNTA MUNICIPALE n.72 del 02/03/2026 con la quale:
+
+    -    Si autorizza il dirigente a procedere alle modifiche degli importi del quadro economico ai sensi dell’art.
+        120 c.9 del D.lgs. 36/2023 consistenti in un aumento del 26,32 % rispetto al contratto stipulato per €
+        1.043.616,67 per lavori assoggettati al ribasso del 28,92% e oneri della sicurezza, come illustrati negli
+        elaborati tecnici di variante redatti ai sensi dell’art. 120 c.1 lett a) del Codice dei Contratti;
+
+    -   Si dà atto che le somme accantonate per il completamento dell’opera previste ai sensi dell’art. 120 del d.
+        lgs 36/2023 trovano copertura nelle somme derivanti dal ribasso d’asta consentendo di contenere l’importo
+        complessivo nei limiti dell’ammontare del finanziamento concesso;
+
+    -   Si approva il quadro economico dell’intervento rimodulato;
+
+Considerato necessario, altresì, l’aggiornamento del cronoprogramma di spesa secondo l’esigibilità dei lavori;
+
+
+                                                                                                               Pagina 5/9
+VISTE la L.R. N°30/2000; la L.R. N°7/2002; la L.R. N.48/1991; la L.R. N. 23/1998; la L.R. N. 10/1991;
+l’art. 18 del D.L. 22/06/2012 n. 83 convertito nella L. n. 134/2012; Il D. L.gs n. 33/2013;
+VISTI i decreti legislativi 267/2000 e del 165//2001;
+VISTO il vigente regolamento sull’ordinamento degli uffici e dei servizi;
+VISTO l’ordinamento degli enti locali in vigore;
+VISTA la struttura organizzativa dell'Ente come D.G.M. 93 del 24/03/2023modificata con D.G.M. 163 del
+30/05/2023;
+VISTO il regolamento dei controlli interni;
+Vista la L.R. 11.12.1991 n. 48;
+Visto l' O.R.E.L. vigente nella Regione Siciliana;
+Visto il D. Lgs n. 50/2016;
+Visto il D. Lgs. 36/2023;
+Visto il T.U.E.L.;
+Visto il D. Lgs. n. 118/2011;
+Visto il D. L. n. 19 del 12 marzo 2024 che dispone le modifiche legislative a seguito dello stralcio della M2C4I2.2 dal
+PNRR, giusta decisione di esecuzione del Consiglio UE- Ecofin dell’8 dicembre 2023;
+VISTO l’art. 3, comma 1, lett. D) del D.L. 174/2012, che ha sostituito l’art. 147 del TUEL come segue:
+Art. 147- bis. –(Controllo di regolarità amministrativa e contabile).- . Il controllo di regolarità amministrativa e contabile
+è assicurato, nella fase preventiva della formazione dell’atto, da ogni responsabile del servizio ed esercitato attraverso il
+rilascio del parere di regolarità tecnica attestante la regolarità e la correttezza dell’azione amministrativa...”
+PRESO ATTO, che l’art.15, comma 2, del regolamento dei controlli interni, approvato con deliberazione del Consiglio
+Comunale n. 3 /2013, nel recepire la su richiamata normativa, ribadisce che l’attestazione o parere di regolarità tecnica
+deve essere riportata anche nelle premesse delle determinazioni dirigenziali e degli atti sindacali (determine – ordinanze);
+PRESO ATTO, altresì, che il citato regolamento dei controlli interni chiarisce che il rilascio del parere di regolarità
+tecnica è subordinata alla verifica circa la conformità della determinazione ai criteri ed alle regole tecniche specifiche, il
+rispetto della normativa di settore e dei principi di carattere generale dell’ Pagina 8/9
+ordinamento, nonché dei principi di buona amministrazione ed opportunità ed infine il collegamento con gli obiettivi
+dell’Ente, nonché il rispetto delle procedure.
+Ritenuto che l'istruttoria preordinata all'emanazione del presente atto consente di attestare la regolarità e la correttezza di
+quest'ultimo ai sensi e per gli effetti di quanto disposto dall'art. 147 bis del D.Lgs. n. 267/2000 e s.m.i.;
+
+Vista la Determina Sindacale n. 25 del 28/07/2023 di conferimento dell’incarico dirigenziale all’Ing. Alessandro Putaggio;
+Vista la Determina Dirigenziale n. 557 del 31/05/2024 di conferimento dell’incarico di elevata qualificazione (ex
+posizioni organizzative) all’ Arch. Annalisa Bavetta;
+Dato atto che i sottoscrittori della presente deliberazione non versano in situazioni, neanche potenziali, di conflitto di
+interessi;
+
+Tutto ciò premesso:
+
+
+     PROPONE AL DIRIGENTE DELL’ UFFICIO SPECIALE ATTUAZIONE P.N.R.R., AGENDA URBANA E
+                                                                F.U.A.
+
+ •     che le premesse formano parte integrante e sostanziale della presente determinazione;
+
+ •     di approvare il QUADRO ECONOMICO dell’intervento come di seguito rimodulato:
+
+        REALIZZAZIONE DI UN ASILO NIDO IN CONTRADA BOSCO, PREVIA DEMOLIZIONE DELL'EDIFICIO SCOLASTICO ESISTENTE
+                                                 CUP B86F24000040006
+                                                       QUADRO ECONOMICO
+                                                                                ESECUTIVO
+                                                                Esecutivo
+                                                                                 post gara
+                                                              aggiudicazione                  Esecutivo post
+                                                                                   CIG:
+                                              ESECUTIVO            CIG:                            gara
+                                  DIP                                          B280C7AE21                     ESECUTIVO VARIANTE
+                                               completo        B280C7AE21                     Det. n. 578 del
+                                                                                Det. n. 265
+                                                              DET. N. 56 DEL                   21/05/2025
+                                                                                    del
+                                                               30/01/2025
+                                                                               25/03/2025
+A)    Importo dei Lavori
+ A1) OG1 - Edifici civili e
+                               450.781,48 €    671.907,16 €    671.907,16 €    671.907,16 €   671.907,16 €      728.087,50 €
+ industriali – Classifica II
+ A2) OG11 - Impianti
+                               307.145,96 €    265.039,89 €    265.039,89 €    265.039,89 €   265.039,89 €      511.904,31 €
+ tecnologici (OS 3, OS 28
+
+                                                                                                                      Pagina 6/9
+e OS 30) – Classifica II
+
+A3) OS32 - Strutture in
+                            154.642,48 €    194.705,60 €      194.705,60 €   194.705,60 €   194.705,60 €     194.705,60 €
+legno – Classifica I
+Oneri per la sicurezza
+non soggetti a ribasso
+                            136.885,49 €        22.673,90 €   22.673,90 €    22.673,90 €     22.673,90 €      23.833,75 €
+stimato 15 % importo
+lavori
+TOTALE                A     1.049.455,41    1.154.326,55      1.154.326,55   1.154.326,55
+                                                                                            1.154.326,55 €   1.458.531,16 €
+(A1+A2+A3+A4)                    €               €                 €              €
+Ribasso 28,92%                                                327.273,95 €   327.273,95 €   327.273,95 €     414.914,49 €
+
+Lavori post gara                                              827.052,60 €   827.052,60 €   827.052,60 €     1.043.616,67 €
+
+                                           B)     Somme a disposizione Amministrazione
+Accantonamenti in
+relazione alle
+modifiche di cui agli
+articoli 60 e 120,             0,00 €       314.465,96 €          0€            0,00 €          0,00 €           0,00 €
+comma 1, lettera a),
+IVA inclusa (281.779,53
++ IVA)
+Economia da Ribasso            0,00 €             0,00 €      327.273,95 €   327.273,95 €   327.273,95 €         0,00€
+Oneri di accesso in
+                               0,00 €           10.000,00 €   10.000,00 €    10.000,00 €     10.000,00 €      63.027,07 €
+discarica
+Incentivo funzioni
+tecniche art. 45            16.791,29 €         18.469,22 €   18.469,22 €    18.469,22 €     18.469,22 €      23.336,50 €
+D.Lgs.36/2023 (1,60 %)
+Spese tecniche per
+incarichi         esterni
+                            213.509,02 €        86.502,73 €    5.000,00 €    5.000,00 € €     5.000,00 €         0.00 €
+(escluso            oneri
+previdenziali e IVA)
+PFTE,     Progettazione
+                               0,00 €       106.006,29 €      106.006,29 €   106.006,29 €   106.006,29 €     106.006,29 €
+esecutiva e CSP
+Aggiornamento oneri
+professionali per PFTE e
+                               0,00 €           21.000,00 €      0,00 €         0,00 €          0,00 €        21.000,00 €
+Progettazione
+esecutiva e C.S.
+Contributo ANAC               660,00 €           660,00 €       660,00 €       660,00 €       660,00 €         660,00 €
+
+Imprevisti                   3.000,00 €           0,00 €         0,00 €         0,00 €          0,00 €           0,00€
+Collegio Consultivo
+                               0,00 €           3.000,00 €       0,00 €         0,00 €          0,00 €           0,00€
+Tecnico
+Oneri      previdenziali
+CNPAIA 4 % su Spese            0,00 €           8.540,36 €     4.440,25 €     4.440,25 €      4.440,25 €       6.426,1 5€
+Tecniche
+IVA ed oneri spese
+tecniche incarichi          48.850,86 €         48.850,86 €   25.398,24 €    25.398,24 €     25.398,24 €      36.757,59 €
+esterni
+IVA Lavori                  104.945,54 €    115.432,66 €      82.705,26 €    82.705,26 €     82.705,26 €     104.361,67 €
+Economia IVA da
+                               0,00 €             0,00 €      32.727,40 €    31.955,65 €      6.579,65 €         0.00 €
+Ribasso
+Altri costi
+                             2.787,88 €           0,00 €        266,79 €      1.038,54 €      1.038,54 €       1.160,54 €
+
+Direttore Operativo              -                   -                            -          25.376,00 €      20.000,00 €
+Perizia di variante e
+aggiornamento                    -                   -                            -               -           13.647,52 €
+parcella D.O.
+TOTALE B                    390.544,59 €    732.928,09 €      612.947,40 €   612.947,40 €   612.947,40 €     396.383,33 €
+                            1.440.000,00    1.887.254,64      1.440.000,00   1.440.000,00
+TOTALE A+B                                                                                  1.440.000,00 €   1.440.000,00 €
+                                 €               €                 €              €
+
+
+
+                                                                                                                    Pagina 7/9
+Di approvare le modifiche contrattuali come autorizzate dalla citata Del. G.M. n. 72 del 02/03/2026, ai sensi dell’art.
+120 del D. Lgs 36/2023, comportanti un incremento del 26,32% dell’importo dei lavori;
+Di approvare il cronoprogramma di spesa,per l’anno 2025 in Corso di reimputazione quale parte integrante e
+sostanziale del presente provvedimento, relativi ai lavori dell’intervento denominato “REALIZZAZIONE DI UN
+ASILO NIDO IN CONTRADA BOSCO, PREVIA DEMOLIZIONE DELL'EDIFICIO SCOLASTICO
+ESISTENTE” - CUP B86F24000040006, come rimodulato a seguito della variante secondo quanto segue:
+
+
+                     PITAGORA S.R.L., Partita IVA n. 02775270123, RE.CO.MAN. S.R.L Partita IVA n.
+ Creditore
+                     08364800725, METALLEGNO S.R.L., Partita IVA n. 03119440836
+                     Esecuzione lavori di Realizzazione di un asilo nido in contrada Bosco, previa demolizione dell'edificio
+ Causale
+                     scolastico esistente”
+ Importo             €966.026,77 compresa IVA al 10%
+ CIG                 B557573940                                    CUP: B86F24000040006
+
+
+
+
+ Eserc.finanz.        2025             In Corso di reimputazione 2026
+ Cap./Art.            694120           Descrizione           (PNRR) Realizzazione di un asilo nido in contrada Bosco, previa
+                                                             demolizione dell'edificio scolastico esistente
+
+ Missione             04                  Programma          01          Titolo          2              Macroagg.          02
+ PdCfinanz.                                                  U.2.02.01.09.003
+ Importo              €. 966.026,77 (lavori compreso iva al 10% decurtati dell’anticipazione di €181.951,57)
+
+
+ Eserc.finanz.       2025           Somme in amministrazione in corso di
+                                    reimputazione 2026
+ Cap./Art.           694120         Descrizione            (PNRR) Realizzazione di un asilo nido in contrada Bosco,
+                                                           previa demolizione dell'edificio scolastico esistente
+
+ Missione            04                  Programma         01         Titolo         2               Macroagg.        02
+ PdCfinanz.                                                U.2.02.01.09.003
+ Importo             €. 153.885,19 (decurtati delle somme già liquidate per un totale di €138.136,47)
+
+
+ •    di stabilire, ai sensi e per gli effetti di cui all’articolo 9 del decreto legge n. 78/2009 (conv. in legge n.102/2009),
+      che il programma dei pagamenti è compatibile con gli stanziamenti di bilancio e con i vincoli di finanza pubblica:
+
+                                Data scadenza pagamento                Importo
+                                2026                                   € 1.119.911,96
+
+ •    di attestare la regolarità e correttezza del presente atto ai sensi e per gli effetti di quanto dispone l’art.147 bis del
+      decreto lgs. 267/2000;
+
+ •    di dare atto che il R.U.P. della procedura in oggetto è l’arch. Annalisa Bavetta, ai sensi dell’art. 15 del D. Lgs.
+      36/2023, giusta Det. Dir. n. reg. gen.600 del 11/06/2024;
+
+ •    di dare atto che i sottoscrittori della presente non versano in situazione di conflitto di interesse neanche potenziale
+      nei confronti del presente provvedimento;
+
+di dare atto che la pubblicazione per estratto nella sezione “Archivio atti amministrativi” ai sensi dell’art.18 della legge
+regionale 22/2008, come modificato dall’art.6 della legge regionale 11/2015, avverrà automaticamente, mentre la
+pubblicazione nella sezione “Amministrazione Trasparente” sarà curata dal responsabile dell'istruttoria del presente
+provvedimento.
+
+
+
+                                                                                                                    Pagina 8/9
+Il Responsabile del Procedimento:F.to Arch. Annalisa Bavetta
+Responsabile di E.Q. Arch. Annalisa Bavetta
+
+
+
+Marsala,                                                           Il Dirigente
+                                                       ALESSANDRO PUTAGGIO / ArubaPEC S.p.A.
+
+                  L’originale del presente documento è stato sottoscritto con firma digitale
+
+
+
+
+                                                                                               Pagina 9/9
+
