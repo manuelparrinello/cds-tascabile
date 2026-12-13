@@ -1,0 +1,284 @@
+{
+ "_nota": "Regole permanenti della circolazione a Marsala. Ogni scheda indica le fonti; ciò che non è confermato da un atto ufficiale è in 'da_verificare'. Fa fede il provvedimento del Comando di Polizia Municipale.",
+ "aggiornato": "2026-12-13",
+ "regole": {
+  "ztl-centro": {
+   "titolo": "ZTL del centro storico",
+   "sottotitolo": "Via Garibaldi, Via XI Maggio e traverse",
+   "motivo": "Tutela del centro storico, della pavimentazione storica e della sicurezza dei pedoni",
+   "periodo": {
+    "testo": "Permanente · in vigore dal 2017, varchi elettronici dal 2024"
+   },
+   "permanente": true,
+   "misure": [
+    {
+     "tipo": "ztl",
+     "orari": "orari da verificare",
+     "dettagli": "Accesso consentito solo ai veicoli autorizzati dal Comando di Polizia Municipale (permesso con targa registrata).",
+     "luoghi": [
+      {
+       "strada": "Via Garibaldi"
+      },
+      {
+       "strada": "Piazza della Repubblica"
+      },
+      {
+       "strada": "Via XI Maggio"
+      },
+      {
+       "strada": "Piazza Matteotti",
+       "nota": "tratto tra Via Bilardello e Via XI Maggio"
+      },
+      {
+       "strada": "Via Abele Damiani"
+      },
+      {
+       "strada": "Via Ludovico Anselmi Correale"
+      },
+      {
+       "strada": "Via Vaccari"
+      },
+      {
+       "strada": "Via Mario Rapisardi"
+      },
+      {
+       "strada": "Via Fici",
+       "nota": "tratto finale"
+      },
+      {
+       "strada": "Via Sarzana",
+       "nota": "tratto finale"
+      },
+      {
+       "strada": "Via Eliodoro Lombardi"
+      },
+      {
+       "strada": "Via Salinisti"
+      },
+      {
+       "strada": "Via San Rocco"
+      },
+      {
+       "strada": "Via Frazzitta",
+       "nota": "non presente sulla mappa OpenStreetMap",
+       "solo_elenco": true
+      },
+      {
+       "strada": "Via della Gancia"
+      },
+      {
+       "strada": "Via Roma",
+       "da": "Via Itria",
+       "a": "Via Giulio Anca Omodei"
+      }
+     ]
+    },
+    {
+     "tipo": "varco",
+     "orari": "controllo elettronico",
+     "dettagli": "Cinque varchi con telecamere (sistema Autosc@n ZTL), attivati con l'ordinanza n. 447 del 01/11/2024. Gli accessi non autorizzati sono accertati da remoto.",
+     "luoghi": [
+      {
+       "strada": "Via Garibaldi",
+       "incrocio": "Piazza Mameli",
+       "nota": "Porta Garibaldi"
+      },
+      {
+       "strada": "Via Garibaldi",
+       "incrocio": "Via Abele Damiani"
+      },
+      {
+       "strada": "Via Roma",
+       "incrocio": "Via Stefano Bilardello"
+      },
+      {
+       "strada": "Via XI Maggio",
+       "incrocio": "Via Ludovico Anselmi Correale"
+      },
+      {
+       "strada": "Via XI Maggio",
+       "incrocio": "Via Caturca"
+      }
+     ]
+    },
+    {
+     "tipo": "limitazione_mezzi",
+     "orari": "sempre (ord. 265/2025, dal 10/04/2025)",
+     "dettagli": "Nelle vie della ZTL è vietata la circolazione dei veicoli per trasporto merci (categoria N e seguenti, art. 47 c. 2 lett. c) e dei loro rimorchi. Per il trasporto persone sono ammessi solo i veicoli di categoria M1. Le consegne si fanno a mano o con piccoli veicoli elettrici L2e, L5e, L7e autorizzati, dalle 5:00 alle 11:30 e dalle 14:00 alle 17:00.",
+     "luoghi": []
+    },
+    {
+     "tipo": "carico_scarico",
+     "orari": "giorni non festivi, 9–12 e 15–17",
+     "dettagli": "Stalli per carico e scarico merci a servizio della ZTL (ord. 265/2025).",
+     "luoghi": [
+      {
+       "strada": "Piazza Sutera",
+       "nota": "presso il civico 1, veicoli fino a 3,5 t",
+       "solo_elenco": true
+      },
+      {
+       "strada": "Via Frisella",
+       "incrocio": "Via Sarzana",
+       "nota": "dal civico 34 fino all'incrocio con Via Sarzana"
+      },
+      {
+       "strada": "Piazza del Popolo",
+       "incrocio": "Via Buscemi",
+       "nota": "presso il civico 49, poco prima dell'incrocio con Via Buscemi"
+      },
+      {
+       "strada": "Viale Isonzo",
+       "incrocio": "Piazza della Vittoria",
+       "nota": "presso l'incrocio con Piazza della Vittoria"
+      },
+      {
+       "strada": "Via Bottino",
+       "nota": "presso il civico 32, lasciando libera l'uscita di emergenza dell'edificio comunale",
+       "solo_elenco": true
+      },
+      {
+       "strada": "Via dei Mille",
+       "nota": "presso i civici 34–38",
+       "solo_elenco": true
+      },
+      {
+       "strada": "Via Scipione l'Africano",
+       "nota": "presso il civico 17",
+       "solo_elenco": true
+      },
+      {
+       "strada": "Piazza F. Maggio",
+       "nota": "dietro l'uscita posteriore della Chiesa Madre",
+       "solo_elenco": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Polizia e mezzi di soccorso in emergenza.",
+    "Veicoli autorizzati dal Comando con permesso e targa registrata. Categorie previste nel 2017: velocipedi, persone con disabilità, enti pubblici, taxi e NCC, residenti, titolari di garage, clienti di strutture ricettive nella ZTL, carico/scarico e corrieri, artigiani e imprese edili, trasporto valori e medicinali, medici e veterinari, onoranze funebri, stampa, autorità civili ed ecclesiastiche.",
+    "Consegne merci: solo L2e, L5e, L7e elettrici autorizzati, 5:00–11:30 e 14:00–17:00 (ord. 265/2025).",
+    "Permessi speciali in deroga per necessità accertate (es. traslochi), rilasciati dal Comando."
+   ],
+   "da_sapere": [
+    "Transito senza autorizzazione: art. 7 c. 9 e 14 CdS. Sosta nella ZTL: art. 158 c. 2 lett. l), da contestare insieme al transito.",
+    "I varchi registrano l'accesso: la violazione si accerta anche senza fermo e si notifica al proprietario.",
+    "Gli stalli di carico/scarico sono riservati solo nelle fasce indicate; fuori fascia valgono le regole ordinarie della sosta."
+   ],
+   "da_verificare": [
+    "Orari della ZTL: non ho trovato l'atto ufficiale. Un sito non istituzionale riporta «tutti i giorni 0–24». Controlla i cartelli ai varchi.",
+    "Elenco aggiornato delle categorie autorizzate: quello riportato è del 2017.",
+    "Numero e data dell'ordinanza istitutiva della ZTL."
+   ],
+   "inf": [
+    "ztl",
+    "sosta-ztl",
+    "sosta-carico-scarico"
+   ],
+   "fonti": [
+    {
+     "titolo": "Ordinanza n. 265 del 24/03/2025 – limitazione della circolazione nelle ZTL",
+     "url": "https://www.comune.marsala.tp.it/s3/3885/allegati/limitazioni-al-transito-ztl-centro-storico-marsala.pdf"
+    },
+    {
+     "titolo": "Comune di Marsala – Nuove regole per la ZTL (25/03/2025)",
+     "url": "https://www.comune.marsala.tp.it/it/news/nuove-regole-per-la-ztl-piu-sicurezza-e-manutenzione-delle-basole-ampliati-gli-spazi-carico-scarico-merci?type=2"
+    },
+    {
+     "titolo": "Comune di Marsala – Nuova videosorveglianza della ZTL",
+     "url": "https://www.comune.marsala.tp.it/it/news/nuova-videosorveglianza-della-ztl"
+    },
+    {
+     "titolo": "TP24 – ZTL: strade, categorie, deroghe, sanzioni (06/07/2017)",
+     "url": "https://www.tp24.it/2017/07/06/cittadinanza/marsala-lunedi-ripristino-strade-interessate-categorie-deroghe-sanzioni/111172"
+    }
+   ]
+  },
+  "ztl-cammareri": {
+   "titolo": "ZTL Via Cammareri Scurti e Via Zizzo",
+   "sottotitolo": "Zona della movida dietro la Chiesa Madre",
+   "motivo": "Zona di aggregazione con numerosi locali",
+   "periodo": {
+    "testo": "Dall'11 maggio 2024 · orari da verificare"
+   },
+   "permanente": true,
+   "misure": [
+    {
+     "tipo": "ztl",
+     "orari": "orari da verificare",
+     "dettagli": "Circolazione interdetta nell'area, salvo le deroghe.",
+     "luoghi": [
+      {
+       "strada": "Via Cammareri Scurti",
+       "da": "Via XI Maggio",
+       "a": "Via Garraffa"
+      },
+      {
+       "strada": "Piazza Filippo Milazzo Maggio"
+      },
+      {
+       "strada": "Via Zizzo"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli in emergenza.",
+    "Titolari di passi carrabili nell'area interdetta.",
+    "Veicoli che trasportano persone con disabilità."
+   ],
+   "da_sapere": [
+    "Transito senza autorizzazione: art. 7 c. 9 e 14 CdS."
+   ],
+   "da_verificare": [
+    "Numero e data dell'ordinanza, orari e giorni di vigenza.",
+    "Se la misura è ancora in vigore: la notizia è del maggio 2024."
+   ],
+   "inf": [
+    "ztl",
+    "sosta-ztl"
+   ],
+   "fonti": [
+    {
+     "titolo": "TP24 – Da sabato nuova ZTL in centro storico (09/05/2024)",
+     "url": "https://www.tp24.it/2024/05/09/istituzioni/marsala-da-sabato-nuova-ztl-in-centro-storico-ecco-dove/203729"
+    }
+   ]
+  },
+  "strisce-blu": {
+   "titolo": "Sosta a pagamento (strisce blu)",
+   "sottotitolo": "Regole generali",
+   "motivo": "",
+   "periodo": {
+    "testo": "Permanente · vie, orari e tariffe da verificare"
+   },
+   "permanente": true,
+   "misure": [],
+   "deroghe": [
+    "Veicoli a propulsione esclusivamente elettrica: sosta gratuita su tutti gli stalli blu del Comune (Giunta, giugno 2025).",
+    "Sosta libera fino a 15 minuti sulle strisce blu (ordinanza del Sindaco); oltre, senza titolo, si contesta la violazione.",
+    "Stalli per persone con disabilità: restano riservati agli aventi diritto con contrassegno."
+   ],
+   "da_sapere": [
+    "Pagamento con tagliandi «park card», abbonamento mensile o app (MyCicero, Telepass, A-Tono).",
+    "Parcheggio Signorino: 0,75 € l'ora, tutti i giorni dalle 9 alle 20 (da giugno 2025)."
+   ],
+   "da_verificare": [
+    "Elenco delle vie con stalli blu, fasce orarie e tariffe in vigore: le ultime fonti ufficiali trovate sono vecchie (9–13 e 16–20 nei feriali).",
+    "Numero e data dell'ordinanza sulla sosta libera di 15 minuti."
+   ],
+   "inf": [],
+   "fonti": [
+    {
+     "titolo": "Marsala Live – Sosta libera sulle strisce blu per auto elettriche (24/06/2025)",
+     "url": "https://www.marsalalive.it/2025/06/24/strisce-blu-marsala-elettriche/"
+    },
+    {
+     "titolo": "Comune di Marsala (archivio) – Strisce blu: sosta a pagamento attiva",
+     "url": "https://archivio.comune.marsala.tp.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/21037"
+    }
+   ]
+  }
+ }
+}

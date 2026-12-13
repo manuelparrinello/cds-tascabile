@@ -140,18 +140,15 @@ def ritaglia(segs, A, B):
     return out
 
 
-def main():
-    sintesi = json.load(open("data/ordinanze-sintesi.json", encoding="utf-8"))["sintesi"]
-    try:
-        strade = Strade(json.load(open("scripts/strade-marsala.json", encoding="utf-8")))
-    except FileNotFoundError:
-        print("Mappa strade assente: esegui prima scripts/build_strade.py")
-        return
-    geo, non_trovati = {}, []
-    for oid, s in sintesi.items():
+def geo_di(schede, strade, non_trovati):
+    """Per ogni scheda (sintesi di ordinanza o regola permanente) calcola i tracciati delle misure."""
+    geo = {}
+    for oid, s in schede.items():
         feats = []
         for mi, mis in enumerate(s.get("misure", [])):
             for lu in mis.get("luoghi", []):
+                if lu.get("solo_elenco"):
+                    continue  # luogo indicato solo a testo (es. "presso il civico 32"): non si disegna
                 nome = strade.trova(lu["strada"])
                 f = {"m": mi, "nome": lu["strada"], "trovato": bool(nome)}
                 if not nome:
@@ -160,6 +157,16 @@ def main():
                 e = strade.data[nome]
                 segs = e["seg"]
                 f["tipo"] = e["tipo"]
+                if lu.get("incrocio"):
+                    # punto preciso: incrocio tra la strada e un'altra (varchi, stalli)
+                    nx = strade.trova(lu["incrocio"])
+                    d, P = punto_vicino(segs, strade.data[nx]["seg"]) if nx else (1e18, None)
+                    if P and d < 80:
+                        f["coords"] = [[P]]; f["tipo"] = "punto"
+                    else:
+                        f["trovato"] = False
+                        non_trovati.append(f"{oid}: {lu['strada']} x {lu['incrocio']}")
+                    feats.append(f); continue
                 if lu.get("da") and lu.get("a") and e["tipo"] == "linea":
                     na, nb = strade.trova(lu["da"]), strade.trova(lu["a"])
                     if na and nb:
@@ -174,10 +181,27 @@ def main():
                 f["coords"] = segs
                 feats.append(f)
         geo[oid] = feats
-    json.dump(geo, open("data/ordinanze-geo.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    print(f"mappe: {len(geo)} ordinanze; luoghi non trovati: {len(non_trovati)}")
-    for n in non_trovati:
-        print("  non trovato:", n)
+    return geo
+
+
+def main():
+    try:
+        strade = Strade(json.load(open("scripts/strade-marsala.json", encoding="utf-8")))
+    except FileNotFoundError:
+        print("Mappa strade assente: esegui prima scripts/build_strade.py")
+        return
+    for src, dst, chiave in [("data/ordinanze-sintesi.json", "data/ordinanze-geo.json", "sintesi"),
+                             ("data/regole-marsala.json", "data/regole-geo.json", "regole")]:
+        try:
+            schede = json.load(open(src, encoding="utf-8"))[chiave]
+        except FileNotFoundError:
+            continue
+        non_trovati = []
+        geo = geo_di(schede, strade, non_trovati)
+        json.dump(geo, open(dst, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        print(f"{dst}: {len(geo)} schede; luoghi non trovati: {len(non_trovati)}")
+        for n in non_trovati:
+            print("  non trovato:", n)
 
 
 if __name__ == "__main__":

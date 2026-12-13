@@ -757,6 +757,9 @@ const MIS = {
   obbligo_direzione: { l: 'Obbligo di direzione', c: '#0d9488', inf: 'segnaletica' },
   limitazione_mezzi: { l: 'Limitazione mezzi pesanti', c: '#475569', inf: 'ordinanza-comunale' },
   stallo_riservato: { l: 'Stallo riservato', c: '#0284c7', inf: 'sosta-disabili' },
+  ztl: { l: 'Zona a traffico limitato', c: '#92400e', inf: 'ztl' },
+  varco: { l: 'Varco elettronico', c: '#111827' },
+  carico_scarico: { l: 'Stallo carico e scarico', c: '#ca8a04', inf: 'sosta-carico-scarico' },
   altro: { l: 'Altra disciplina', c: '#64748b' },
 };
 const misInfo = t => MIS[t] || MIS.altro;
@@ -782,6 +785,11 @@ function loadOrdExtra() {
   return ordExtraPromise ||= Promise.all([loadJSON('data/ordinanze-sintesi.json', { sintesi: {} }), loadJSON('data/ordinanze-geo.json', {})])
     .then(([s, g]) => { DATA.ordSint = s.sintesi || {}; DATA.ordGeo = g || {}; });
 }
+let regolePromise = null;
+function loadRegole() {
+  return regolePromise ||= Promise.all([loadJSON('data/regole-marsala.json', { regole: {} }), loadJSON('data/regole-geo.json', {})])
+    .then(([r, g]) => { DATA.regole = r; DATA.regoleGeo = g || {}; });
+}
 let leafletPromise = null;
 function loadLeaflet() {
   if (window.L) return Promise.resolve();
@@ -798,7 +806,7 @@ async function disegnaMappa(el, items) {
   const b = L.latLngBounds([]), bu = L.latLngBounds([]);
   const extraurbano = n => /^(contrada|c\/da|ss|sp|s\.s|strada statale|strada provinciale)/i.test(n || '');
   // la sosta va sotto (fascia larga e trasparente), le altre misure sopra (linea piena)
-  const ordine = f => f.mt === 'divieto_sosta_rimozione' ? 0 : 1;
+  const ordine = f => f.mt === 'divieto_sosta_rimozione' || f.mt === 'ztl' ? 0 : f.tipo === 'punto' ? 2 : 1;
   const tutte = items.flatMap(it => (it.feats || []).map(f => ({ ...f, mt: (it.s.misure[f.m] || {}).tipo, it })));
   tutte.sort((x, y) => ordine(x) - ordine(y));
   for (const f of tutte) {
@@ -808,12 +816,14 @@ async function disegnaMappa(el, items) {
       const m = s.misure[f.m]; if (!m) continue;
       if (soloAttive && !misAttiva(m, s)) continue;
       const mi = misInfo(m.tipo);
-      const pop = `<b>${esc(mi.l)}</b><br>${esc(f.nome)}${m.orari ? '<br>' + esc(m.orari) : ''}${items.length > 1 ? `<br><a href="#/ord/${id}">Apri la sintesi ›</a>` : ''}`;
+      const pop = `<b>${esc(mi.l)}</b><br>${esc(f.nome)}${m.orari ? '<br>' + esc(m.orari) : ''}${items.length > 1 ? `<br><a href="${f.it.href || '#/ord/' + id}">Apri la scheda ›</a>` : ''}`;
       for (const seg of f.coords) {
         let lay;
-        if (seg.length === 1) lay = L.circleMarker(seg[0], { radius: 9, color: mi.c, weight: 3, fillOpacity: .35 });
+        if (seg.length === 1) lay = f.tipo === 'punto'
+          ? L.circleMarker(seg[0], { radius: 8, color: '#fff', weight: 3, fillColor: mi.c, fillOpacity: 1 })
+          : L.circleMarker(seg[0], { radius: 9, color: mi.c, weight: 3, fillOpacity: .35 });
         else if (f.tipo === 'area') lay = L.polygon(seg, { color: mi.c, weight: 3, fillOpacity: .3 });
-        else lay = f.mt === 'divieto_sosta_rimozione'
+        else lay = f.mt === 'divieto_sosta_rimozione' || f.mt === 'ztl'
           ? L.polyline(seg, { color: mi.c, weight: 14, opacity: .45, lineCap: 'butt', dashArray: f.tratto_non_trovato ? '10 8' : null })
           : L.polyline(seg, { color: mi.c, weight: 5, opacity: .95, dashArray: f.tratto_non_trovato ? '8 8' : null });
         lay.bindPopup(pop).addTo(map);
@@ -855,10 +865,11 @@ function viewMarsala(params) {
   const { meta = {}, ordinanze = [] } = DATA.ord;
   const q = params.get('q') || '';
   const vista = params.get('v') || 'oggi';
+  if (vista === 'regole') return viewRegole(ordinanze.length);
   const attive = ordinanze.filter(o => { const st = statoOrd(DATA.ordSint[o.id]); return st && st.k === 'attiva'; });
   const prossime = ordinanze.filter(o => { const st = statoOrd(DATA.ordSint[o.id]); return st && st.k === 'futura'; });
   view.innerHTML = `
-  <div class="chips seg"><a class="chip ${vista === 'oggi' ? 'sel' : ''}" href="#/marsala?v=oggi">In vigore oggi · ${attive.length}</a><a class="chip ${vista === 'tutte' ? 'sel' : ''}" href="#/marsala?v=tutte">Tutte · ${ordinanze.length}</a></div>
+  <div class="chips seg"><a class="chip ${vista === 'oggi' ? 'sel' : ''}" href="#/marsala?v=oggi">In vigore oggi · ${attive.length}</a><a class="chip ${vista === 'tutte' ? 'sel' : ''}" href="#/marsala?v=tutte">Tutte · ${ordinanze.length}</a><a class="chip ${vista === 'regole' ? 'sel' : ''}" href="#/marsala?v=regole">Regole fisse</a></div>
   ${vista === 'oggi' ? `
     <div class="mapbox" id="mapAll"></div>
     <div class="legend">${Object.entries(MIS).filter(([k]) => attive.some(o => DATA.ordSint[o.id].misure.some(m => m.tipo === k))).map(([k, v]) => `<span><i style="background:${v.c}"></i>${esc(v.l)}</span>`).join('')}</div>
@@ -923,6 +934,62 @@ function viewOrd(id) {
   if ($('#mapOrd')) disegnaMappa($('#mapOrd'), [{ id, s, feats }]);
   window.scrollTo(0, 0);
 }
+/* ---------- regole permanenti (ZTL, strisce blu…) ---------- */
+function regolaCard(id, r) {
+  return `<a class="card item ordc" href="#/regola/${id}"><div class="row"><div class="grow">
+    <div class="kicker">Regola permanente${r.da_verificare?.length ? ' <span class="badge acc">in parte da verificare</span>' : ''}</div>
+    <div class="ttl">${esc(r.titolo)}</div><div class="sub">${esc(r.sottotitolo || r.periodo?.testo || '')}</div>
+    <div class="mchips">${[...new Set(r.misure.map(m => m.tipo))].map(t => `<span class="mchip" style="--c:${misInfo(t).c}">${esc(misInfo(t).l)}</span>`).join('')}</div>
+    </div>${ICON.chev}</div></a>`;
+}
+function viewRegole(nTutte) {
+  setTitle('Ordinanze Marsala'); setTab('marsala');
+  if (!DATA.regole) { view.innerHTML = '<div class="loading">Caricamento…</div>'; loadRegole().then(() => { if (/v=regole/.test(location.hash)) viewRegole(nTutte); }); return; }
+  const R = DATA.regole.regole || {}, ids = Object.keys(R);
+  const conMappa = ids.filter(id => (DATA.regoleGeo[id] || []).some(f => f.coords));
+  const tipi = [...new Set(conMappa.flatMap(id => R[id].misure.map(m => m.tipo)))];
+  view.innerHTML = `
+  <div class="chips seg"><a class="chip" href="#/marsala?v=oggi">In vigore oggi</a><a class="chip" href="#/marsala?v=tutte">Tutte · ${nTutte}</a><a class="chip sel" href="#/marsala?v=regole">Regole fisse</a></div>
+  <div class="mapbox" id="mapReg"></div>
+  <div class="legend">${tipi.map(t => `<span><i style="background:${misInfo(t).c}"></i>${esc(misInfo(t).l)}</span>`).join('')}</div>
+  <div class="section-title">Regole permanenti · ${ids.length}</div>
+  <div class="list">${ids.map(id => regolaCard(id, R[id])).join('')}</div>
+  <p class="foot">Raccolte dagli atti pubblicati dal Comune e dalla stampa locale (aggiornate al ${esc(fmtDate(DATA.regole.aggiornato))}). Ogni scheda indica le fonti e cosa resta da verificare: fa fede il provvedimento del Comando.</p>`;
+  disegnaMappa($('#mapReg'), conMappa.map(id => ({ id, s: R[id], feats: DATA.regoleGeo[id], href: '#/regola/' + id })));
+}
+function viewRegola(id) {
+  setTab('marsala');
+  if (!DATA.regole) { setTitle('Regola', true); view.innerHTML = '<div class="loading">Caricamento…</div>'; loadRegole().then(() => { if (location.hash.startsWith('#/regola/')) viewRegola(id); }); return; }
+  const s = (DATA.regole.regole || {})[id];
+  if (!s) { setTitle('Regola', true); view.innerHTML = '<div class="empty"><p>Scheda non trovata.</p></div>'; return; }
+  setTitle(s.titolo, true);
+  const feats = DATA.regoleGeo[id] || [];
+  const nonTrov = feats.filter(f => !f.trovato).map(f => f.nome);
+  const contest = s.inf && s.inf.length ? s.inf : [...new Set(s.misure.map(m => m.inf || misInfo(m.tipo).inf).filter(Boolean))];
+  view.innerHTML = `
+  <div class="inf-head"><span class="stato big" style="--c:#16a34a">Permanente</span><h2>${esc(s.titolo)}</h2>
+    <div class="crumbs">${esc(s.sottotitolo || '')}${s.motivo ? ' · ' + esc(s.motivo) : ''}</div></div>
+  <div class="citbox" style="font-size:16px;font-weight:700"><span>${esc(s.periodo?.testo || '')}</span></div>
+  ${s.da_verificare?.length ? `<div class="callout"><b>Da verificare</b><ul class="plain">${s.da_verificare.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : ''}
+  ${feats.some(f => f.coords) ? `<div class="mapbox" id="mapReg1"></div>
+    <div class="legend">${[...new Set(s.misure.filter(m => (m.luoghi || []).length).map(m => m.tipo))].map(t => `<span><i style="background:${misInfo(t).c}"></i>${esc(misInfo(t).l)}</span>`).join('')}</div>` : ''}
+  ${nonTrov.length ? `<p class="hint">Non disegnati sulla mappa: ${nonTrov.map(esc).join(', ')}.</p>` : ''}
+  ${s.misure.length ? `<div class="section-title">Cosa prevede</div>` : ''}
+  <div class="list">${s.misure.map(m => { const mi = misInfo(m.tipo); return `
+    <div class="card misura" style="--c:${mi.c}">
+      <div class="mh"><span class="mt">${esc(mi.l)}</span>${m.orari ? `<span class="mo">${esc(m.orari)}</span>` : ''}</div>
+      ${m.dettagli ? `<div class="md">${esc(m.dettagli)}</div>` : ''}
+      ${(m.luoghi || []).length ? `<ul class="luoghi">${m.luoghi.map(l => `<li><b>${esc(l.strada)}</b>${l.incrocio ? ` · incrocio con ${esc(l.incrocio)}` : ''}${l.da ? ` · da ${esc(l.da)} a ${esc(l.a || '')}` : ''}${l.nota ? `<span> · ${esc(l.nota)}</span>` : ''}</li>`).join('')}</ul>` : ''}
+    </div>`; }).join('')}</div>
+  ${s.deroghe?.length ? `<div class="section-title">Chi può passare o sostare</div><div class="card note" style="color:var(--text)"><ul class="plain">${s.deroghe.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>` : ''}
+  ${s.da_sapere?.length ? `<div class="section-title">Da sapere</div>${s.da_sapere.map(d => `<div class="callout">${esc(d)}</div>`).join('')}` : ''}
+  ${contest.length ? `<div class="section-title">Cosa contestare</div>${infChips(contest)}` : ''}
+  ${s.fonti?.length ? `<div class="section-title">Fonti</div><div class="list">${s.fonti.map(f => `<a class="card item" href="${esc(f.url)}" target="_blank" rel="noopener"><div class="row"><div class="grow"><div class="ttl" style="font-size:15px">${esc(f.titolo)}</div></div>${ICON.ext}</div></a>`).join('')}</div>` : ''}
+  <div class="toolbar" style="margin-top:16px">${segnalaBtn('regola ' + s.titolo)}</div>
+  <p class="foot">Scheda di consultazione: fa fede il provvedimento del Comando di Polizia Municipale.</p>`;
+  if ($('#mapReg1')) disegnaMappa($('#mapReg1'), [{ id, s, feats }]);
+  window.scrollTo(0, 0);
+}
 function fmtDateTime(s) { const d = new Date(s); return isNaN(d) ? s : d.toLocaleString('it-IT', { dateStyle: 'short', timeStyle: 'short' }); }
 
 function viewFavs() {
@@ -973,6 +1040,7 @@ function route() {
     case 'procedure': return viewProcList();
     case 'proc': return viewProc(p[1]);
     case 'ord': return viewOrd(p[1]);
+    case 'regola': return viewRegola(p[1]);
     case 'infrazioni': return viewInfList(params);
     case 'codice': return viewCodice();
     case 'marsala': return viewMarsala(params);
@@ -1002,7 +1070,7 @@ window.addEventListener('hashchange', route);
     // aggiorna la vista corrente con il testo del Codice, senza perdere quanto scritto nella ricerca
     const q = document.getElementById('q');
     if (q && location.hash.startsWith('#/cerca')) q.dispatchEvent(new Event('input'));
-    else if (!/^#\/(proc|procedure|marsala|preferiti)/.test(location.hash)) route();
+    else if (!/^#\/(proc|procedure|marsala|regola|preferiti)/.test(location.hash)) route();
   });
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     const hadController = !!navigator.serviceWorker.controller;
