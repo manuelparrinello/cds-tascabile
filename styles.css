@@ -396,3 +396,6 @@ ul.plain { margin: 0; padding-left: 18px; } ul.plain li { margin: 4px 0; }
 /* la regola generale delle icone non deve toccare il livello vettoriale della mappa */
 .leaflet-container svg { width: auto; height: auto; max-width: none !important; fill: none; stroke: none; }
 .leaflet-container .leaflet-control-zoom a { color: #222; }
+
+/* pallino scuro in legenda (varchi): anello chiaro per vederlo anche col tema scuro */
+.legend i[style*='#111827'] { box-shadow: 0 0 0 2px #fff, 0 0 0 3px #11182755; }

@@ -759,6 +759,7 @@ const MIS = {
   stallo_riservato: { l: 'Stallo riservato', c: '#0284c7', inf: 'sosta-disabili' },
   ztl: { l: 'Zona a traffico limitato', c: '#92400e', inf: 'ztl' },
   varco: { l: 'Varco elettronico', c: '#111827' },
+  divieto_merci: { l: 'Divieto veicoli merci', c: '#475569', inf: 'ordinanza-comunale' },
   carico_scarico: { l: 'Stallo carico e scarico', c: '#ca8a04', inf: 'sosta-carico-scarico' },
   altro: { l: 'Altra disciplina', c: '#64748b' },
 };
@@ -947,7 +948,7 @@ function viewRegole(nTutte) {
   if (!DATA.regole) { view.innerHTML = '<div class="loading">Caricamento…</div>'; loadRegole().then(() => { if (/v=regole/.test(location.hash)) viewRegole(nTutte); }); return; }
   const R = DATA.regole.regole || {}, ids = Object.keys(R);
   const conMappa = ids.filter(id => (DATA.regoleGeo[id] || []).some(f => f.coords));
-  const tipi = [...new Set(conMappa.flatMap(id => R[id].misure.map(m => m.tipo)))];
+  const tipi = [...new Set(conMappa.flatMap(id => R[id].misure.filter(m => (m.luoghi || []).length).map(m => m.tipo)))];
   view.innerHTML = `
   <div class="chips seg"><a class="chip" href="#/marsala?v=oggi">In vigore oggi</a><a class="chip" href="#/marsala?v=tutte">Tutte · ${nTutte}</a><a class="chip sel" href="#/marsala?v=regole">Regole fisse</a></div>
   <div class="mapbox" id="mapReg"></div>

@@ -102,7 +102,7 @@
      ]
     },
     {
-     "tipo": "limitazione_mezzi",
+     "tipo": "divieto_merci",
      "orari": "sempre (ord. 265/2025, dal 10/04/2025)",
      "dettagli": "Nelle vie della ZTL è vietata la circolazione dei veicoli per trasporto merci (categoria N e seguenti, art. 47 c. 2 lett. c) e dei loro rimorchi. Per il trasporto persone sono ammessi solo i veicoli di categoria M1. Le consegne si fanno a mano o con piccoli veicoli elettrici L2e, L5e, L7e autorizzati, dalle 5:00 alle 11:30 e dalle 14:00 alle 17:00.",
      "luoghi": []
