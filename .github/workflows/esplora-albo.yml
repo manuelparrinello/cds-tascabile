@@ -1,12 +1,17 @@
 name: Esplora archivio albo (una tantum)
 on: workflow_dispatch
-permissions: { contents: read }
+permissions: { contents: write }
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get install -y poppler-utils >/dev/null && pip install -q requests beautifulsoup4
       - run: python3 scripts/tmp/esplora_albo.py
-      - uses: actions/upload-artifact@v4
-        with: { name: esplora, path: out }
+      - name: Salva i risultati sul ramo esplora
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan esplora && git rm -rqf . && cp -r out/* . 2>/dev/null; rm -rf out
+          git add -A && git commit -qm "risultati esplorazione albo" && git push -qf origin esplora
