@@ -578,6 +578,50 @@
    "da_sapere": [
     "Sabato, domenica, festivi e prefestivi il divieto non vale."
    ]
+  },
+  "4548913": {
+   "titolo": "Via Sibilla: divieto di sosta per il cantiere della linea elettrica, lavori anche in Piazza Mameli",
+   "motivo": "Lavori per una nuova linea elettrica interrata",
+   "periodo": {
+    "dal": "2026-12-15",
+    "al": "2027-01-29",
+    "testo": "Dal 15 dicembre 2026 al 29 gennaio 2027, limitatamente alle effettive esigenze del cantiere"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "0–24",
+     "dettagli": "Divieto di sosta con rimozione forzata nel tratto di Via Sibilla tra i civici 12 e 34.",
+     "luoghi": [
+      {
+       "strada": "Via Sibilla",
+       "nota": "dal civico 12 al civico 34",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "altro",
+     "orari": "durante i lavori",
+     "dettagli": "Area di cantiere in Piazza Mameli (area pedonale), solo nelle porzioni necessarie a scavi e posa della linea. La ditta deve recintare gli scavi e garantire percorsi pedonali protetti, soprattutto vicino a Porta Garibaldi.",
+     "luoghi": [
+      {
+       "strada": "Piazza Mameli",
+       "nota": "porzioni interessate dagli scavi"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzi di soccorso e di emergenza: il transito va garantito.",
+    "Accesso a abitazioni e attività commerciali da garantire per quanto possibile."
+   ],
+   "da_sapere": [
+    "La segnaletica del divieto di sosta va installata almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima.",
+    "Nessuna chiusura al transito è prevista: deviazioni o chiusure non indicate vanno concordate prima con il Comando.",
+    "Inizio, sospensioni o fine anticipata dei lavori devono essere comunicati per iscritto al Comando dalla ditta.",
+    "Periodo natalizio: verificare spesso recinzioni, luci notturne e protezione degli scavi in Piazza Mameli e presso Porta Garibaldi."
+   ]
   }
  }
 }

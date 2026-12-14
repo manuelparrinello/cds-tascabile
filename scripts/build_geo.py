@@ -167,6 +167,9 @@ def geo_di(schede, strade, non_trovati):
                         f["trovato"] = False
                         non_trovati.append(f"{oid}: {lu['strada']} x {lu['incrocio']}")
                     feats.append(f); continue
+                if lu.get("civici"):
+                    # tratto indicato solo con i numeri civici: si disegna la via intera, tratteggiata
+                    f["tratto_non_trovato"] = True
                 if lu.get("da") and lu.get("a") and e["tipo"] == "linea":
                     na, nb = strade.trova(lu["da"]), strade.trova(lu["a"])
                     if na and nb:
