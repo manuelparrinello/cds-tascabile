@@ -622,6 +622,988 @@
     "Inizio, sospensioni o fine anticipata dei lavori devono essere comunicati per iscritto al Comando dalla ditta.",
     "Periodo natalizio: verificare spesso recinzioni, luci notturne e protezione degli scavi in Piazza Mameli e presso Porta Garibaldi."
    ]
+  },
+  "4535746": {
+   "titolo": "Via Angileri chiusa per scarico calcestruzzo",
+   "motivo": "Scarico di materiale edile con autobetoniera presso il civico 17",
+   "periodo": {
+    "dal": "2026-12-04",
+    "al": "2026-12-04",
+    "testo": "4 dicembre 2026, dalle 10:00 alle 14:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "10:00–14:00",
+     "dettagli": "Divieto di transito veicolare.",
+     "luoghi": [
+      {
+       "strada": "Via Francesco Angileri",
+       "da": "Via Castelfidardo",
+       "a": "Via Finocchiaro Aprile"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Solo i veicoli impegnati nello scarico, per le manovre strettamente necessarie."
+   ],
+   "da_sapere": [
+    "La ditta deve posare la segnaletica, anche di preavviso e deviazione, prima dell'inizio."
+   ]
+  },
+  "4535036": {
+   "titolo": "Festa dell'Immacolata (Sant'Anna): sosta vietata in Via XIX Luglio e processione",
+   "motivo": "Festa di Maria SS. Immacolata – Chiesa Sant'Anna",
+   "periodo": {
+    "dal": "2026-12-08",
+    "al": "2026-12-08",
+    "testo": "8 dicembre 2026: sosta vietata 14:00–21:00, processione 18:30–20:30"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "14:00–21:00",
+     "dettagli": "Divieto di sosta con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via XIX Luglio",
+       "da": "Via Anna e Vito Pellegrino",
+       "a": "Via F. Struppa"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_transito",
+     "orari": "18:30–20:30, al passaggio della processione",
+     "dettagli": "Chiusura della circolazione solo al passaggio della processione, lungo l'itinerario. Sulla mappa le vie sono disegnate per intero: la chiusura riguarda solo il tratto percorso dal corteo.",
+     "luoghi": [
+      {
+       "strada": "Via XIX Luglio",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Biagio Di Pietra",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Salvatore Angileri",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Piazza San Francesco",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Armando Diaz",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via XI Maggio",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Cammareri Scurti",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Piazza del Purgatorio",
+       "nota": "al passaggio della processione (non presente sulla mappa)",
+       "solo_elenco": true
+      },
+      {
+       "strada": "Via Garraffa",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Garibaldi",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Piazza della Repubblica",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Piazza Matteotti",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Calogero Isgrò",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via Vincenzo Pipitone",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Piazza Sutera",
+       "nota": "al passaggio della processione",
+       "civici": true
+      },
+      {
+       "strada": "Via San Michele",
+       "nota": "al passaggio della processione",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "Itinerario: Chiesa Sant'Anna – Via XIX Luglio – Via B. Di Pietra – Via Dott. S. Angileri – Piazza San Francesco – Via A. Diaz – Via XI Maggio – Via Cammareri Scurti – Piazza del Purgatorio – Via Garaffa (a sinistra) – Via Garibaldi – Piazza della Repubblica – Via XI Maggio (a destra) – Piazza Matteotti – Via C. Isgrò – Via V. Pipitone – Piazza F. Sutera – Via San Michele – Via XIX Luglio.",
+    "Il personale PM in servizio può decidere sul posto come regolare il traffico e riapre i tratti appena passa il corteo.",
+    "L'organizzatore deve schierare movieri davanti e dietro il corteo."
+   ]
+  },
+  "4530195": {
+   "titolo": "Gara di karting in Piazza Pizzo: circuito chiuso, sosta vietata e deviazioni",
+   "motivo": "Manifestazione motoristica di karting (PKS Italia Motorsport)",
+   "periodo": {
+    "dal": "2026-12-04",
+    "al": "2026-12-06",
+    "testo": "Sosta vietata: ven 4/12 14:30–18:00, sab 5/12 10:00–18:00, dom 6/12 7:00–20:00. Circuito chiuso: sab 13:00–17:30, dom 7:00–20:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "4/12 14:30–18; 5/12 10–18; 6/12 7–20",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione forzata, fino a cessate esigenze.",
+     "luoghi": [
+      {
+       "strada": "Piazza Francesco Pizzo",
+       "nota": "tratto antistante la scuola G. Mazzini e le attività"
+      },
+      {
+       "strada": "Via F. Noto",
+       "da": "Piazza Francesco Pizzo",
+       "a": "Via Amerigo Fazio"
+      },
+      {
+       "strada": "Via M. Gandolfo",
+       "da": "Piazza Francesco Pizzo",
+       "a": "Via Amerigo Fazio"
+      },
+      {
+       "strada": "Via M. Gandolfo",
+       "da": "Piazza Francesco Pizzo",
+       "a": "Via Adelaide Forti Bonanno"
+      },
+      {
+       "strada": "Via Amerigo Fazio",
+       "nota": "da Via T. Pipitone al civico 28 (zona paddock)",
+       "civici": true
+      },
+      {
+       "strada": "Via F. Crispi",
+       "da": "Via Roma",
+       "a": "Via Tommaso Pipitone",
+       "nota": "solo lato destro, per fermata e sosta dei bus"
+      },
+      {
+       "strada": "Via Adelaide Forti Bonanno",
+       "da": "Via M. Gandolfo",
+       "a": "Lungomare Mediterraneo",
+       "nota": "ambo i lati"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_transito",
+     "orari": "5/12 13:00–17:30; 6/12 7:00–20:00",
+     "dettagli": "Circuito di gara chiuso con barriere e varchi presidiati; riapertura solo su disposizione del direttore di gara.",
+     "luoghi": [
+      {
+       "strada": "Piazza Francesco Pizzo",
+       "nota": "tratto antistante la scuola G. Mazzini"
+      },
+      {
+       "strada": "Via F. Noto",
+       "da": "Piazza Francesco Pizzo",
+       "a": "Via Amerigo Fazio"
+      },
+      {
+       "strada": "Via M. Gandolfo",
+       "da": "Piazza Francesco Pizzo",
+       "a": "Via Amerigo Fazio"
+      },
+      {
+       "strada": "Via M. Gandolfo",
+       "da": "Piazza Francesco Pizzo",
+       "a": "Via Adelaide Forti Bonanno"
+      }
+     ]
+    },
+    {
+     "tipo": "obbligo_direzione",
+     "orari": "come la chiusura del circuito",
+     "dettagli": "Da Via Gandolfo verso Via Lipari–Piazza Pizzo: obbligo di svolta a sinistra verso Via Bonanno. Dalle vie Woodhouse, Leone, Bianchi e Azzaretti all'incrocio con Via Noto: obbligo di svolta a destra verso Via Bonanno. Da Via Crispi verso Piazza Pizzo: obbligo di proseguire diritto.",
+     "luoghi": []
+    },
+    {
+     "tipo": "senso_unico",
+     "orari": "come la chiusura del circuito",
+     "dettagli": "Senso unico in Via Azzaretti da Via F. Noto verso Via F. Bonanno.",
+     "luoghi": [
+      {
+       "strada": "Via Azzaretti"
+      }
+     ]
+    },
+    {
+     "tipo": "limitazione_mezzi",
+     "orari": "come la chiusura del circuito",
+     "dettagli": "Divieto di transito per i veicoli oltre 3,5 t.",
+     "luoghi": [
+      {
+       "strada": "Via T. Pipitone",
+       "da": "Via F. Crispi",
+       "a": "Via M. Gandolfo"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzi di soccorso: la gara va sospesa entro 2 minuti per farli passare."
+   ],
+   "da_sapere": [
+    "Ogni 15–30 minuti e nelle pause va consentito il passaggio dei pedoni da varchi sorvegliati.",
+    "Il tratto di Via Gandolfo «adiacente all'edificio INAM e allo scalo ferroviario» non è disegnabile con precisione.",
+    "Sulla mappa «Via F. Bonanno» è stata identificata con Via Adelaide Forti Bonanno e «Piazza T. Pipitone» con Via Tommaso Pipitone: verifica sul posto."
+   ]
+  },
+  "4526328": {
+   "titolo": "Via Scalilla chiusa per carico e scarico",
+   "motivo": "Carico/scarico merci presso il civico 10 (ditta Case Così Group)",
+   "periodo": {
+    "dal": "2026-12-09",
+    "al": "2026-12-09",
+    "testo": "9 dicembre 2026, dalle 9:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "9:00–12:00",
+     "dettagli": "Chiusura alla circolazione veicolare.",
+     "luoghi": [
+      {
+       "strada": "Via Scalilla"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Il mezzo della ditta targato CG583XS."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4523287": {
+   "titolo": "Via Pellegrino chiusa per l'autogrù di un ascensore",
+   "motivo": "Carico/scarico di apparecchiature per un nuovo ascensore con autogrù",
+   "periodo": {
+    "dal": "2026-11-30",
+    "al": "2026-11-30",
+    "testo": "30 novembre 2026, dalle 8:00 alle 11:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "8:00–11:00",
+     "dettagli": "Chiusura al transito veicolare.",
+     "luoghi": [
+      {
+       "strada": "Via Onorevole Avvocato Stefano Pellegrino",
+       "da": "Via Mazzini",
+       "a": "Via F. Turati"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "8:00–11:00",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via Onorevole Avvocato Stefano Pellegrino",
+       "incrocio": "Via Mazzini",
+       "nota": "dall'incrocio con Via Mazzini al civico 2"
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4522761": {
+   "titolo": "Via Garraffa 37: sosta vietata per un trasloco",
+   "motivo": "Carico/scarico merci (Parrinello Traslochi)",
+   "periodo": {
+    "dal": "2026-12-01",
+    "al": "2026-12-01",
+    "testo": "1 dicembre 2026, dalle 8:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "8:00–12:00",
+     "dettagli": "Divieto di sosta con rimozione forzata presso il civico 37.",
+     "luoghi": [
+      {
+       "strada": "Via Garraffa",
+       "nota": "civico 37",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzi della ditta targati DM419BA, CA851GD, CH973TD, EG977HT, AB903ZL."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4522754": {
+   "titolo": "Via Abele Damiani chiusa per autogrù",
+   "motivo": "Sostituzione del tubo delle acque piovane del civico 25",
+   "periodo": {
+    "dal": "2026-11-29",
+    "al": "2026-11-29",
+    "testo": "29 novembre 2026, dalle 7:00 alle 10:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:00–10:00",
+     "dettagli": "Chiusura alla circolazione veicolare.",
+     "luoghi": [
+      {
+       "strada": "Via Abele Damiani"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7:00–10:00",
+     "dettagli": "Divieto di sosta con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via Abele Damiani"
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima.",
+    "L'ordinanza non delimita il tratto: indica solo la via (lavori al civico 25)."
+   ]
+  },
+  "4520817": {
+   "titolo": "Via Generale Leonardi chiusa per autogrù",
+   "motivo": "Verifica degli intonaci di un prospetto condominiale",
+   "periodo": {
+    "dal": "2026-11-30",
+    "al": "2026-11-30",
+    "testo": "30 novembre 2026, dalle 7:00 alle 11:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:00–11:00",
+     "dettagli": "Chiusura alla circolazione veicolare dall'intersezione con Piazza Carmine.",
+     "luoghi": [
+      {
+       "strada": "Via Generale Giuseppe Leonardi",
+       "nota": "dall'intersezione con Piazza Carmine"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7:00–11:00",
+     "dettagli": "Divieto di sosta con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via Generale Giuseppe Leonardi",
+       "nota": "dall'intersezione con Piazza Carmine"
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima.",
+    "La ditta deve transennare il cantiere per proteggere i pedoni."
+   ]
+  },
+  "4520514": {
+   "titolo": "Via dello Sbarco: sosta vietata per un trasloco",
+   "motivo": "Carico/scarico merci per l'immobile di Via Roma 106 (Parrinello Traslochi)",
+   "periodo": {
+    "dal": "2026-11-27",
+    "al": "2026-11-27",
+    "testo": "27 novembre 2026, dalle 8:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "8:00–12:00",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via dello Sbarco",
+       "nota": "dal civico 11 al civico 1",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzi della ditta targati DM419BA, CA851GD, CH973TD, EG977HT."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4520507": {
+   "titolo": "Lavori elettrici: chiuse Via Biagio Di Pietra e Via Vaccari, sosta vietata in Via Frisella",
+   "motivo": "Sostituzione linee elettriche interrate (E-Distribuzione)",
+   "periodo": {
+    "dal": "2026-11-30",
+    "al": "2026-12-02",
+    "testo": "Dal 30 novembre al 2 dicembre 2026, dalle 7:30 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:30–17:00",
+     "dettagli": "Chiusura alla circolazione veicolare.",
+     "luoghi": [
+      {
+       "strada": "Via Biagio Di Pietra",
+       "incrocio": "Via Frisella",
+       "nota": "dal civico 24 all'incrocio con Via Frisella"
+      },
+      {
+       "strada": "Via Vaccari",
+       "incrocio": "Via Frisella",
+       "nota": "dall'incrocio con Via Frisella fino alla cabina Enel"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7:30–17:00",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione, per restringimento della carreggiata.",
+     "luoghi": [
+      {
+       "strada": "Via Frisella",
+       "incrocio": "Via Vaccari",
+       "nota": "dall'incrocio con Via Vaccari fino alla piazzetta vicino alla pizzeria C'era una Volta"
+      },
+      {
+       "strada": "Via Rosa Linares",
+       "incrocio": "Via Frisella",
+       "nota": "breve tratto dall'incrocio con Via Frisella"
+      },
+      {
+       "strada": "Via Biagio Di Pietra",
+       "incrocio": "Via Frisella",
+       "nota": "dal civico 24 all'incrocio con Via Frisella"
+      },
+      {
+       "strada": "Via Vaccari",
+       "incrocio": "Via Frisella",
+       "nota": "dall'incrocio con Via Frisella fino alla cabina Enel"
+      }
+     ]
+    },
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "durante i lavori",
+     "dettagli": "La ditta deve regolare il senso unico alternato con semaforo e movieri.",
+     "luoghi": []
+    }
+   ],
+   "deroghe": [
+    "Accesso consentito a residenti, titolari di garage, esercenti, mezzi di soccorso e Forze di Polizia."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima.",
+    "Sulla mappa i tratti sono indicati con un punto all'incrocio di riferimento."
+   ]
+  },
+  "4517956": {
+   "titolo": "Eventi in Via Roma: chiusa da Via Crispi a Via Itria (tranne il tratto Bruno–Spanò)",
+   "motivo": "Iniziative programmate in Via Roma",
+   "periodo": {
+    "dal": "2026-11-28",
+    "al": "2026-11-29",
+    "testo": "28 e 29 novembre 2026, dalle 15:00 alle 23:00 (sosta vietata dalle 14:00 alle 24:00)"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "15:00–23:00",
+     "dettagli": "Divieto di circolazione, fino a cessate esigenze. Il tratto di collegamento tra Via G. Bruno e Via Spanò resta aperto al solo transito.",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via Crispi",
+       "a": "Via G. Bruno"
+      },
+      {
+       "strada": "Via Roma",
+       "da": "Via Spanò",
+       "a": "Via Itria"
+      },
+      {
+       "strada": "Via dello Sbarco",
+       "da": "Via Finocchiaro Aprile",
+       "a": "Via Roma"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_fermata",
+     "orari": "15:00–23:00",
+     "dettagli": "Tratto aperto al solo transito: vietata la fermata.",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via G. Bruno",
+       "a": "Via Spanò"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "14:00–24:00",
+     "dettagli": "Divieto di sosta su entrambi i lati, con rimozione. Esclusi gli stalli per persone con disabilità, usabili con contrassegno.",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via Crispi",
+       "a": "Via Itria"
+      }
+     ]
+    },
+    {
+     "tipo": "senso_unico",
+     "orari": "15:00–23:00",
+     "dettagli": "Senso unico in Via Libertà da Via Spanò verso Via Itria. Contromano solo residenti e proprietari di immobili in Via Libertà e traverse, per raggiungere casa, con uscita da Via Roma.",
+     "luoghi": [
+      {
+       "strada": "Via Libertà",
+       "da": "Via Spanò",
+       "a": "Via Itria"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Forze di Polizia, mezzi di soccorso e veicoli dei pubblici servizi.",
+    "Titolari di passi carrabili, solo per raggiungerli e senza soste.",
+    "Persone con contrassegno disabili, solo per raggiungere gli stalli riservati; veicoli per il loro trasporto, solo per il prelievo.",
+    "Permessi in deroga del Comando (art. 7 c. 4)."
+   ],
+   "da_sapere": []
+  },
+  "4517895": {
+   "titolo": "Via Finocchiaro Aprile 32–34 chiusa per un trasloco (4 dicembre)",
+   "motivo": "Carico/scarico merci (Cerami Traslochi)",
+   "periodo": {
+    "dal": "2026-12-04",
+    "al": "2026-12-04",
+    "testo": "4 dicembre 2026, dalle 12:30 alle 16:30"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "12:30–16:30",
+     "dettagli": "Chiusura alla circolazione.",
+     "luoghi": [
+      {
+       "strada": "Via Finocchiaro Aprile",
+       "nota": "dal civico 32 al civico 34",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "12:30–16:30",
+     "dettagli": "Divieto di sosta con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via Finocchiaro Aprile",
+       "nota": "dal civico 32 al civico 34",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli della ditta Cerami Traslochi per il carico e scarico."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4517416": {
+   "titolo": "Via Sarzana chiusa per un trasloco",
+   "motivo": "Carico/scarico merci (Cerami Traslochi)",
+   "periodo": {
+    "dal": "2026-12-05",
+    "al": "2026-12-05",
+    "testo": "5 dicembre 2026, dalle 7:30 alle 11:30"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:30–11:30",
+     "dettagli": "Chiusura alla circolazione.",
+     "luoghi": [
+      {
+       "strada": "Via Sarzana",
+       "da": "Via XI Maggio",
+       "a": "Largo A. Figlioli"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7:30–11:30",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione.",
+     "luoghi": [
+      {
+       "strada": "Via Sarzana",
+       "da": "Via XI Maggio",
+       "a": "Largo A. Figlioli"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli della ditta targati CR472JZ, CA501NV, TP378438: entrata da Via A. Diaz–Via XI Maggio, uscita da Via XI Maggio–Via A. Diaz, con massima cautela nelle zone pedonali."
+   ],
+   "da_sapere": [
+    "L'ordinanza scrive «Via IX Maggio»: si intende Via XI Maggio, come nel percorso di accesso indicato.",
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4514252": {
+   "titolo": "Via Pascasino angolo Corso Gramsci: sosta vietata per lavori fognari",
+   "motivo": "Allaccio alla rete fognante dell'immobile al civico 2",
+   "periodo": {
+    "dal": "2026-11-24",
+    "al": "2026-11-26",
+    "testo": "24, 25 e 26 novembre 2026, dalle 8:00 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "8:00–17:00",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione.",
+     "luoghi": [
+      {
+       "strada": "Via Pascasino",
+       "incrocio": "Corso Gramsci",
+       "nota": "angolo Corso Gramsci"
+      }
+     ]
+    },
+    {
+     "tipo": "altro",
+     "orari": "8:00–17:00",
+     "dettagli": "Chiusura parziale dell'area pedonale adiacente la Pescheria.",
+     "luoghi": []
+    }
+   ],
+   "deroghe": [
+    "Sosta consentita ai soli veicoli dei lavori, anche dove vige il divieto di fermata."
+   ],
+   "da_sapere": [
+    "A fine lavori la ditta deve ripristinare asfalto, marciapiede (basole comprese) e segnaletica orizzontale."
+   ]
+  },
+  "4510410": {
+   "titolo": "Via Rosalia Montmasson: sosta vietata per scavo cavo elettrico",
+   "motivo": "Scavo e posa di un cavo interrato BT (circa 42 m)",
+   "periodo": {
+    "dal": "2026-11-23",
+    "al": "2026-11-30",
+    "testo": "Dal 23 al 30 novembre 2026, dalle 7:00 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7:00–17:00",
+     "dettagli": "Divieto di sosta con rimozione forzata dal civico 93 al 97/A e dall'incrocio con Via Mazzini (civ. 57) fino al civico 61.",
+     "luoghi": [
+      {
+       "strada": "Via Mario Nuccio",
+       "nota": "ora Via Rosalia Montmasson (ex Via Mario Nuccio); civici 93–97/A e dall'incrocio con Via Mazzini al civ. 61",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Accesso consentito a residenti, titolari di garage, esercenti, soccorso e Forze di Polizia."
+   ],
+   "da_sapere": [
+    "A fine lavori la ditta deve ripristinare asfalto, marciapiede e segnaletica."
+   ]
+  },
+  "4510398": {
+   "titolo": "Via Finocchiaro Aprile 32–34 chiusa per un trasloco (25 novembre)",
+   "motivo": "Carico/scarico merci (Cerami Traslochi)",
+   "periodo": {
+    "dal": "2026-11-25",
+    "al": "2026-11-25",
+    "testo": "25 novembre 2026, dalle 7:30 alle 11:30"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:30–11:30",
+     "dettagli": "Chiusura alla circolazione.",
+     "luoghi": [
+      {
+       "strada": "Via Finocchiaro Aprile",
+       "nota": "dal civico 32 al civico 34",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "7:30–11:30",
+     "dettagli": "Divieto di sosta con rimozione forzata.",
+     "luoghi": [
+      {
+       "strada": "Via Finocchiaro Aprile",
+       "nota": "dal civico 32 al civico 34",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli della ditta Cerami Traslochi per il carico e scarico."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4510373": {
+   "titolo": "Via Colocasio 84: sosta vietata per lavori al prospetto",
+   "motivo": "Messa in sicurezza del prospetto del condominio Moderno",
+   "periodo": {
+    "dal": "2026-11-30",
+    "al": "2026-11-30",
+    "testo": "30 novembre 2026, dalle 8:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "8:00–12:00",
+     "dettagli": "Divieto di sosta con rimozione forzata presso il civico 84.",
+     "luoghi": [
+      {
+       "strada": "Via Colocasio",
+       "nota": "civico 84",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Il mezzo della ditta Alta Quota Ristrutturazione, solo per i lavori e senza intralciare."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4510365": {
+   "titolo": "Via Dante Alighieri – Via Trapani: sosta vietata per lavori al prospetto",
+   "motivo": "Messa in sicurezza del prospetto del condominio Primavera (Via Trapani 235)",
+   "periodo": {
+    "dal": "2026-11-25",
+    "al": "2026-11-26",
+    "testo": "25 e 26 novembre 2026, dalle 9:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "9:00–12:00",
+     "dettagli": "Divieto di sosta con rimozione forzata all'angolo tra le due vie.",
+     "luoghi": [
+      {
+       "strada": "Via Dante Alighieri",
+       "incrocio": "Via Trapani",
+       "nota": "angolo Via Trapani, civ. 235"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Il mezzo della ditta Alta Quota Ristrutturazione, sosta momentanea solo per i lavori."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4506141": {
+   "titolo": "Piazza Carmine chiusa per la Fiera di Sinigaglia",
+   "motivo": "Mercatone di antiquariato, collezionismo, vintage e artigianato",
+   "periodo": {
+    "dal": "2026-11-22",
+    "al": "2026-11-22",
+    "testo": "Domenica 22 novembre 2026, dalle 7:00 alle 19:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:00–19:00",
+     "dettagli": "Divieto di circolazione veicolare (15 postazioni espositive).",
+     "luoghi": [
+      {
+       "strada": "Piazza Carmine"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Residenti e titolari di passo carrabile autorizzato, emergenza e soccorso, Forze di Polizia, veicoli autorizzati per servizio."
+   ],
+   "da_sapere": []
+  },
+  "4505654": {
+   "titolo": "Lavori elettrici in zona Via dei Mille: chiusure e sosta vietata",
+   "motivo": "Posa di nuova linea elettrica MT (E-Distribuzione)",
+   "periodo": {
+    "dal": "2026-11-18",
+    "al": "2026-11-30",
+    "testo": "Dal 18 al 30 novembre 2026, con cronoprogramma per via"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "dal": "2026-11-23",
+     "al": "2026-11-28",
+     "orari": "dal 23 al 28 novembre",
+     "dettagli": "Chiusura alla circolazione veicolare.",
+     "luoghi": [
+      {
+       "strada": "Via Quarto"
+      },
+      {
+       "strada": "Via Girolamo Italia"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "dal": "2026-11-19",
+     "al": "2026-11-21",
+     "orari": "dalle 7:00 del 19/11 alle 14:00 del 21/11",
+     "dettagli": "Divieto di sosta con rimozione.",
+     "luoghi": [
+      {
+       "strada": "Via Quarto",
+       "nota": "tra i civici 16 e 18",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "dal": "2026-11-23",
+     "al": "2026-11-28",
+     "orari": "dalle 7:00 del 23/11 alle 14:00 del 28/11",
+     "dettagli": "Divieto di sosta con rimozione.",
+     "luoghi": [
+      {
+       "strada": "Via Scipione l'Africano",
+       "incrocio": "Via delle Sirene",
+       "nota": "dal civico 2 all'angolo con Via delle Sirene, lato destro"
+      },
+      {
+       "strada": "Via delle Sirene",
+       "incrocio": "Via Scipione l'Africano",
+       "nota": "dal civ. 6/a all'angolo con Via Scipione l'Africano, lato sinistro"
+      },
+      {
+       "strada": "Via Mergellina",
+       "nota": "dal civico 9 all'incrocio con Via Colonnello Maltese, lato destro",
+       "civici": true
+      },
+      {
+       "strada": "Via dei Mille",
+       "nota": "dal civico 45 al civico 91",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "durante i lavori",
+     "dettagli": "Senso unico alternato per restringimento della carreggiata e chiusura nei tratti più stretti.",
+     "luoghi": []
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "Autorizzati cassoni per i materiali in Via dei Mille (civici 61–63) e Via delle Sirene (civico 6)."
+   ]
+  },
+  "4505069": {
+   "titolo": "Via D'Azeglio 47–51: sosta vietata per un trasloco",
+   "motivo": "Carico/scarico (De Vita Traslochi) per l'immobile all'angolo con Via Berta",
+   "periodo": {
+    "dal": "2026-11-20",
+    "al": "2026-11-20",
+    "testo": "20 novembre 2026, dalle 10:00 alle 14:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "10:00–14:00",
+     "dettagli": "Divieto di sosta ambo i lati, con rimozione.",
+     "luoghi": [
+      {
+       "strada": "Via Massimo D'Azeglio",
+       "nota": "dal civico 47 al civico 51, angolo Via Berta",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli targati DY978SW, GM203WN, DL723BC."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
   }
  }
 }
