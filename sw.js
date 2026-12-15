@@ -1,7 +1,7 @@
 // Service worker di CdS Tascabile.
 // IMPORTANTE: a ogni rilascio cambia V, così i telefoni scaricano la nuova versione e mostrano il banner "Aggiorna".
-const V = 'cds-v28';
-const SHELL = ['./', 'index.html', 'styles.css?v=28', 'app.js?v=28', 'servizio.js?v=28', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'fonts/titillium-web-latin-400-normal.woff2', 'fonts/titillium-web-latin-600-normal.woff2', 'fonts/titillium-web-latin-700-normal.woff2', 'lib/pdfjs/pdf.min.mjs', 'lib/pdfjs/pdf.worker.min.mjs'];
+const V = 'cds-v29';
+const SHELL = ['./', 'index.html', 'styles.css?v=29', 'app.js?v=29', 'servizio.js?v=29', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'fonts/titillium-web-latin-400-normal.woff2', 'fonts/titillium-web-latin-600-normal.woff2', 'fonts/titillium-web-latin-700-normal.woff2', 'lib/pdfjs/pdf.min.mjs', 'lib/pdfjs/pdf.worker.min.mjs'];
 const DATI = ['data/prontuario.json', 'data/sinonimi.json', 'data/procedure.json', 'data/frasi.json', 'data/config.json', 'data/altre-norme.json', 'data/cds.json', 'data/auto.json', 'data/ordinanze.json', 'data/ordinanze-sintesi.json', 'data/ordinanze-geo.json', 'data/regole-marsala.json', 'data/regole-geo.json'];
 
 self.addEventListener('install', e => {

@@ -104,7 +104,7 @@
   const liberaUrl = () => { while (urls.length) URL.revokeObjectURL(urls.pop()); };
 
   async function viewServizio(params) {
-    setTitle('Foglio di servizio', true); setTab('');
+    setTitle('Servizio'); setTab('servizio');
     liberaUrl();
     await pulisci().catch(() => { });
     if (params.get('condiviso')) {
@@ -116,16 +116,16 @@
     const scelto = params.get('d') || (fogli.find(f => f.data === t) || fogli.find(f => f.data > t) || fogli[fogli.length - 1] || {}).data;
     const f = fogli.find(x => x.data === scelto);
     view.innerHTML = `
-      ${fogli.length ? `<div class="chips seg srv-giorni">${fogli.map(x => `<a class="chip ${x.data === scelto ? 'sel' : ''}" href="#/servizio?d=${x.data}">${esc(breve(x.data))}</a>`).join('')}</div>` : ''}
+      <div class="srv-top"><label class="btn primary">+ Aggiungi foglio di un giorno<input id="srvFile" type="file" accept="image/*,application/pdf" multiple hidden></label></div>
+      ${fogli.length ? `<div class="section-title">Giorni salvati</div><div class="chips seg srv-giorni">${fogli.map(x => `<a class="chip ${x.data === scelto ? 'sel' : ''}" href="#/servizio?d=${x.data}">${esc(breve(x.data))}</a>`).join('')}</div>` : ''}
       ${f ? `
         <div class="srv-head"><h2>${esc(etichetta(f.data))}</h2>${f.nota ? `<div class="crumbs">${esc(f.nota)}</div>` : ''}</div>
         <div class="srv-pagine">${f.pagine.map((p, i) => `<button class="srv-pag" data-i="${i}" aria-label="Apri la pagina ${i + 1} a schermo intero"><img src="${url(p)}" alt="Foglio di servizio, pagina ${i + 1}"></button>`).join('')}</div>
         <p class="hint">Tocca una pagina per ingrandirla.</p>
         <div class="toolbar"><button class="btn" id="srvAgg">Aggiungi pagine a questo giorno</button><button class="btn" id="srvDel">Elimina questo giorno</button></div>`
-      : `<div class="empty"><p><b>Nessun foglio salvato.</b></p><p>Importa la foto o il PDF del foglio di servizio che ricevi su WhatsApp: resta solo su questo telefono.</p></div>`}
-      <div class="toolbar"><label class="btn primary">Importa foto o PDF<input id="srvFile" type="file" accept="image/*,application/pdf" multiple hidden></label></div>
+      : `<div class="empty"><p><b>Nessun foglio salvato.</b></p><p>Tocca «Aggiungi foglio di un giorno» e scegli la foto o il PDF del servizio che ricevi su WhatsApp: resta solo su questo telefono. Puoi salvare più giorni (oggi, domani, i prossimi).</p></div>`}
       <div class="callout"><b>Riservatezza.</b> I fogli restano solo in questo telefono e non vengono inviati a nessuno. Si cancellano da soli dopo ${TIENI_GIORNI} giorni, oppure con «Elimina».</div>
-      ${/Android/i.test(navigator.userAgent) ? '<p class="hint">Da WhatsApp: tieni premuta la foto → Condividi → CdS Tascabile (con l\'app installata sulla schermata Home).</p>' : '<p class="hint">Su iPhone: da WhatsApp salva la foto, poi qui tocca «Importa foto o PDF».</p>'}`;
+      ${/Android/i.test(navigator.userAgent) ? '<p class="hint">Da WhatsApp: tieni premuta la foto → Condividi → CdS Tascabile (con l\'app installata sulla schermata Home).</p>' : '<p class="hint">Su iPhone: da WhatsApp salva la foto, poi qui tocca «Aggiungi foglio di un giorno».</p>'}`;
     $('#srvFile').addEventListener('change', e => { const fs = [...e.target.files]; if (fs.length) formImporta(fs, false); });
     if (f) {
       view.querySelectorAll('.srv-pag').forEach(b => b.addEventListener('click', () => apriZoom(f.pagine, +b.dataset.i)));
@@ -136,7 +136,7 @@
   }
 
   function formImporta(files, condivisi, dataFissa) {
-    setTitle('Importa foglio', true);
+    setTitle('Aggiungi foglio', true); setTab('servizio');
     const d0 = dataFissa || (new Date().getHours() >= 14 ? domani() : oggi());
     view.innerHTML = `
       <div class="srv-head"><h2>${files.length === 1 ? '1 file' : files.length + ' file'} da salvare</h2><div class="crumbs">${files.map(f => esc(f.name || 'foto')).join(', ')}</div></div>
