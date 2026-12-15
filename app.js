@@ -369,6 +369,7 @@ function viewSearch(params) {
     const v = inp.value; clr.hidden = !v;
     history.replaceState(null, '', '#/cerca' + (v ? '?q=' + encodeURIComponent(v) : ''));
     out.innerHTML = renderResults(v);
+    if (!v.trim() && window.riquadroServizio) riquadroServizio($('#srvBox'));
   };
   let t; inp.addEventListener('input', () => { clearTimeout(t); t = setTimeout(render, 140); });
   inp.addEventListener('keydown', e => { if (e.key === 'Enter') { pushRecent(inp.value); inp.blur(); } });
@@ -383,7 +384,7 @@ function viewSearch(params) {
 function renderResults(q) {
   if (!q.trim()) {
     const rec = store.get('recent', []);
-    return `${DATA.proc.length ? `<div class="section-title">Procedure</div><div class="list" style="margin-bottom:6px">${DATA.proc.map(procItem).join('')}</div>` : ''}<div class="section-title">Ricerche rapide</div>
+    return `<div id="srvBox"></div>${DATA.proc.length ? `<div class="section-title">Procedure</div><div class="list" style="margin-bottom:6px">${DATA.proc.map(procItem).join('')}</div>` : ''}<div class="section-title">Ricerche rapide</div>
       <div class="chips">${CHIPS.map(c => `<button class="chip" data-q="${esc(c)}">${esc(c)}</button>`).join('')}</div>
       ${rec.length ? `<div class="section-title">Recenti</div><div class="chips">${rec.map(c => `<button class="chip" data-q="${esc(c)}">${esc(c)}</button>`).join('')}</div>` : ''}
       <p class="hint">Puoi cercare per numero di articolo (<b>186</b>, <b>7 c.14</b>, <b>158 c.2 lett. l</b>), per combinato disposto (<b>7 + 158</b>, <b>171 c.1 e 2</b>) o per parola (<b>casco</b>, <b>sosta in ztl</b>, <b>guida senza patente</b>).</p>`;
@@ -1042,6 +1043,7 @@ function route() {
     case 'proc': return viewProc(p[1]);
     case 'ord': return viewOrd(p[1]);
     case 'regola': return viewRegola(p[1]);
+    case 'servizio': return window.viewServizio ? viewServizio(params) : setTimeout(route, 60);
     case 'infrazioni': return viewInfList(params);
     case 'codice': return viewCodice();
     case 'marsala': return viewMarsala(params);
@@ -1071,7 +1073,7 @@ window.addEventListener('hashchange', route);
     // aggiorna la vista corrente con il testo del Codice, senza perdere quanto scritto nella ricerca
     const q = document.getElementById('q');
     if (q && location.hash.startsWith('#/cerca')) q.dispatchEvent(new Event('input'));
-    else if (!/^#\/(proc|procedure|marsala|regola|preferiti)/.test(location.hash)) route();
+    else if (!/^#\/(proc|procedure|marsala|regola|servizio|preferiti)/.test(location.hash)) route();
   });
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     const hadController = !!navigator.serviceWorker.controller;
