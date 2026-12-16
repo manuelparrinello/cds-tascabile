@@ -1604,6 +1604,110 @@
    "da_sapere": [
     "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
    ]
+  },
+  "4555438": {
+   "titolo": "Via Scalilla chiusa al traffico il 21 e 22 dicembre (09:00–12:00)",
+   "motivo": "Carico e scarico merci presso l'immobile al civ. 10 di Via Scalilla",
+   "periodo": {
+    "dal": "2026-12-21",
+    "al": "2026-12-22",
+    "testo": "21 e 22 dicembre 2026, dalle 09:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "09:00–12:00",
+     "dettagli": "Chiusura alla circolazione veicolare nel tratto tra Via Santa Caterina e Via A. Damiani, per il carico/scarico con il mezzo targato CG583XS (ditta Case Cose Group srl).",
+     "luoghi": [
+      {
+       "strada": "Via Scalilla",
+       "da": "Via Santa Caterina",
+       "a": "Via Abele Damiani"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzo della ditta targato CG583XS, per le operazioni di carico e scarico"
+   ],
+   "da_sapere": [
+    "La segnaletica va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la chiusura non è opponibile.",
+    "L'ordinanza non indica deroghe per residenti o mezzi di soccorso."
+   ]
+  },
+  "4555409": {
+   "titolo": "Via M. Rapisardi: chiusure momentanee per cantiere (07–08 e 14–16) e stallo riservato",
+   "motivo": "Carico e scarico materiale edile per lavori (ditta Alberto Pipitone Costruzione Srl)",
+   "periodo": {
+    "dal": "2026-12-16",
+    "al": "2027-06-23",
+    "testo": "Dal 16 dicembre 2026 per 190 giorni, dalle 07:00 alle 08:00 e dalle 14:00 alle 16:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "07:00–08:00 e 14:00–16:00",
+     "dettagli": "Chiusura momentanea alla circolazione veicolare per le manovre di carico e scarico. Il 17 dicembre, dalle 14:00 alle 16:00, la chiusura riguarda lo scarico di calcestruzzo con autobetoniere (GC934NY, GH222SX, GJ300TC, CA149GJ).",
+     "luoghi": [
+      {
+       "strada": "Via Mario Rapisardi",
+       "nota": "il dispositivo non indica un tratto; in premessa: altezza civ. 28-30-34"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "07:00–08:00 e 14:00–16:00",
+     "dettagli": "Uno stallo residenti fronte i civ. 31–33 riservato ai mezzi della ditta (GG872KP, DZ153FX, DT544ED), uno per volta.",
+     "luoghi": [
+      {
+       "strada": "Via Mario Rapisardi",
+       "nota": "stallo residenti fronte civ. 31–33",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Residenti titolari di passi carrabili autorizzati, mezzi di soccorso e di polizia (accesso da garantire a cura dell'impresa)",
+    "Mezzi della ditta GG872KP, DZ153FX, DT544ED: accesso e sosta in ZTL per carico/scarico (in premessa: ingresso da Via Vincenzo Pipitone)",
+    "Autobetoniere GC934NY, GH222SX, GJ300TC, CA149GJ il 17 dicembre"
+   ],
+   "da_sapere": [
+    "190 giorni dal 16/12/2026: fine calcolata al 23/06/2027 (contando il 16 come primo giorno).",
+    "Il dispositivo non lo dice, ma in premessa la chiusura è richiesta per i soli giorni lavorativi.",
+    "Nelle zone pedonali i mezzi devono procedere con la massima cautela; la sosta solo per il tempo strettamente necessario.",
+    "Segnaletica a carico dell'impresa almeno 48 ore prima."
+   ]
+  },
+  "4553084": {
+   "titolo": "Via Filippo Turati: divieto di sosta il 16 dicembre (14:00–18:00) per trasloco",
+   "motivo": "Carico e scarico materiali presso l'immobile al civ. 16 (Parrinello Traslochi)",
+   "periodo": {
+    "dal": "2026-12-16",
+    "al": "2026-12-16",
+    "testo": "16 dicembre 2026, dalle 14:00 alle 18:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "14:00–18:00",
+     "dettagli": "Divieto di sosta con rimozione forzata dal civ. 12/A al civ. 16/A.",
+     "luoghi": [
+      {
+       "strada": "Via Filippo Turati",
+       "nota": "dal civico 12/A al civico 16/A",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzi della ditta targati DM419BA, CA851GD, CH973TD, EG977HT"
+   ],
+   "da_sapere": [
+    "La segnaletica va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
   }
  }
 }
