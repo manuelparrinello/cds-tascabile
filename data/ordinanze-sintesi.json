@@ -1,6 +1,6 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-12",
+ "aggiornato": "2026-12-17",
  "sintesi": {
   "4545612": {
    "titolo": "Natale in centro: Via Roma, Piazza Matteotti e vie limitrofe chiuse la sera",
@@ -1707,6 +1707,61 @@
    ],
    "da_sapere": [
     "La segnaletica va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
+  "4556902": {
+   "titolo": "Piazza Carmine chiusa domenica 20 dicembre per la Fiera di Sinigaglia",
+   "motivo": "Fiera di Sinigaglia di Marsala – Mercatone di antiquariato, collezionismo, vintage e artigianato (nuova data)",
+   "periodo": {
+    "dal": "2026-12-20",
+    "al": "2026-12-20",
+    "testo": "Domenica 20 dicembre 2026, dalle 7:00 alle 19:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "7:00–19:00",
+     "dettagli": "Divieto di circolazione veicolare (15 postazioni espositive secondo la planimetria agli atti).",
+     "luoghi": [
+      {
+       "strada": "Piazza Carmine"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Residenti e titolari di rimesse con passo carrabile autorizzato, emergenza e soccorso, Forze di Polizia, veicoli autorizzati per comprovate esigenze di servizio, secondo le disposizioni degli organi di vigilanza."
+   ],
+   "da_sapere": [
+    "Integra l'ordinanza n. 624 del 19/11/2026 (Fiera del 22 novembre) estendendone la disciplina al 20 dicembre; per il resto valgono le disposizioni della n. 624.",
+    "L'organizzazione deve garantire libero accesso ai mezzi di soccorso e le aree di transito pedonale."
+   ]
+  },
+  "4556584": {
+   "titolo": "Via Mazzini: divieto di sosta per carico e scarico merci",
+   "motivo": "Carico e scarico merci ditta IKEA presso l'immobile al civ. 127",
+   "periodo": {
+    "dal": "2026-12-18",
+    "al": "2026-12-18",
+    "testo": "Venerdì 18 dicembre 2026, dalle 8:00 alle 12:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "8:00–12:00",
+     "dettagli": "Dal civ. 127 al civ. 125, per il carico e scarico merci con i mezzi della ditta IKEA.",
+     "luoghi": [
+      {
+       "strada": "Via Giuseppe Mazzini",
+       "nota": "dal civico 127 al civico 125",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "La ditta deve apporre la segnaletica almeno 48 ore prima: verificala prima di far rimuovere."
    ]
   }
  }
