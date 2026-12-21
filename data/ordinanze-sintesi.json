@@ -1,7 +1,106 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-17",
+ "aggiornato": "2026-12-21",
  "sintesi": {
+  "4567128": {
+   "titolo": "Presepe vivente di Gravano: Contrada Paolini chiusa al traffico il pomeriggio",
+   "motivo": "Manifestazione «Presepe Vivente di Gravano»",
+   "periodo": {
+    "dal": "2026-12-26",
+    "al": "2027-01-06",
+    "testo": "Dal 26 al 29 dicembre 2026 e dal 2 al 6 gennaio 2027, dalle 15:00 alle 20:30 e comunque fino a cessate esigenze"
+   },
+   "giorni": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2027-01-02",
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05",
+    "2027-01-06"
+   ],
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "15:00–20:30",
+     "dettagli": "Divieto di transito veicolare nel tratto di C.da Paolini interessato dalla manifestazione, tra il varco di accesso al Borgo (in prossimità del civ. 152) e il varco di uscita (intersezione con la S.P. 24).",
+     "luoghi": [
+      {
+       "strada": "Contrada Paolini",
+       "nota": "tratto interessato dalla manifestazione: accesso al Borgo in prossimità del civ. 152",
+       "civici": true
+      },
+      {
+       "strada": "Contrada Paolini",
+       "incrocio": "SP24",
+       "nota": "uscita dal Borgo, all'intersezione con la S.P. 24"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "15:00–20:30",
+     "dettagli": "Su tutta l'area circostante la Chiesetta di San Francesco di Paola in Gravano e su tutto il tratto di accesso e uscita al Borgo indicato per il divieto di transito.",
+     "luoghi": [
+      {
+       "strada": "Contrada Paolini",
+       "nota": "area circostante la Chiesetta di San Francesco di Paola in Gravano e tratto di accesso/uscita al Borgo (dal civ. 152 all'intersezione con la S.P. 24)",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Forze di Polizia, mezzi di soccorso e veicoli di pubblici servizi, limitatamente alle esigenze di servizio",
+    "Residenti, solo per i percorsi strettamente necessari per raggiungere o lasciare abitazioni e proprietà, nel rispetto delle prescrizioni degli organi di Polizia"
+   ],
+   "da_sapere": [
+    "Non valida dal 30 dicembre al 1° gennaio.",
+    "L'ordinanza individua il tratto solo con i varchi (civ. 152 e intersezione con la S.P. 24): sulla mappa la contrada è tracciata in modo approssimato.",
+    "I varchi sono presidiati da personale dell'organizzatore o di associazioni di volontariato."
+   ]
+  },
+  "4565862": {
+   "titolo": "Via Rosalie Montmasson 67-69: stallo ambulanza e stallo disabili davanti al poliambulatorio",
+   "motivo": "Apertura del poliambulatorio sanitario Casa di Cura Morana S.r.l.",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-21",
+    "testo": "In vigore dall'installazione della segnaletica"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "N. 1 stallo di sosta riservato ad ambulanza, davanti all'ingresso del poliambulatorio.",
+     "luoghi": [
+      {
+       "strada": "Via Mario Nuccio",
+       "nota": "ora Via Rosalie Montmasson (ex Via Mario Nuccio), civ. 67-69",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "N. 1 stallo riservato a veicoli al servizio di persone con disabilità (stallo disabile generico, con contrassegno).",
+     "luoghi": [
+      {
+       "strada": "Via Mario Nuccio",
+       "nota": "ora Via Rosalie Montmasson (ex Via Mario Nuccio), civ. 67-69",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Gli stalli sono ricavati da stalli a libero parcheggio.",
+    "Ai trasgressori si applicano le sanzioni degli artt. 7 e 158 C.d.S."
+   ]
+  },
   "4545612": {
    "titolo": "Natale in centro: Via Roma, Piazza Matteotti e vie limitrofe chiuse la sera",
    "motivo": "Manifestazioni natalizie «Marsala si accende! – Le vie dei sogni» e Presepe vivente di Gravano",
