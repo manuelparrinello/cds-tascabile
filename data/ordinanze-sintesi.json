@@ -1,7 +1,151 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-21",
+ "aggiornato": "2026-12-22",
  "sintesi": {
+  "4570094": {
+   "titolo": "Galleria San Filippo e Giacomo (Scorrimento Veloce Marsala–Birgi) chiusa il 28 dicembre mattina",
+   "motivo": "Lavori nel tratto tra l'uscita della galleria lato Birgi e il semaforo (Settore Servizi Pubblici Locali – SUAP e SUE)",
+   "periodo": {
+    "dal": "2026-12-28",
+    "al": "2026-12-28",
+    "testo": "28 dicembre 2026, dalle 08:30 alle 11:30 e comunque fino a cessate esigenze e al ripristino delle condizioni di sicurezza"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "08:30–11:30 (fino a cessate esigenze)",
+     "dettagli": "Chiusura totale al traffico veicolare della galleria, nel tratto tra lo svincolo della stazione di servizio «CocciGrill» e lo svincolo di contrada Bosco.",
+     "luoghi": [
+      {
+       "strada": "Galleria Santi Filippo e Giacomo",
+       "nota": "tra lo svincolo «CocciGrill» e lo svincolo di C.da Bosco"
+      }
+     ]
+    },
+    {
+     "tipo": "obbligo_direzione",
+     "orari": "08:30–11:30 (fino a cessate esigenze)",
+     "dettagli": "Da Marsala verso Birgi: uscita obbligatoria allo svincolo della stazione di servizio «CocciGrill», proseguendo sulla strada comunale Fontanelle. Chi si immette sullo Scorrimento Veloce dallo svincolo «CocciGrill» (dalla viabilità esterna) ha l'obbligo di svolta a sinistra in direzione Marsala (Ospedale).",
+     "luoghi": [
+      {
+       "strada": "Strada a scorrimento veloce Trapani-Marsala",
+       "nota": "svincolo della stazione di servizio «CocciGrill», prima della galleria"
+      }
+     ]
+    },
+    {
+     "tipo": "obbligo_direzione",
+     "orari": "08:30–11:30 (fino a cessate esigenze)",
+     "dettagli": "Da Birgi verso Marsala: uscita obbligatoria allo svincolo di contrada Bosco, con immissione sulla S.S. 115 Marsala–Trapani. Chi dalla S.S. 115 in C.da Bosco si immette sullo Scorrimento Veloce ha l'obbligo di proseguire in direzione Birgi.",
+     "luoghi": [
+      {
+       "strada": "Strada a scorrimento veloce Trapani-Marsala",
+       "nota": "svincolo di contrada Bosco, prima della galleria"
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "L'ordinanza vale «salvo proroga» e fino alla cessazione delle esigenze dei lavori: l'orario 08:30–11:30 può estendersi.",
+    "La segnaletica di cantiere, preavviso e deviazione è a carico dell'impresa esecutrice e va apposta prima dell'inizio delle limitazioni.",
+    "L'ordinanza non indica deroghe per veicoli di soccorso o di polizia.",
+    "Sulla mappa gli obblighi sono posizionati in modo indicativo sullo Scorrimento Veloce: gli svincoli non sono strade a sé."
+   ]
+  },
+  "4568461": {
+   "titolo": "Via Roma chiusa al traffico il 23 e 24 dicembre pomeriggio",
+   "motivo": "Maggiore afflusso pedonale nel centro cittadino nei giorni prima di Natale (indirizzo dell'Amministrazione del 21/12/2026)",
+   "periodo": {
+    "dal": "2026-12-23",
+    "al": "2026-12-24",
+    "testo": "23 e 24 dicembre 2026, dalle 16:00 alle 20:00 (sosta vietata dalle 15:00)"
+   },
+   "giorni": [
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "16:00–20:00",
+     "dettagli": "Divieto tra Via Crispi e Via Itria, escluso il tratto di collegamento Via G. Bruno–Via Spanò, dove è consentito il solo transito.",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via Crispi",
+       "a": "Via G. Bruno"
+      },
+      {
+       "strada": "Via Roma",
+       "da": "Via Spanò",
+       "a": "Via Itria"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_fermata",
+     "orari": "16:00–20:00",
+     "dettagli": "Tratto aperto al solo transito veicolare: vietata la fermata.",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via G. Bruno",
+       "a": "Via Spanò"
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "15:00–20:00",
+     "dettagli": "Su entrambi i lati. Esclusi gli stalli riservati ai veicoli al servizio di persone con disabilità (con contrassegno).",
+     "luoghi": [
+      {
+       "strada": "Via Roma",
+       "da": "Via Crispi",
+       "a": "Via Itria"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Forze di polizia e mezzi di soccorso, per esigenze di servizio",
+    "Veicoli adibiti a pubblici servizi, per comprovate esigenze operative",
+    "Titolari di passi carrabili autorizzati, solo per raggiungere l'accesso, compatibilmente con la sicurezza e le disposizioni degli organi di polizia",
+    "Veicoli che trasportano persone con disabilità, per il tempo strettamente necessario ad accompagnamento e prelievo"
+   ],
+   "da_sapere": [
+    "Le deroghe valgono per il divieto di transito (punto 1), non per il divieto di sosta.",
+    "I veicoli in sosta vietata (punto 2) vanno rimossi.",
+    "Efficacia esclusivamente nelle due giornate e nelle fasce orarie indicate."
+   ]
+  },
+  "4568405": {
+   "titolo": "Via Stefano Bilardello 53: stallo disabili personalizzato (concessione n. 5336)",
+   "motivo": "Istituzione di stallo riservato personalizzato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-21",
+    "testo": "Con effetto immediato (ordinanza del 21/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 5336, con contrassegno disabili esposto in modo ben visibile sul parabrezza.",
+     "luoghi": [
+      {
+       "strada": "Via Stefano Bilardello",
+       "nota": "nei pressi del civico 53",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello.",
+    "In caso di rinnovo della certificazione sanitaria l'ordinanza si intende rinnovata."
+   ]
+  },
   "4567128": {
    "titolo": "Presepe vivente di Gravano: Contrada Paolini chiusa al traffico il pomeriggio",
    "motivo": "Manifestazione «Presepe Vivente di Gravano»",
