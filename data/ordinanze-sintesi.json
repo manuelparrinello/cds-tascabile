@@ -2006,6 +2006,36 @@
    "da_sapere": [
     "La ditta deve apporre la segnaletica almeno 48 ore prima: verificala prima di far rimuovere."
    ]
+  },
+  "4574303": {
+   "titolo": "Piazza San Matteo: divieto di sosta il 30 dicembre per matrimonio",
+   "motivo": "Celebrazione di un matrimonio nella Chiesa di San Matteo",
+   "periodo": {
+    "dal": "2026-12-30",
+    "al": "2026-12-30",
+    "testo": "30 dicembre 2026, dalle 10:00 alle 12:30"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "10:00–12:30",
+     "dettagli": "Divieto di sosta con rimozione forzata. Esclusi i veicoli degli sposi.",
+     "luoghi": [
+      {
+       "strada": "Piazza San Matteo",
+       "nota": "dal civico 8 all'intersezione con Via Dagotti",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Veicoli degli sposi"
+   ],
+   "da_sapere": [
+    "Segnaletica a cura del richiedente, da apporre almeno 48 ore prima.",
+    "Il dispositivo parla di «divieto di sosta»; la rimozione forzata è indicata nell'oggetto dell'ordinanza."
+   ]
   }
  }
 }
