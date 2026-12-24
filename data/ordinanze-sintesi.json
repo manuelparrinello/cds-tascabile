@@ -1,7 +1,36 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-22",
+ "aggiornato": "2026-12-24",
  "sintesi": {
+  "4574728": {
+   "titolo": "Via Francesco Crispi 82–86: sosta vietata il 30 dicembre pomeriggio per carico/scarico merci",
+   "motivo": "Carico e scarico merci presso l'immobile al civico 82 (ditta Dierre 2.0 srl)",
+   "periodo": {
+    "dal": "2026-12-30",
+    "al": "2026-12-30",
+    "testo": "30 dicembre 2026, dalle 13:30 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "13:30–17:00",
+     "dettagli": "Divieto di sosta con rimozione forzata dal civico 82 al civico 86.",
+     "luoghi": [
+      {
+       "strada": "Via Francesco Crispi",
+       "nota": "dal civico 82 al civico 86",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Mezzi della ditta Dierre 2.0 srl impegnati nel carico/scarico (l'ordinanza non indica targhe)."
+   ],
+   "da_sapere": [
+    "La segnaletica di cantiere va posata dalla ditta almeno 48 ore prima: senza cartelli posati in tempo la rimozione non è legittima."
+   ]
+  },
   "4570094": {
    "titolo": "Galleria San Filippo e Giacomo (Scorrimento Veloce Marsala–Birgi) chiusa il 28 dicembre mattina",
    "motivo": "Lavori nel tratto tra l'uscita della galleria lato Birgi e il semaforo (Settore Servizi Pubblici Locali – SUAP e SUE)",
