@@ -1,7 +1,39 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-24",
+ "aggiornato": "2026-12-28",
  "sintesi": {
+  "4580374": {
+   "titolo": "C.da San Giuseppe Tafalia: senso unico alternato per posa cavo interrato",
+   "motivo": "Lavori di scavo e posa di cavo interrato BT (Cargo srl per conto di E-Distribuzione)",
+   "periodo": {
+    "dal": "2026-12-29",
+    "al": "2027-01-15",
+    "testo": "Dal 29 dicembre 2026 al 15 gennaio 2027, dalle 07:00 alle 17:00"
+   },
+   "misure": [
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "07:00–17:00",
+     "dettagli": "Senso unico alternato per restringimento della carreggiata, per circa 50 m, nel tratto dall'intersezione con la strada di C.da Fontanelle, dopo la scuola in direzione Marsala, lato destro (strada che porta alla chiesa di San Giuseppe Tafalia).",
+     "luoghi": [
+      {
+       "strada": "Contrada San Giuseppe Tafalia",
+       "incrocio": "Contrada Fontanelle",
+       "nota": "dall'intersezione con la strada di C.da Fontanelle, dopo la scuola direzione Marsala lato dx, verso la chiesa di San Giuseppe Tafalia (circa 50 m)"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Accesso consentito a residenti, titolari di garage e di passi carrai autorizzati, esercenti, mezzi di soccorso e Forze di Polizia",
+    "Durante l'alternanza del traffico precedenza ai mezzi di soccorso e di polizia"
+   ],
+   "da_sapere": [
+    "Il tratto è descritto solo a parole (circa 50 m dall'intersezione con la strada di C.da Fontanelle): sulla mappa è indicato il punto d'incrocio, la posizione è approssimata.",
+    "Segnaletica di cantiere da apporre 48 ore prima a cura dell'impresa.",
+    "A fine lavori: ripristino del manto stradale, del marciapiede e della segnaletica."
+   ]
+  },
   "4574728": {
    "titolo": "Via Francesco Crispi 82–86: sosta vietata il 30 dicembre pomeriggio per carico/scarico merci",
    "motivo": "Carico e scarico merci presso l'immobile al civico 82 (ditta Dierre 2.0 srl)",
