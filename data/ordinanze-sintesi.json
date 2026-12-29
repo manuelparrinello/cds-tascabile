@@ -1,7 +1,229 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-28",
+ "aggiornato": "2026-12-29",
  "sintesi": {
+  "4582359": {
+   "titolo": "Vicolo Lissa: divieto di sosta permanente 0–24 sul lato destro verso Via Mazara",
+   "motivo": "Carreggiata stretta a doppio senso: la sosta su entrambi i lati ostacola mezzi di soccorso, autobus e veicoli grandi",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-29",
+    "testo": "Permanente, efficace dall'installazione della segnaletica (ordinanza n. 699 del 29/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "0–24, tutti i giorni",
+     "dettagli": "Divieto di sosta con rimozione forzata sul lato destro nel senso di marcia verso Via Mazara.",
+     "luoghi": [
+      {
+       "strada": "Vicolo Lissa",
+       "nota": "dall'intersezione con Via Vito Pipitone (C.da Cozzaro) al civico 15/C, lato destro direzione Via Mazara",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Vale solo sul lato destro andando verso Via Mazara; sull'altro lato la sosta non è toccata da questa ordinanza.",
+    "Efficace solo dopo la posa della segnaletica: senza cartelli non si sanziona."
+   ]
+  },
+  "4581376": {
+   "titolo": "Via Armando Diaz 63: lo stallo disabili passa dalla concessione n. 1569 alla n. 2394",
+   "motivo": "Modifica dello stallo riservato già esistente (concessione n. 1569, titolare deceduto) con istituzione di stallo personalizzato per la concessione n. 2394",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-28",
+    "testo": "Dalla data di esecuzione della prescritta segnaletica (ordinanza n. 698 del 28/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 2394, munito di contrassegno disabili esposto in modo ben visibile sul parabrezza. Sostituisce lo stallo della concessione n. 1569.",
+     "luoghi": [
+      {
+       "strada": "Via Armando Diaz",
+       "nota": "nei pressi del civico 63",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello (deve indicare n. 2394).",
+    "La concessione n. 1569 (ordinanze n. 102 del 11/04/2019 e n. 250 del 28/07/2020) cessa di avere efficacia dall'attivazione della nuova disciplina, cioè dalla posa della nuova segnaletica.",
+    "L'efficacia resta subordinata al mantenimento dei requisiti e alla validità della concessione."
+   ]
+  },
+  "4581314": {
+   "titolo": "Via Turati 5: stallo disabili personalizzato (concessione n. 3024)",
+   "motivo": "Istituzione di stallo riservato personalizzato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-28",
+    "testo": "Con effetto immediato (ordinanza n. 697/2026 del 28/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 3024, con contrassegno disabili esposto in modo ben visibile sul parabrezza.",
+     "luoghi": [
+      {
+       "strada": "Via Filippo Turati",
+       "nota": "Via Turati, nei pressi del civico 5",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello.",
+    "In caso di rinnovo della certificazione sanitaria l'ordinanza si intende rinnovata."
+   ]
+  },
+  "4581267": {
+   "titolo": "Via Volturno 8: stallo disabili personalizzato (concessione n. 6260)",
+   "motivo": "Istituzione di stallo riservato personalizzato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-28",
+    "testo": "Con effetto immediato (ordinanza n. 696/2026 del 28/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 6260, con contrassegno disabili esposto in modo ben visibile sul parabrezza.",
+     "luoghi": [
+      {
+       "strada": "Via Volturno",
+       "nota": "nei pressi del civico 8",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello.",
+    "In caso di rinnovo della certificazione sanitaria l'ordinanza si intende rinnovata."
+   ]
+  },
+  "4581230": {
+   "titolo": "Via Armando Diaz 59: stallo disabili personalizzato (concessione n. 6158)",
+   "motivo": "Istituzione di stallo riservato personalizzato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-28",
+    "testo": "Con effetto immediato (ordinanza n. 695/2026 del 28/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 6158, con contrassegno disabili esposto in modo ben visibile sul parabrezza.",
+     "luoghi": [
+      {
+       "strada": "Via Armando Diaz",
+       "nota": "nei pressi del civico 59",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello.",
+    "In caso di rinnovo della certificazione sanitaria l'ordinanza si intende rinnovata."
+   ]
+  },
+  "4581215": {
+   "titolo": "Via Rosalie Montemasson 80: stallo disabili personalizzato (concessione n. 6280)",
+   "motivo": "Istituzione di stallo riservato personalizzato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-28",
+    "testo": "Con effetto immediato (ordinanza n. 694/2026 del 28/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 6280, con contrassegno disabili esposto in modo ben visibile sul parabrezza.",
+     "luoghi": [
+      {
+       "strada": "Via Mario Nuccio",
+       "nota": "Via Rosalie Montemasson (ex Via Mario Nuccio), nei pressi del civico 80",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello.",
+    "In caso di rinnovo della certificazione sanitaria l'ordinanza si intende rinnovata.",
+    "L'ordinanza indica Via Rosalie Montemasson «ex via Mario Nuccio»: sulla mappa la strada compare ancora come Via Mario Nuccio."
+   ]
+  },
+  "4581107": {
+   "titolo": "C.da Fornara – Strasatti: senso unico alternato per rifacimento manto stradale",
+   "motivo": "Lavori di scarifica e posa del manto stradale (ditta Cargo srl per conto di e-distribuzione spa)",
+   "periodo": {
+    "dal": "2026-12-29",
+    "al": "2026-12-31",
+    "testo": "Dal 29 al 31 dicembre 2026, dalle 07:00 alle 17:00, e comunque fino al termine dei lavori"
+   },
+   "misure": [
+    {
+     "tipo": "senso_unico_alternato",
+     "orari": "07:00–17:00",
+     "dettagli": "Senso unico alternato per restringimento della carreggiata, regolato da semaforo o movieri.",
+     "luoghi": [
+      {
+       "strada": "Contrada Fornara",
+       "nota": "strada che collega la SS115 Marsala–Mazara (Nazionale Strasatti) con la strada di C.da Fornara, fino al bivio/rotonda della contrada"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Accesso ai tratti dei lavori garantito a residenti, titolari di garage, esercenti, mezzi di soccorso e Forze di Polizia."
+   ],
+   "da_sapere": [
+    "L'oggetto dell'ordinanza cita anche il divieto di sosta con rimozione forzata, ma il dispositivo (ORDINA) dispone solo il senso unico alternato: prima di far rimuovere verifica la segnaletica effettivamente posata.",
+    "Sulla mappa è evidenziata la Contrada Fornara: il tratto preciso (dalla SS115 al bivio/rotonda) è approssimato.",
+    "La ditta deve posare la segnaletica di cantiere almeno 48 ore prima e il cartello con la durata dei lavori.",
+    "Fa seguito alle ordinanze n. 327 del 23/06/2026, n. 403 del 01/08/2026 e n. 525 del 29/09/2026 per la posa del cavo MT."
+   ]
+  },
+  "4581067": {
+   "titolo": "Via Sibilla 5: stallo disabili personalizzato (concessione n. 4467)",
+   "motivo": "Istituzione di stallo riservato personalizzato",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-28",
+    "testo": "Con effetto immediato (ordinanza n. 692/2026 del 28/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "stallo_riservato",
+     "orari": "sempre",
+     "dettagli": "Sosta consentita esclusivamente al veicolo al servizio del titolare della concessione n. 4467, con contrassegno disabili esposto in modo ben visibile sul parabrezza.",
+     "luoghi": [
+      {
+       "strada": "Via Sibilla",
+       "nota": "nei pressi del civico 5",
+       "civici": true
+      }
+     ]
+    }
+   ],
+   "da_sapere": [
+    "Stallo personalizzato: verifica il numero di concessione sul cartello.",
+    "In caso di rinnovo della certificazione sanitaria l'ordinanza si intende rinnovata."
+   ]
+  },
   "4580374": {
    "titolo": "C.da San Giuseppe Tafalia: senso unico alternato per posa cavo interrato",
    "motivo": "Lavori di scavo e posa di cavo interrato BT (Cargo srl per conto di E-Distribuzione)",
