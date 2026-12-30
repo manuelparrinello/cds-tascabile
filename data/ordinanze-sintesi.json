@@ -1,7 +1,161 @@
 {
  "_nota": "Schede di sintesi delle ordinanze (chiave = id albo). Generate leggendo il testo integrale; la mappa si costruisce con scripts/build_geo.py.",
- "aggiornato": "2026-12-29",
+ "aggiornato": "2026-12-30",
  "sintesi": {
+  "4587916": {
+   "titolo": "Viale Amerigo Fazio (lato sinistro, dal civico 10 a Via Crispi): 7 stalli a spina di pesce e 2 longitudinali con disco orario 30 minuti",
+   "motivo": "Rimodulazione degli stalli di sosta esistenti per aumentare i posti auto (richiesta del supermercato all'angolo con Via Crispi), mantenendo libera la corsia di canalizzazione per la svolta verso Via Crispi",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-30",
+    "testo": "Permanente, efficace dal completamento della nuova segnaletica (ordinanza n. 703 del 30/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "altro",
+     "orari": "sempre",
+     "dettagli": "Gli stalli longitudinali istituiti con l'ordinanza n. 230 del 29/05/2017 diventano obliqui a spina di pesce: in tutto 7 posti auto, sosta libera, senza limiti di tempo e senza pagamento. Delimitazione con strisce bianche.",
+     "luoghi": [
+      {
+       "strada": "Viale Amerigo Fazio",
+       "nota": "lato sinistro, dal civico 10 verso l'intersezione con Via Francesco Crispi",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "altro",
+     "orari": "sempre",
+     "dettagli": "Restano 2 stalli longitudinali (paralleli al marciapiede) nell'ultimo tratto vicino all'intersezione con Via Crispi: sosta libera e gratuita, durata massima 30 minuti con obbligo di esporre il disco orario.",
+     "luoghi": [
+      {
+       "strada": "Viale Amerigo Fazio",
+       "incrocio": "Via Francesco Crispi",
+       "nota": "lato sinistro, ultimi 2 stalli prima dell'intersezione con Via Francesco Crispi"
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "Il limite di 30 minuti con disco orario vale solo per i 2 stalli longitudinali vicino a Via Crispi; i 7 stalli a spina di pesce sono liberi senza limiti di tempo.",
+    "Tutti i 9 stalli sono gratuiti (strisce bianche).",
+    "Efficace solo dal completamento della nuova segnaletica orizzontale e verticale.",
+    "L'ordinanza n. 230 del 29/05/2017 resta in vigore per le parti non modificate."
+   ]
+  },
+  "4587506": {
+   "titolo": "Via Luca Frazzitta (da Via Sibilla al Lungomare Boeo): divieto di sosta permanente 0–24 con rimozione",
+   "motivo": "Carreggiata stretta a doppio senso: le auto in sosta ostacolano l'incrocio dei veicoli e il passaggio dei mezzi di soccorso",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-30",
+    "testo": "Permanente, in vigore dalla collocazione della segnaletica (ordinanza n. 702 del 30/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "0–24, tutti i giorni",
+     "dettagli": "Solo sul lato sinistro: tratto 1 (Via Sibilla–Via Lilibeo), tratto 2 (Via Lilibeo–Via delle Ninfe), tratto 3 (Via delle Ninfe–successiva strada senza denominazione).",
+     "luoghi": [
+      {
+       "strada": "Via Luca Frazzitta",
+       "da": "Via Sibilla",
+       "a": "Via Lilibeo",
+       "nota": "lato sinistro"
+      },
+      {
+       "strada": "Via Luca Frazzitta",
+       "da": "Via Lilibeo",
+       "a": "Via delle Ninfe",
+       "nota": "lato sinistro"
+      },
+      {
+       "strada": "Via Luca Frazzitta",
+       "da": "Via delle Ninfe",
+       "a": "Via delle Sirene",
+       "nota": "lato sinistro, da Via delle Ninfe fino alla successiva strada senza denominazione (fine tratto approssimata)",
+       "civici": true
+      }
+     ]
+    },
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "0–24, tutti i giorni",
+     "dettagli": "Su entrambi i lati: tratto 4 (strada senza denominazione–Via delle Sirene) e tratto 5 (Via delle Sirene–Lungomare Boeo).",
+     "luoghi": [
+      {
+       "strada": "Via Luca Frazzitta",
+       "da": "Via delle Ninfe",
+       "a": "Via delle Sirene",
+       "nota": "entrambi i lati, dalla strada senza denominazione dopo Via delle Ninfe fino a Via delle Sirene (inizio tratto approssimato)",
+       "civici": true
+      },
+      {
+       "strada": "Via Luca Frazzitta",
+       "da": "Via delle Sirene",
+       "a": "Lungomare Boeo",
+       "nota": "entrambi i lati"
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "Tra Via delle Ninfe e Via delle Sirene il confine tra il divieto sul solo lato sinistro e quello su entrambi i lati è una strada senza denominazione: sulla mappa i due tratti sono tratteggiati perché approssimati.",
+    "L'ordinanza non precisa rispetto a quale senso di marcia si intende il «lato sinistro»: verifica la segnaletica sul posto.",
+    "In vigore solo dopo la collocazione della segnaletica: senza cartelli non si sanziona."
+   ]
+  },
+  "4584518": {
+   "titolo": "Capodanno in Piazza della Repubblica: chiusa al traffico dalle 20:00 del 31 dicembre alle 3:30",
+   "motivo": "Manifestazione «Capodanno in piazza con Mario Venuti»",
+   "periodo": {
+    "dal": "2026-12-31",
+    "al": "2027-01-01",
+    "testo": "Dalle 20:00 del 31 dicembre 2026 alle 3:30 del 1° gennaio 2027, e comunque fino a cessate esigenze"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "20:00 del 31/12 – 03:30 del 01/01",
+     "dettagli": "Divieto di transito veicolare in Piazza della Repubblica, con chiusura e transenne alle intersezioni: Via Garibaldi–Via della Gancia; Via XI Maggio–Via M. Rapisardi; Via XI Maggio–Via Vaccari; Via Correale–Via XI Maggio–Via C. Scurti.",
+     "luoghi": [
+      {
+       "strada": "Piazza della Repubblica"
+      },
+      {
+       "strada": "Via Garibaldi",
+       "incrocio": "Via della Gancia",
+       "nota": "varco chiuso: intersezione Via Garibaldi – Via della Gancia"
+      },
+      {
+       "strada": "Via XI Maggio",
+       "incrocio": "Via Mario Rapisardi",
+       "nota": "varco chiuso: intersezione Via XI Maggio – Via M. Rapisardi"
+      },
+      {
+       "strada": "Via XI Maggio",
+       "incrocio": "Via Vaccari",
+       "nota": "varco chiuso: intersezione Via XI Maggio – Via Vaccari"
+      },
+      {
+       "strada": "Via Correale",
+       "incrocio": "Via XI Maggio",
+       "nota": "varco chiuso: intersezione Via Correale – Via XI Maggio – Via C. Scurti"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Forze di Polizia, mezzi di soccorso e veicoli di pubblici servizi, solo per esigenze di servizio"
+   ],
+   "da_sapere": [
+    "La manifestazione dura dalle 22:00 del 31 dicembre alle 3:30 del 1° gennaio, ma la chiusura parte già alle 20:00.",
+    "I varchi sono presidiati da personale dell'organizzatore o di associazioni di volontariato.",
+    "L'ordinanza non prevede divieti di sosta."
+   ]
+  },
   "4582359": {
    "titolo": "Vicolo Lissa: divieto di sosta permanente 0–24 sul lato destro verso Via Mazara",
    "motivo": "Carreggiata stretta a doppio senso: la sosta su entrambi i lati ostacola mezzi di soccorso, autobus e veicoli grandi",
