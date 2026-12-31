@@ -2473,6 +2473,83 @@
     "Segnaletica a cura del richiedente, da apporre almeno 48 ore prima.",
     "Il dispositivo parla di «divieto di sosta»; la rimozione forzata è indicata nell'oggetto dell'ordinanza."
    ]
+  },
+  "4590317": {
+   "titolo": "230° anniversario del Tricolore: Piazza della Repubblica chiusa al traffico il 7 gennaio dalle 17:00",
+   "motivo": "Cerimonia istituzionale «Celebrazione del 230° anniversario della nascita del Tricolore» (inizio ore 18:00)",
+   "periodo": {
+    "dal": "2027-01-07",
+    "al": "2027-01-07",
+    "testo": "Giovedì 7 gennaio 2027, dalle 17:00 fino al termine della cerimonia"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_transito",
+     "orari": "17:00 – fine cerimonia",
+     "dettagli": "Divieto di transito veicolare in Piazza della Repubblica, con chiusura e transenne alle intersezioni: Via Garibaldi–Via della Garraffa; Via XI Maggio–Via M. Rapisardi; Via XI Maggio–Via Vaccari; Via Correale–Via XI Maggio–Via C. Scurti.",
+     "luoghi": [
+      {
+       "strada": "Piazza della Repubblica"
+      },
+      {
+       "strada": "Via Garibaldi",
+       "incrocio": "Via Garraffa",
+       "nota": "varco chiuso: intersezione Via Garibaldi – Via della Garraffa"
+      },
+      {
+       "strada": "Via XI Maggio",
+       "incrocio": "Via Mario Rapisardi",
+       "nota": "varco chiuso: intersezione Via XI Maggio – Via M. Rapisardi"
+      },
+      {
+       "strada": "Via XI Maggio",
+       "incrocio": "Via Vaccari",
+       "nota": "varco chiuso: intersezione Via XI Maggio – Via Vaccari"
+      },
+      {
+       "strada": "Via Correale",
+       "incrocio": "Via XI Maggio",
+       "nota": "varco chiuso: intersezione Via Correale – Via XI Maggio – Via C. Scurti"
+      }
+     ]
+    }
+   ],
+   "deroghe": [
+    "Forze di Polizia, mezzi di soccorso e veicoli adibiti a pubblici servizi, limitatamente alle esigenze di servizio"
+   ],
+   "da_sapere": [
+    "La cerimonia inizia alle 18:00, ma la chiusura parte già alle 17:00; l'ordinanza non indica un orario di fine, solo «fino al termine della cerimonia».",
+    "I varchi sono presidiati da personale dell'organizzatore o di associazioni di volontariato.",
+    "L'ordinanza non prevede divieti di sosta."
+   ]
+  },
+  "4588031": {
+   "titolo": "Viale Nazareno Sauro (lato Teatro Impero, Piazza della Vittoria): divieto di sosta permanente 0–24 con rimozione",
+   "motivo": "Tenere sempre libero l'accesso alla via di esodo retrostante il Teatro Impero, usata anche dai mezzi di soccorso",
+   "permanente": true,
+   "periodo": {
+    "dal": "2026-12-30",
+    "testo": "Permanente, in vigore dall'installazione della segnaletica (ordinanza n. 704 del 30/12/2026)"
+   },
+   "misure": [
+    {
+     "tipo": "divieto_sosta_rimozione",
+     "orari": "0–24, tutti i giorni",
+     "dettagli": "Divieto di sosta con rimozione forzata nel tratto di Viale Nazareno Sauro che costeggia il Teatro Impero, dall'intersezione con Piazza della Vittoria fino al punto immediatamente successivo al cancello d'ingresso dell'area retrostante il Teatro.",
+     "luoghi": [
+      {
+       "strada": "Viale Nazario Sauro",
+       "incrocio": "Piazza della Vittoria",
+       "nota": "lato Teatro Impero, dall'intersezione con Piazza della Vittoria fino a subito dopo il cancello d'ingresso dell'area retrostante il Teatro"
+      }
+     ]
+    }
+   ],
+   "deroghe": [],
+   "da_sapere": [
+    "Efficace solo dall'installazione della segnaletica verticale (divieto di sosta e rimozione forzata): senza cartelli il divieto non è ancora in vigore.",
+    "La fine del tratto è indicata solo come «punto immediatamente successivo al cancello» dell'area retrostante il Teatro: sulla mappa è segnato il punto d'incrocio con Piazza della Vittoria, posizione approssimata."
+   ]
   }
  }
 }
